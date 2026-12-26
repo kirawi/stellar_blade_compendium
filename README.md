@@ -7,6 +7,8 @@ Lore for writing stories set in the world of *Stellar Blade*. Full spoilers.
 | `writers_reference.md` | **Read first.** The Drone, who speaks when, enemies by place, who knows what, common mistakes |
 | `main_story.md` | Index: file list, where key items come from, threads across missions |
 | `story/mission_01_…` to `story/mission_15_…` | Every main mission and all three endings, one file each, scene by scene: full descriptions of the places, who is present, what is done and said, and the fights |
+| `story/free_conversations.md` | Talks that belong to no mission or quest: over the Drone, in the shops of Xion, with D1G-g2r and Clyde |
+| `dialogue.md` | Every spoken line with its speaker, by mission and scene, then the side stories, then the talks outside them. Good for looking something up. Written by `docs/build.py` |
 | `enemies.md` | Look, movements and way of fighting of every kind of enemy. **Read it for any scene with a fight** |
 | `music.md` | Songs that characters can hear (camps, Enya, the Siren), the mood of each area, and which piece belongs to which scene |
 | `characters_and_voices.md` | Appearance, speech, arcs and relationships of the main cast |

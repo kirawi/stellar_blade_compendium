@@ -15,7 +15,7 @@ These witnesses are not of equal value. The Colony's account is official and lea
 ## Before the wars
 
 ### The failing climate (21st century)
-By the middle of the twenty-first century the climate had become dangerous. Mankind answered with large machines. The Matrix facilities kept people, goods, water and air in circulation under the ground. Solar Towers were built in order to transform whole landscapes, and their electricity was at first only a welcome extra. A sea became land, and a city with an opera house was built where the Great Desert now lies.
+By the middle of the twenty-first century the climate had become dangerous. Mankind answered with large machines. The Matrix facilities kept people, goods, water and air in circulation under the ground. Solar Towers were built in order to transform whole landscapes, and their electricity was at first only a welcome extra. Where the Great Desert now lies there was a city with an opera house, and by Adam's account a dense forest: “From above, it practically looked like a sea of trees.” A notice in Xion speaks of a real sea instead.
 
 **How well attested:** information texts and the remains themselves. Exact years are lacking.
 

@@ -13,7 +13,7 @@ The summaries, accounts and articles were written for this compendium.
 ## How a mission page works
 
 - **Summary:** each scene in short, with the place, the people present and the enemies.
-- **Dialogue:** every spoken line of the scene, in order, with its speaker. The lines were read from the subtitles of a complete recording and checked against it.
+- **Dialogue:** every spoken line of the scene, in order, with its speaker. The page “Dialogue” has all of them together, with a search for words and speakers. The lines were read from the subtitles of a complete recording and checked against it.
 - **Quoted lines:** a line with a dotted underline shows the conversation around it. Rest the pointer on it, or click it for the whole scene.
 - **Full account:** the scene told completely, with the place, the light, the movements and the fights. The button at the top of the list opens all of them at once.
 

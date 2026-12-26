@@ -287,3 +287,15 @@ footer i{font-style:italic}footer a{color:#c4c7cc;text-decoration:underline;text
 .tree .n:hover>:is(circle,path,rect),.tree .n:focus-visible>:is(circle,path,rect){fill:#3f69ad;stroke:#fff}.tree .n[aria-current]>:is(circle,path,rect){fill:#2b7de0;stroke:#fff;stroke-width:3;stroke-dasharray:none;filter:drop-shadow(0 0 7px var(--glow))}
 .tree figcaption{text-align:center}
 @media(min-width:821px){.reader:has(.tree) article{min-height:270px}}
+
+/* all the dialogue on one page */
+.find-line{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0;position:sticky;top:var(--head);z-index:3;padding:12px 0;background:#17181b}
+.find-line input,.find-line select,.find-line button{font:500 18.5px/1.2 Rajdhani;color:#fff;background:#222327;border:1.5px solid var(--line);border-radius:5px;padding:9px 13px}.find-line input{flex:1 1 240px;min-width:0}.find-line select{flex:0 1 220px;min-width:0}.find-line button{cursor:pointer}
+.find-line :is(input,select,button):focus-visible{border-color:#a9d2ff;box-shadow:0 0 10px 1px var(--glow);outline:0}.find-line [hidden]{display:none}
+.text .told{margin:4px 0 0;color:var(--orange);font:500 18px/1.4 Rajdhani;min-height:1.4em}
+.say-all section>h2{margin-top:34px}.say-all [hidden]{display:none!important}
+.dl{border-top:1px solid #303238;scroll-margin-top:calc(var(--head) + 80px)}.dl>summary{display:flex;justify-content:space-between;gap:16px;padding:9px 8px;cursor:pointer;font:500 20px/1.25 Rajdhani;color:#d5d8dc;list-style:none}.dl>summary::-webkit-details-marker{display:none}.dl>summary small{color:var(--dim);font-size:17px;white-space:nowrap}
+.dl>summary:hover,.dl>summary:focus-visible,.dl[open]>summary{color:#fff;outline:0}.dl>summary:hover,.dl>summary:focus-visible{background:rgba(43,134,255,.16)}
+.dl>div{padding:4px 0 20px}.text .dl .go{font-size:16px;color:var(--dim);margin:0 8px 8px}.text .dl .ln p{margin:0}.dl .r b{visibility:hidden}.sifted .r b{visibility:visible}.sifted .ln hr{display:none}
+.dl mark{background:#dfe07a;color:#17181b;border-radius:2px;padding:0 1px}
+@media (max-width:820px){.dl .ln p{grid-template-columns:74px 1fr;gap:10px;padding:3px 0}.find-line{position:static}.find-line input{flex-basis:100%}.find-line select{flex:1 1 0}.find-line button{flex:0 0 auto}}

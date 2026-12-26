@@ -46,6 +46,11 @@ On Spire 4 she takes over for good. Adam begins to list everything that a drone 
 ### EVE
 Lily looks up to her like an older sister, wants her approval and cheers for her. EVE lets her work on her body without asking first what she is going to do. When EVE steps out of Providence in the Wasteland, Lily throws her arms round her and thanks her for coming back alive (11.18). Before the Nest she climbs into the great machine herself, because she wants to help after everything that EVE has done for her (13.1).
 
+### The cabinet
+At an old drinks machine in the Wasteland EVE holds up something that she has found. “Lily, what is this thing? It looks so strange.” “Ah, that's a can,” says Lily over the Drone. “In the past, it was used as a container for electrolyte solutions.” “A can... I... like it,” says EVE. “I can read a variety of data from this. It isn't much but... I can still feel traces of memories in it.” Lily is amused. “Funny seeing you so interested in some old item... Well, they're kind of pretty in their own way... But, if you're that worried about it, why don't I make a cabinet to store them?” “As long as it's not a burden for you...” “Oh, this is easy as pie for the one and only Lily Artemis! Hehe! I'll prepare it right away. Let's make a collection together.”
+
+When EVE comes back to the safehouse, Lily is waiting. “Ah, EVE. Did you bring me the can? Because... I've made all the preparations already!” “...Preparations?” “Voila, I picked up some stuff I found lying around and I put together a cabinet! I think it would be good to store your cans here.” “Storage and display at the same time? Not bad.” “Right? I'm telling you, Lily Artemis always gets the job done. Hehe!”
+
 ### The Lily Meter
 How close the two have become is counted in secret. From the first arrival in Xion a small sign appears now and then and fills a little further. It cannot be called up; it shows itself only at the moment when something has been added. The main events alone bring it to about sixty per cent. The rest comes from the things that EVE does although nobody has ordered her to: side missions, certain Memorysticks and documents, and the cans that she picks up.
 

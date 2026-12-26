@@ -16,6 +16,8 @@ He has seen the end of the world from close by. He barely came out of the Colony
 
 From then on she can come whenever she likes, and he shows her the waters and the bait. “It wasn't so bad having someone visit the Oasis,” he says at parting. “Company can be nice.”
 
+When she does come again, he is almost talkative. “Ha... Now there's a familiar face.” “...Yes,” says EVE. “I assume the fishing has been going well, seeing you talk like this.” “Whatever happens, it is what it is. Fishing's a thing you can do in a whole bunch of places, but... It's always helpful to know some good spots.” “Are you going to tell me about a good spot?” “Yes. Sometimes, spots are closer than you think. Some of 'em right under your nose. I'm talking about the path that connects Xion and the Wasteland... Look carefully between the cliff and the road. There should be a spot to cast your line.” She promises to try it. “You're... leaving?” says Clyde. “If you find yourself thinking about me, stop by.”
+
 ## The Fisherman's Dream
 When she has caught every kind of fish, he has a present for her. “I'm gonna give you the “Fisherman's Dream.” You can think of it as my ultimate tool.” EVE guesses at a rare rod, a special reel or sonar. It is a Nano Suit for the water. “This... This is the fisherman's dream? Your ultimate tool?” “Hahaha, the look on your face... I've stupefied the Angel,” says Clyde. She had not expected a prank from him of all people. “Just be glad I didn't cut you in half for this. Understand?”
 

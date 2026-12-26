@@ -103,9 +103,14 @@ Players see these things hundreds of times, so a wrong picture is noticed at onc
 | **Healing** | It takes about a second, and she does not stop running. Her left hand goes to her hip, a small green light shows in it, she swings the hand up, and a green shimmer passes over her body and hair. One does not see her drink. The device is the Rechargeable Tumbler |
 | **A dead Airborne soldier** | The body sits against a wall or a rock: pale and bare like a doll, with a round black helmet. EVE goes down on one knee and touches it. A bright white light and white threads rise from it to her hand; she stands up with it before her face, the threads whirl round her head and vanish, and she says: “May your memories live on... forever.” |
 | **A dead Legion soldier or citizen** | EVE bends down, and the Drone lights the body and scans it. The message or the passcode of the Memorystick is then read. In the main story she does not say the farewell over them |
-| **Passcode doors** | A small panel at chest height with twelve Greek letters. The code has six letters and comes from a dead soldier's Memorystick. EVE types it herself |
-| **Doors and cars without power** | She strikes off a car's bonnet with the sword, takes the glowing green Fusion Cell and pushes it into a waist-high metal cylinder beside the door |
-| **Ropes and bars** | She jumps, catches the rope with both hands and swings. She runs along marked walls, balances on pipes and lets herself hang from them |
+| **Passcode doors** | A small panel at chest height with twelve Greek letters. The code has six letters and comes from a dead soldier's Memorystick. EVE types it herself. A few locks have digits instead, and the clue is something in the place, such as a stopped clock |
+| **Doors and lifts without power** | They need a Fusion Cell, from a car, a chest or a generator. She strikes off a car's bonnet with the sword, takes the glowing green Fusion Cell and pushes it into a waist-high metal cylinder beside the door |
+| **Ropes, bars and ladders** | Ropes are thick, twisted in black and yellow. She jumps, catches the rope with both hands and swings, or climbs hand over hand. On thin bars and cables she swings by her hands and flies on to the next. Ladders are mostly yellow |
+| **Ledges** | Edges she can hang from are marked: a stroke of worn yellow paint in old streets and on rock, black and yellow stripes with small red lamps in works and laboratories. She hangs by both hands, moves sideways, and leaps up or across. Nobody ever says who made the marks |
+| **Walls and pipes** | She runs only along red sheets of perforated metal, not along any wall. On pipes she walks with her arms spread, or hangs underneath |
+| **Orange crates** | Metal boxes taller than EVE, orange, stamped “Supply”, on a low black sledge. She leans in with both arms and pushes them: as a step, out of the way, or in front of her against lasers |
+| **Sliding and swimming** | She slides on her heels in a shower of sparks. She swims and dives without equipment |
+| **Second jump in the air** | Only after the return from Altess Levoire, when Lily has changed her Body Cell (5.3) |
 | **Lighting** | The white lamp of the Drone shows the way in the dark. The green parts of EVE's suit shine |
 | **Resting** | See the camps below |
 

@@ -287,6 +287,7 @@ Andro-Eidos occupy the uncanny middle ground between living humans and machines�
 
 ### Weapons, Drone & Field Systems
 * **Blood Edge:** Folding longsword stowed inside EVE’s ponytail as a ring-shaped hairpin. On ropes and bars EVE swings by her hands. The blade discharges electricity through Beta Skills—a trait shared across Airborne Squads. Upgrades with Weapon Cores.
+* **Getting around:** EVE hangs from ledges marked with yellow paint or black-and-yellow stripes, swings on bars and black-and-yellow ropes, runs along red perforated wall panels, balances on pipes, slides, swims, and pushes orange “Supply” crates as steps or shields. Dead doors and lifts need a **Fusion Cell**; locked ones a six-letter Greek passcode, a number, or hacking by the Drone. Who made the marks is never explained. Area by area: `site/content/world/getting-around.md`.
 * **Tachyon Blade:** Tachy’s golden-hilted blade, channeled in Tachy Mode and again during EVE’s fused state against Providence.
 * **Drone:** Remodeled by Lily from Adam’s scanner unit into a ranged firearm with **Slug**, **Shotgun**, **Explosive/Stinger Missile**, and **Blaster Cell** railgun modes, alongside scanning and hacking functions. Crucial inside EM-dampened Levoire corridors and against Demogorgon.
 * **Airborne Swordsmanship:** EVE parries to break an enemy’s balance and finishes it with a lethal **Retribution** strike. **Blink** slips behind a thrusting foe, and **Repulse** vaults backward to expose weak points. **Beta Skills** release electric slashes and break shields, and **Burst Skills** draw on greater power that EVE awakens in Matrix 11. **Tachy Mode** surrounds her with gold-and-black wings and briefly makes her invulnerable.
@@ -374,7 +375,9 @@ Naytibas split into five classifications—Minions, Warriors, Elites, Alphas, an
 ## 9. The Great Desert
 
 ### Origin and History
-* The region was once **a sea**, and it was later terraformed into a city. Its opera house hosted Enya’s performances.
+* Before the Colony Extinction the region was **a dense forest**, according to Adam, who was there: *“It was a dense forest. From above, it practically looked like a sea of trees. But... the wars ruined everything.”* (optional talk with EVE on the dunes)
+* A bulletin-board notice by the photography club Lucid Dream (*Pisces*) claims instead that it was *“once a vast sea before the Final War.”* The game does not resolve this; Adam is the better witness.
+* A city also stood here. Its opera house, the **Eidos Arts Center** (now in the Buried Ruins), staged *Madama Machine* with Enya in the main part.
 * The Colony Extinction ruined the city and contaminated the sand. A fault in the terraforming system then raised **a perpetual sandstorm** over the ruins.
 * The Solar Tower was built for terraforming, and power generation is only its extra function.
 * Xion banishes convicted criminals to the desert, mostly murderers, through Exile’s Passage.

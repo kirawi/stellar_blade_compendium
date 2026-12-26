@@ -7,12 +7,16 @@ fact: Trades in | Dossiers, Nano Suit patterns
 fact: Quest | An Offer You Can't Refuse
 
 ## Who she is
-Roxanne is a pale woman with a gas mask, who runs the R Shop. EVE first hears of her as an information dealer who is worth meeting “despite their character” (3.8).
+Roxanne is a pale woman with a gas mask, who runs the R Shop. EVE first hears of her from a Sentinel outside the city, as an information dealer who is worth meeting “despite their character” (3.8).
+
+“Ah, Angel. Lovely to meet you,” says Roxanne. EVE looks at her. “You... You don't seem very likeable.” “Ha... Alright. You're pretty sharp. I've heard it before... Folks often compare me to a snake. I'm Roxanne... consider me a kind of... “info dealer.”” “Info dealer?” “Yes. Practical things, gossip, blackmail, fears, weaknesses... I dabble in a bit of everything,” says Roxanne, and is delighted. “Oh, I do like this, Angel. You really are my favorite customer.”
 
 There are many rumours about her past. She is said to have belonged to the mafia, or to have been an agent of an intelligence service, and none of it has ever been verified. She does nothing to stop the talk. Her business is surprisingly legal, and she is on good terms with the Sentinels and even with the Royal Guard.
 
 ## Her trade
 She buys what scavengers have seen and heard outside the city, and sells it at a higher price to those who need it. Her files cover the ruined world and its curiosities: old technology, hiding places, the Solar Towers, the Hypertube, the Personal Link of Orcal. She also sells patterns for Nano Suits.
+
+“Information is gold, silver, and jewels. Take a look around,” she says to whoever comes in. For EVE there is more. “For a cutie like you, I'm willing to go beyond my reach to get what you want.” Or: “I much prefer you to the beggars in Xion. You're far prettier.” EVE does not take it up, but her goodbye is friendly: “Alright. Stay safe, Roxanne.”
 
 Scavengers pay with news, and EVE can pay with work. In *An Offer You Can't Refuse* Roxanne sends her out over a trade in turrets.
 

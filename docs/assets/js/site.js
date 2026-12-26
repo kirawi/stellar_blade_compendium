@@ -8,9 +8,10 @@ const box=$('input',dlg),res=$('#res',dlg),told=$('[role=status]',dlg);let on=0;
 /* what a screen reader hears: how many results there are, and which one is chosen */
 const mark=()=>{const A=$$('a',res);A.forEach((a,i)=>{a.classList.toggle('on',i===on);a.setAttribute('aria-selected',i===on)});box.setAttribute('aria-expanded',!!A.length);A.length?box.setAttribute('aria-activedescendant','hit'+on):box.removeAttribute('aria-activedescendant')};
 const RANK={Person:3,Place:2.5,Enemy:2,World:2,'Data Bank':2};
+const said=i=>`<li role="presentation"><a href="dialogue.html?q=${encodeURIComponent(box.value.trim())}" id="hit${i}" role="option"><span class="no"></span><span>Look for it in the dialogue<small>Every spoken line that contains “${esc(box.value.trim())}”</small></span></a></li>`;
 const look=()=>{const q=box.value.trim().toLowerCase().replace(/’/g,"'");on=0;if(!q){res.innerHTML='';told.textContent='';mark();return}
  const w=q.split(/\s+/),L=[];for(const e of INDEX){const t=e[1].toLowerCase().replace(/’/g,"'"),d=(e[3]+' '+e[2]).toLowerCase();let s=t===q?12:0;for(const x of w)s+=t.startsWith(x)?6:t.includes(' '+x)?5:t.includes(x)?3:d.includes(x)?1:-99;if(s>0)L.push([s+(RANK[e[2]]||(e[2].startsWith('Mission')?1.5:0))+(e[0].includes('#')?0:2.5),e])}
- L.sort((a,b)=>b[0]-a[0]);res.innerHTML=L.length?'<ul id="hits" role="listbox" aria-label="Results">'+L.slice(0,14).map(([,e],i)=>`<li role="presentation"><a href="${e[0]}" id="hit${i}" role="option">${pic(e[4])||'<span class="no"></span>'}<span>${esc(e[1])}<em>${esc(e[2])}</em><small>${esc(e[3])}</small></span></a></li>`).join('')+'</ul>':`<p>Nothing found for “${esc(box.value)}”. Try a name or a place.</p>`;
+ L.sort((a,b)=>b[0]-a[0]);res.innerHTML=L.length?'<ul id="hits" role="listbox" aria-label="Results">'+L.slice(0,14).map(([,e],i)=>`<li role="presentation"><a href="${e[0]}" id="hit${i}" role="option">${pic(e[4])||'<span class="no"></span>'}<span>${esc(e[1])}<em>${esc(e[2])}</em><small>${esc(e[3])}</small></span></a></li>`).join('')+said(Math.min(14,L.length))+'</ul>':`<p>Nothing found for “${esc(box.value)}”. Try a name or a place.</p><ul id="hits" role="listbox" aria-label="Results">${said(0)}</ul>`;
  told.textContent=L.length>14?`${L.length} results, the first 14 are shown`:L.length===1?'1 result':L.length?`${L.length} results`:'Nothing found';mark()};
 box.oninput=look;const open=()=>{if(!dlg.open)dlg.showModal();box.select()};
 $$('#find,[data-find]').forEach(b=>b.onclick=open);res.onclick=e=>{if(e.target.closest('a'))dlg.close()};
@@ -19,7 +20,7 @@ addEventListener('keydown',e=>{if(e.key==='/'&&!$('dialog[open]')&&!e.target.mat
 
 /* ---- contents and bars follow the reading position */
 {const heads=$$('.text :is(h2,h3)[id]').filter(h=>!h.closest('details,.reader')),links=$$('.toc a,.head .bars a');let last;
-const mark=()=>{let c=heads[0];for(const h of heads)if(h.getBoundingClientRect().top<150)c=h;if(!c||c===last)return;last=c;links.forEach(a=>{const y=a.hash==='#'+c.id;if(y&&a.closest('.toc')){const o=a.closest('ol');o.scrollTop=a.parentNode.offsetTop-o.offsetTop-o.clientHeight/2}a.classList.toggle('now',y)})};
+const mark=()=>{let c=heads.find(h=>h.offsetParent);for(const h of heads)if(h.offsetParent&&h.getBoundingClientRect().top<150)c=h;if(!c||c===last)return;last=c;links.forEach(a=>{const y=a.hash==='#'+c.id;if(y&&a.closest('.toc')){const o=a.closest('ol');o.scrollTop=a.parentNode.offsetTop-o.offsetTop-o.clientHeight/2}a.classList.toggle('now',y)})};
 if(heads.length&&links.length){let t;addEventListener('scroll',()=>{t=t||requestAnimationFrame(()=>{t=0;mark()})},{passive:true});mark()}}
 
 /* ---- a small box beside a word: preview of a link, or the conversation around a quoted line */
@@ -38,11 +39,22 @@ const lines=(L,from,to,on)=>{let who='',h='';for(let i=from;i<to;i++){const[t,w,
 const split=q=>{const i=q.lastIndexOf(':');return[q.slice(0,i),+q.slice(i+1)]};
 hover('.say-q',async a=>{const[k,i]=split(a.dataset.q);await talk(k);const T=window.TALK?.[k];if(!T)return;return el('div','pre tp',`<h4>${esc(T[0])}</h4><div class="ln">${lines(T[2],Math.max(0,i-3),Math.min(T[2].length,i+4),i)}</div><small>Click for the whole conversation</small>`)});
 const td=modal('tr','Dialogue');
-const openTalk=async(k,i=-1)=>{hide();await talk(k);const T=window.TALK?.[k];if(!T)return;const side=WHERE[k]==='quests',p=side?'quests.html':`mission-${String(WHERE[k]).padStart(2,'0')}.html`;
- td.innerHTML=`<header><div><small>Dialogue, word for word</small><h2>${esc(T[0])}</h2></div>${p===PAGE?'':`<a href="${p}#${T[1]}">${side?'Go to the side story':'Go to the scene'}</a>`}<button class="x" aria-label="Close">Close <kbd>Esc</kbd></button></header><div class="ln" tabindex="0">${lines(T[2],0,T[2].length,i)}</div>`;
+const openTalk=async(k,i=-1)=>{hide();await talk(k);const T=window.TALK?.[k];if(!T)return;const side=WHERE[k]==='quests',free=WHERE[k]==='free',p=free?'dialogue.html':side?'quests.html':`mission-${String(WHERE[k]).padStart(2,'0')}.html`;
+ td.innerHTML=`<header><div><small>Dialogue, word for word</small><h2>${esc(T[0])}</h2></div>${p===PAGE?'':`<a href="${p}#${T[1]}">${free?'Go to all the dialogue':side?'Go to the side story':'Go to the scene'}</a>`}<button class="x" aria-label="Close">Close <kbd>Esc</kbd></button></header><div class="ln" tabindex="0">${lines(T[2],0,T[2].length,i)}</div>`;
  $('.x',td).onclick=()=>td.close();td.showModal();const o=$('.on',td),b=$('.ln',td);b.scrollTop=o?o.offsetTop-b.offsetTop-b.clientHeight/2+20:0;b.focus()};
 document.addEventListener('click',e=>{const q=e.target.closest('.say-q'),b=e.target.closest('[data-t]');if(q&&!e.target.closest('a'))openTalk(...split(q.dataset.q));else if(b)openTalk(b.dataset.t)});
 document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches?.('.say-q')){e.preventDefault();openTalk(...split(e.target.dataset.q))}});
+
+/* ---- all the dialogue: a word, a speaker, or both */
+{const F=$('.find-line');if(F){const q=F.elements.q,who=F.elements.who,every=$('[data-every]',F),told=$('.told'),D=$$('details.dl').map(d=>[d,$$('.ln p',d).map(p=>[p,p.dataset.w,$('span',p),$('span',p).textContent])]),flat=s=>s.toLowerCase().replace(/[’‘]/g,"'").replace(/[“”]/g,'"');
+D.forEach(([,P])=>P.forEach(([p,w])=>{$('b',p).style.color=WHO[w]||'#aab3bd'}));
+const set=v=>{D.forEach(([d])=>d.open=v);every.setAttribute('aria-pressed',v);every.textContent=v?'Close everything':'Open everything'};every.onclick=()=>set(every.getAttribute('aria-pressed')!=='true');
+let was=false,t;const sift=()=>{const x=flat(q.value.trim()),w=who.value,on=!!(x||w);let n=0,k=0;$('.say-all').classList.toggle('sifted',on);
+ for(const[d,P]of D){let c=0;for(const[p,s,e,text]of P){const i=x?flat(text).indexOf(x):0,y=i>=0&&(!w||w===s);p.hidden=on&&!y;if(e.firstElementChild)e.textContent=text;if(y&&x){e.innerHTML=esc(text.slice(0,i))+'<mark>'+esc(text.slice(i,i+x.length))+'</mark>'+esc(text.slice(i+x.length))}c+=y}
+  d.hidden=on&&!c;if(on)d.open=c>0;else if(was)d.open=false;if(c){n+=c;k++}}
+ $$('.say-all section').forEach(s=>s.hidden=!$('details:not([hidden])',s));every.hidden=on;if(was&&!on)set(false);was=on;told.textContent=!on?'':n?`${n} line${n>1?'s':''} in ${k} conversation${k>1?'s':''}`:'No line found. Try fewer words.';dispatchEvent(new Event('scroll'))};
+q.oninput=()=>{clearTimeout(t);t=setTimeout(sift,150)};who.onchange=sift;F.onsubmit=e=>{e.preventDefault();sift()};
+const u=new URLSearchParams(location.search);if(u.get('q')){q.value=u.get('q');sift()}}}
 
 /* ---- full accounts: one by one, or all of them; the choice is kept */
 {const D=$$('details.acc'),b=$('[data-all]');if(b){const set=(v,keep)=>{D.forEach(d=>d.open=v);b.setAttribute('aria-pressed',v);b.textContent=v?'Close the full accounts':'Open every full account';if(keep)try{localStorage['sb-full']=v?1:''}catch{}};

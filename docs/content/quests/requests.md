@@ -294,7 +294,7 @@ The first fish is at the Oasis, on a wall beside the workshop behind Clyde's hut
 
 There are ten of them, and it is always the same fish. One is on a wooden lookout above the dunes. One hangs in an abandoned room over an iron bed, and beside the bed a dead body sits against the wall. She finds others on a slab of concrete that sticks out of the sand, in a dark cave, and on a cracked wall at the edge of the ruined city, where Naytibas are about. Further in one is painted between the empty windows of a house, and one behind bars, where the sun falls through in stripes. The last is on a green refuse container, among full rubbish bags.
 note: The Data Bank keeps the ten pictures under names such as “Vibrant Fish”, “Graceful Fish”, “Mysterious Fish” and “Dreaming Fish”.
-note: The sea that once lay here was turned into land when humanity began to rebuild the climate, and a city was built on it.
+note: Only the notice of the club says that the desert was once a sea. When EVE asks Adam what it was like before the Colony Extinction, he answers: “It was a dense forest.”
 
 ## precious-treasure
 title: Precious Treasure

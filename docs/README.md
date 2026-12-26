@@ -10,7 +10,7 @@ Edit the texts in `content/`, then run:
 
     python3 docs/build.py
 
-It needs Python 3.12 or newer and nothing else, takes about a second, and writes every `.html` file and the search index again. Do not edit the `.html` files; they are overwritten.
+It needs Python 3.12 or newer, Node.js and Prettier (`npm install -g prettier`). It takes a few seconds, writes every `.html` file and the search index again, and reformats the pages with Prettier. Do not edit the `.html` files; they are overwritten.
 
 If something in the content is wrong, the build lists every mistake with its file and line, writes nothing and ends with status 1. It reports:
 
@@ -24,10 +24,12 @@ If something in the content is wrong, the build lists every mistake with its fil
 | `content/people/`, `places/`, `enemies/`, `world/` | The articles |
 | `content/quests/` | Side missions, requests, optional bosses and encounters |
 | `content/transcripts.json` | The dialogue, scene by scene |
+| `../story/free_conversations.md` | The talks outside missions and side stories. Every line has the form `- Name: “…”`; `tools/talks.py` reads it |
 | `content/quest_transcripts.json` | The dialogue of the side stories, by the address of the entry (`fallen-angel`) |
 | `content/databank.json`, `items.json`, `quest_log*.json` | The game's own texts |
 | `content/pictures.tsv`, `content/pics/` | Which picture belongs to which scene, with video and second; `pictures_4k.tsv` names the 4K source where there is one |
 | `assets/css/`, `js/`, `fonts/` | Style, scripts and typefaces |
+| `../dialogue.md` | All the dialogue as one text; written by `build.py` |
 | `assets/data/` | Search index and dialogue for the browser; written by `build.py` |
 | `assets/img/scenes/` | Stills of the scenes. `-s` at the end of a name is the small version, here and in the folders below |
 | `assets/img/enemies/`, `items/`, `suits/`, `missions/` | Data Bank pictures, item icons, Nano Suits, mission headers |

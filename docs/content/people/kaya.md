@@ -22,6 +22,13 @@ EVE finds the bike among the scrap. Service Drones have taken it to pieces. The 
 ## Kara
 The shop has its name from two sisters. The elder, Kara, is somewhere out in the desert, and Kaya hopes that she is alive. They were attacked by a monster in the north of the Great Desert, and since that day the area has been closed.
 
+### The name of the shop
+“Kaya... is your shop called Sisters' Junk?” EVE asks on one of her visits. “Oh, did you see the sign?” says Kaya. “Well, not anymore... But, it's not like I can just change the name.” “No, that's... I'm sorry, that was thoughtless of me.” “My sister... She's alive out there, I know it. She'll be back soon. I have faith.”
+
+Later the shop is doing better, and she thanks EVE for it. “If my sister was here to help, we would be much better stocked.” “I understand,” says EVE. “I have someone who is almost like a sister to me. Your sister sounds like a smart businesswoman.” “My sister's name is Kara. Kara... She's strong and decisive. So, I believe she's out there, somewhere. She has to be.”
+
+Another time EVE has to call her twice. “Oh, Angel. I'm sorry... I was just thinking about my sister. I hope she comes back soon... I'm tired of waiting. I have felt she's closer to me, lately. It's a big relief, and it's all thanks to you, Angel.” EVE hesitates. “That's... That's good to hear.”
+
 ### Encounter
 EVE goes there, kills the Behemoth and finds Kara's body. Her Memorystick is intact, and EVE brings it to the shop. “Actually, I figured this would happen,” says Kaya. “I was just hoping for the best. But, I guess all I was doing was just denying reality.” She keeps the Memorystick. “Her memory will live on in me, running our establishment together...”
 

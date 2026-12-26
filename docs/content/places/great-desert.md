@@ -1,7 +1,7 @@
 title: The Great Desert
 tag: A city under the sand
 lead: A sea of orange dunes behind Exile's Passage, under which a whole city lies buried. Xion sends its convicts here, scavengers and Sentinels lose their lives here, and a sandstorm has stood over the ruins for longer than anybody can remember.
-fact: Was once | A sea, later a terraformed city
+fact: Was once | A dense forest, says Adam; a sea, says a notice in Xion
 fact: Way in | Exile's Passage, or by air
 fact: Known for | A sandstorm that never moves on
 fact: Below it | Matrix 11 and Abyss Levoire
@@ -14,8 +14,12 @@ For the people of Xion the desert is above all a sentence. The gate that leads t
 
 ## History
 
-### Sea, city, sand
-Everything here has been something else. Where the dunes lie there was once a sea. When mankind began to rebuild the climate, the water was turned into land and a city was built on it, with broad roads, a Solar Tower, and an opera house in which a singer named Enya performed. The posters of her concerts are still there.
+### Forest, city, sand
+Everything here has been something else. EVE asks about it on her way across the dunes. “What was it like before the Colony Extinction?” “It was a dense forest,” says Adam. “From above, it practically looked like a sea of trees.” After a moment he adds: “But... the wars ruined everything.”
+
+A notice on the board in Xion tells it differently. “Fish in a sandy desert?” it asks. “Well, surprise, surprise! The desert was once a vast sea before the Final War.” It comes from a photography club that is advertising its hunt for painted fish. Nobody in the game sets the two accounts side by side. Adam saw the old world himself, and so his word weighs more.
+
+There was a city here as well, and it is the only one of the three that can still be touched. It had broad roads, a Solar Tower, and an opera house, the Eidos Arts Center, in which an artificial actress named Enya sang the main part in “Madama Machine”. The announcements of the performance are still there. How the city and the forest lay beside each other is never explained.
 
 The Colony Extinction ruined the city and poisoned the sand. The machines of the terraforming system went on running with a fault in them, and since then they have kept a sandstorm turning over the ruins without a break. The storm is therefore no weather but a defect.
 

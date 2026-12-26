@@ -27,7 +27,7 @@ Many stand off the road: behind a wall that has to be broken, on a roof, under w
 Most boxes need nothing but EVE herself. She kicks or cuts them open, or bends down and forces the catch, as she does with one in the Rotten Labyrinth that holds a Fusion Cell (6.11). “Lucky us! I spy a supply box,” says Adam of one that stands open behind a Hive (6.7b).
 
 ### Symbol sequence
-A few boxes ask for a row of directions to be entered in the order shown, against the clock. A small number of mistakes is allowed. A stricter kind times every press by itself. Boxes of this sort turn up in Eidos 7, Xion, the Wasteland and Altess Levoire.
+A few boxes ask for a row of directions to be entered in the order shown, against the clock. A small number of mistakes is allowed. A stricter kind times every press by itself. Boxes of this sort turn up in Eidos 7, Xion, the Wasteland, Altess Levoire, Matrix 11 and on Spire 4.
 
 ### Passcode
 A passcode lock wants six Greek letters, chosen from a panel of twelve. The code is usually on the Memorystick of somebody who did not get away: a dead soldier or Scavenger, or a small broken robot, lying somewhere in the same area. A panel glowing red means that EVE does not know the code yet. Once she has read it, it is kept in the Data Bank.
@@ -57,7 +57,7 @@ Fifteen of the codes open boxes and lockers. Others of the same kind open gates 
 ### Number codes and tricks
 Some locks have nothing to do with soldiers' codes. A red chest in Bar 99 on Silent Street opens to the number 1228, which reaches EVE through a request from the bulletin board. A fishing chest in a cave pool near the Wasteland's Solar Tower takes a number found in a notice.
 
-Other boxes are not locked but hard to reach. A crate hangs from a chain that must be shot through. A container drops only when balls have been rolled on to their plates. A chest appears after trolleys have been pushed into place and flying targets shot down. Lasers, moving blocks and lifts guard others.
+Other boxes are not locked but hard to reach. A crate hangs from a chain that must be shot through. In the Wasteland a box is freed when two golden balls have been rolled on to their discs, and on Spire 4 a container drops when four plates have been filled in the same way. A chest appears after trolleys have been pushed into place and flying targets shot down. Lasers, moving blocks and lifts guard others.
 
 ### Sealed boxes
 The high-security boxes are wrapped in a barrier of light, stretched round them like the tape round a forbidden place. Kicking and cutting do nothing. The Drone must have its Hacking Tool, which costs one Drone Upgrade Module and can be fitted once Lily is able to work on the Drone after Eidos 7. Then the Drone undoes the seal as EVE comes up.

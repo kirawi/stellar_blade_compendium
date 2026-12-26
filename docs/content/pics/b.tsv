@@ -4,7 +4,7 @@
 13260	scene:8.1,person:lily	EVE, Adam and Lily stand together beside the ship and take stock of the damage
 13230	scene:8.1	One of the Tetrapod’s engines blazes white inside the yellow murk of the sandstorm
 13326	scene:8.2,place:great-desert	EVE runs alone over rippled orange dunes towards a flat-topped outcrop of rock
-13338	scene:8.2,place:great-desert	Below red crags EVE crosses the dunes, a huge piece of metal wreckage half buried beyond
+13338	scene:8.2,place:great-desert	EVE runs over the dunes towards bare rocks and a huge piece of metal wreckage half buried in the sand
 13314	scene:8.2,place:great-desert,person:drone	EVE sets out with the Drone across a hazy slope of sand towards distant ruins
 13422	scene:8.3	EVE and Shael face each other before a stone tower, Shael’s long spear planted upright
 13368	scene:8.3	Shael, masked in red, looks steadily at EVE at the entrance of Abyss Levoire
@@ -21,10 +21,10 @@
 13740	scene:8.4b,place:abyss-levoire	EVE works a terminal in the control room, its green screen glowing over the littered desk
 13668	scene:8.4b	EVE takes aim with the gun on her arm at red shapes across the dark lobby
 13710	scene:8.4b,enemy:defiler	A tall red Defiler looms in a doorway as EVE levels her gun at it
-13788	scene:8.4b	The white gate has slid open and EVE steps into the light beyond it
-13806	scene:8.4c,place:abyss-levoire	Inside a vast cylinder hundreds of glowing teal capsules point inwards at the narrow gangway
+13788	scene:8.4b	EVE stands before the white gate and its green screen in a bright beam of light
+13806	scene:8.4c,place:abyss-levoire	Inside a vast cylinder hundreds of glowing teal capsules point inwards at the narrow gangway where EVE stands
 13842	scene:8.4c,place:abyss-levoire	A hunched, many-limbed Naytiba rears before the ring of capsules as EVE takes aim
-13836	scene:8.4c,place:abyss-levoire	EVE runs along the broken decks that stretch down the middle of the capsule cylinder
+13836	scene:8.4c,place:abyss-levoire	EVE runs along the broken decks in the middle of the capsule cylinder, past a fire on the next one
 13818	scene:8.4c	EVE aims along the gangway, surrounded on every side by glass capsules
 13878	scene:8.4c	EVE fires at point-blank range in a dark hall where fog lies knee-deep
 14076	scene:8.5,place:abyss-levoire	A net of red and yellow laser beams crosses the deep pit in front of EVE
@@ -33,9 +33,9 @@
 14106	scene:8.5	EVE balances along a narrow beam, seen from above, while the pit glows red below
 13938	scene:8.5,place:abyss-levoire	EVE looks out from a railed gallery over a wide blue-lit hall of machinery
 14160	scene:8.6,place:abyss-levoire	Trees have grown up in a room of brown-gold light where EVE crouches among the roots
-14238	scene:8.6,place:abyss-levoire	EVE leaps towards a round platform hanging in the misty shaft of the collapsed wing
-14196	scene:8.6,place:abyss-levoire	EVE climbs a glowing yellow mesh beside a red honeycomb of metal
-14280	scene:8.6	EVE swings on a hanging rope through the pale beam of a floodlight
+14238	scene:8.6,place:abyss-levoire	EVE stands on a round platform that hangs in the misty shaft of the collapsed wing
+14196	scene:8.6,place:abyss-levoire	EVE runs along a wall of red and yellow metal mesh
+14280	scene:8.6	EVE hangs from a rope in the pale beam of a floodlight
 14304	scene:8.6,enemy:infector	An Infector with a swollen red head lurches at EVE as she fires
 14358	scene:8.6	EVE runs through green haze towards an open hatch with yellow light behind it
 14388	scene:8.7,enemy:maelstrom,place:abyss-levoire	The Maelstrom hangs before a huge glowing machine, a wheel of flesh with a round mouth
@@ -81,7 +81,7 @@
 15246	scene:10.2,place:eidos-9	The Tetrapod flies in over the drowned towers and the great Ferris wheel of Eidos 9
 15252	scene:10.2,place:eidos-9	Rooftops, a broken overpass and rusted girders stand out of the water in pink haze
 15318	scene:10.2,enemy:hydra	A pink Hydra floats above EVE on the sunken road, its long arms curling
-15414	scene:10.2,enemy:hydra	EVE strikes at a Hydra that hangs low over the road with trailing arms
+15414	scene:10.2,enemy:hydra	EVE brings a Hydra down on the road, its trailing arms curling up round her
 15726	scene:10.2,enemy:hydra	A great purple Hydra swoops down on EVE on the grassy island
 15450	scene:10.2,enemy:cocoon	EVE dodges across the road beneath the spiked orange bud of a Cocoon
 15648	scene:10.2,enemy:cocoon	EVE cuts at the thick trunk of a Cocoon rooted on a fenced roof
@@ -123,7 +123,7 @@
 16962	scene:11.3,place:spire-4	EVE sits by the burner at a camp under a yellow Orca sheet while Lily speaks
 16908	scene:11.3,place:spire-4	EVE stands on a metal grating at the edge of a deep rocky crack under the dam
 16896	scene:11.3	EVE walks through a great round pipe towards the heaps of debris beyond
-16920	scene:11.3	EVE crosses a walkway beside a long row of red warning stripes
+16920	scene:11.3	EVE walks over a metal grating between long rows of red warning stripes
 17310	scene:11.4,place:spire-4	EVE stands before the open mouth of the Hypertube, a long bright shaft of rings
 17334	scene:11.4,place:spire-4	EVE drops into the great tube, its walls striped with yellow and red
 17364	scene:11.4	EVE slides down the Hypertube on her heels, bursting through debris in a shower of sparks
@@ -145,11 +145,11 @@
 17832	scene:11.6	At a camp EVE stretches her arms and asks Lily whether she is thinking about the Colony
 17922	scene:11.7,place:spire-4	Wrecked lorries burn all over the wide yard outside the Raphael Space Center
 18228	scene:11.7,place:spire-4	Under a great open ring in the roof the shaft of the orbit elevator climbs out of sight
-18138	scene:11.7,enemy:heavy-droid	Two Heavy Droids with red shields advance on EVE through the contaminated hall
+18138	scene:11.7,enemy:heavy-droid	Three Heavy Droids with red shields close in on EVE in the contaminated hall
 18102	scene:11.7,enemy:droid	EVE cuts at a Droid beneath a wall of departure boards
 18054	scene:11.7,place:spire-4	Grey roots hang down the walls, the contamination thick inside the space centre
 18060	scene:11.7,person:drone	The Drone hovers beside EVE as she gazes up into the shaft
-17964	scene:11.7	EVE slides at a crouching creature beside a burning lorry
+17964	scene:11.7	EVE vaults over a crouching machine creature beside a burning lorry
 18354	scene:11.8,enemy:belial	Belial swings a burning saw at EVE amid rings of blue light
 18510	scene:11.8,enemy:belial	Belial stands with lightning dancing over its frame, the number 04 on its back
 18432	scene:11.8,enemy:belial	Belial advances with its lamp burning red and a saw on each arm
@@ -185,7 +185,7 @@
 19842	scene:11.12	EVE stands, sword drawn, and searches the wall after hearing something
 19890	scene:11.13,place:spire-4	An enormous weeping cherry hangs glowing over the Vermillion Garden
 19932	scene:11.13,enemy:karakuri	Karakuri’s painted doll face with yellow eyes peers over a rock, raw flesh behind it
-20004	scene:11.13,enemy:karakuri	Karakuri’s white limbs and black hooped head tower over EVE in the red garden
+20004	scene:11.13,enemy:karakuri	Karakuri towers over EVE in the red garden, white arms spread below its great dark ring
 19956	scene:11.13,enemy:karakuri,place:spire-4	Karakuri stands before its great dark ring across a garden of red grass and yellow stones
 20064	scene:11.13,enemy:karakuri	EVE grapples Karakuri close among the fallen pink petals
 19902	scene:11.13,person:eve	EVE holds out her hand among the blossoms and says that she smells flowers
@@ -198,7 +198,7 @@
 20664	scene:11.15,enemy:democrawler	Under rings of green light Democrawler rears up with its ball of heads
 20508	scene:11.15,enemy:democrawler	Democrawler up close in the green light: a heap of black human heads on pale limbs
 20460	scene:11.15,place:spire-4	The dark control room at the top of the tower is choked with cables
-20538	scene:11.15,enemy:democrawler	A ring of white lightning flares as Democrawler attacks
+20538	scene:11.15,enemy:democrawler	EVE raises her sword against Democrawler, which towers over her on pale limbs and jointed metal legs, one clawed arm reaching out
 20760	scene:11.15,enemy:demogorgon	A grey hand as large as a car closes round EVE
 20796	scene:11.16,enemy:demogorgon	Demogorgon spreads its wings and tendrils around the head of the tower in space
 20850	scene:11.16,enemy:demogorgon	Demogorgon fills the view, four-winged, its great eye shut above the Earth
@@ -231,7 +231,7 @@
 21522	scene:12.3,enemy:unidentified-naytiba	EVE drives her sword into the creature’s shoulder in a gush of blood
 21534	scene:12.3,enemy:unidentified-naytiba	The creature’s shoulder splits open beneath its black and gold feathers
 21564	scene:12.3	A red column of blood shoots up where the pale figure was
-21516	scene:12.3,enemy:unidentified-naytiba	High under the dome EVE swings her sword at the winged creature
+21516	scene:12.3,enemy:unidentified-naytiba	High under the dome EVE and the winged creature hurtle through the air
 21582	scene:12.3,person:mann	Mann lies wounded on the floor and tells EVE to go to Orcal
 21696	scene:12.4,person:orcal,place:xion	Orcal lies dying on the steps of the Hyper Drive, his robe gone
 21678	scene:12.4,person:orcal	Red rings glow in raw flesh below Orcal’s grey beard as he says he is not human

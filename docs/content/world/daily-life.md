@@ -21,6 +21,8 @@ In the camps a machine named Cellinium supplies small bottles, and everywhere in
 ### Cans
 There are 49 kinds of can, and their labels are the most cheerful texts that the old world has left behind. Cryo promises glacial water from the North Pole, Liquid Fire warns that it is only fire, and Behemoth Black invites people to worship a monster. Moonwell contains water from the bottom of a lunar sea, and Starwell water from the condensers of the Colony. Both were brought down to Earth by Drop Pod.
 
+EVE finds her first one in Eidos 7. “What is this? It doesn't seem useful, but it looks intriguing. I'll look into it later.” Lily later explains to her what a can is, and builds a cabinet for the collection.
+
 Most people see nothing in cans but aluminium. In their coating, however, are Nano Elements with small amounts of data, because drinks companies once sold them as digital collector's items. For somebody who wants to know how people lived, they are worth more than scrap.
 
 ## Trade and work

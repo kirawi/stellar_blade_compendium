@@ -38,8 +38,8 @@ i00972	IwZpOZ8rPZg	972		scene:2.3,place:eidos-7	EVE crosses a fallen steel girde
 i01044	IwZpOZ8rPZg	1044		scene:2.4	EVE holds the Fusion Cell, a clear cylinder streaming green light
 i01026	IwZpOZ8rPZg	1026		scene:2.4,place:eidos-7	A rusted yellow car with one lamp still burning stands on the wet road
 i01038	IwZpOZ8rPZg	1038		scene:2.4,person:drone	Adam’s Drone hovers close, its single white lamp lit in the dim street
-i01104	IwZpOZ8rPZg	1104		scene:2.4	Creatures on long, jointed legs burst up through the broken asphalt in a shower of stones and dust
-i01128	IwZpOZ8rPZg	1128		scene:2.5,place:eidos-7	EVE hangs from a bar high on a house front, beside big red Russian letters
+i01104	IwZpOZ8rPZg	1104		scene:2.4,enemy:creeper	Creepers on long, jointed legs burst up through the broken asphalt in a shower of stones and dust
+i01128	IwZpOZ8rPZg	1126		scene:2.5,place:eidos-7	EVE leaps for a bar high on a house front, below big red Russian letters
 i01212	IwZpOZ8rPZg	1212		scene:2.5,place:eidos-7	The street ahead has split apart, leaving a wide chasm of broken slabs
 i01194	IwZpOZ8rPZg	1194		scene:2.5,place:eidos-7	EVE stands at an old piano in the dim, ruined library, with full shelves on both sides
 i01290	IwZpOZ8rPZg	1290		scene:2.6,place:eidos-7	EVE sits at the Supply Camp in the Parking Tower, beside vending machines and a lit stove
@@ -47,7 +47,7 @@ i01308	IwZpOZ8rPZg	1308		scene:2.6	By the stove, EVE listens as Adam says what r
 i01338	IwZpOZ8rPZg	1338		scene:2.6,person:eve	EVE lifts her head and promises that she will repay him
 i01374	IwZpOZ8rPZg	1374		scene:2.7,enemy:abaddon	Abaddon stands on the wet roof, its two horns closed into a ring above its body
 i01434	IwZpOZ8rPZg	1434		scene:2.7,enemy:abaddon	Abaddon rears close, horned ring and thorned blade sharp against the dark sky
-i01398	IwZpOZ8rPZg	1398		scene:2.7,enemy:abaddon	EVE fights Abaddon at close quarters on the rooftop car park
+i01398	IwZpOZ8rPZg	1397		scene:2.7,enemy:abaddon	EVE fights Abaddon at close quarters on the rooftop car park
 i01446	IwZpOZ8rPZg	1446		scene:2.7,enemy:abaddon	Abaddon’s body splits open from below in a spray of dark blood
 i01464	IwZpOZ8rPZg	1464		scene:2.7	Wet and tired, EVE says that it was not an Alpha Naytiba
 i01506	IwZpOZ8rPZg	1506		scene:2.8,place:eidos-7	Beyond the roof’s edge, a stretch of the city lies flooded beside an old transport line
@@ -55,7 +55,7 @@ i01716	IwZpOZ8rPZg	1716		scene:2.8,place:eidos-7	EVE searches an old yellow car 
 i01758	IwZpOZ8rPZg	1758		scene:2.8	Under black water, a dead soldier still kneels before a rusted door
 i01788	IwZpOZ8rPZg	1788		scene:2.8,place:eidos-7	EVE swims through a drowned passage below a sign reading Entrance
 i01848	IwZpOZ8rPZg	1848		scene:2.8	In the red light of the camp chair, EVE says what the Colony teaches about Earth
-i01698	IwZpOZ8rPZg	1698		scene:2.8,enemy:dozer	EVE fights a Dozer on the road, its wide flat head swinging above her
+i01698	IwZpOZ8rPZg	1700		scene:2.8,enemy:dozer	EVE crouches to strike at a Dozer on the road, its wide, toothed head hanging over her
 i01944	IwZpOZ8rPZg	1944		scene:2.9,place:eidos-7	The old blue monorail car marked Eidos VII glides into the station out of the haze
 i02004	IwZpOZ8rPZg	2004		scene:2.9,place:eidos-7	A colossal stone woman with one arm raised stands beside the monorail track in golden light
 i02028	IwZpOZ8rPZg	2028		scene:2.9,place:eidos-7	Drowned towers of the city stretch away into a pale golden haze
@@ -66,14 +66,14 @@ i02244	IwZpOZ8rPZg	2244		scene:2.10	At the camp EVE asks the Drone why Adam save
 i02358	IwZpOZ8rPZg	2358		scene:2.10,place:eidos-7	A great clock stands against the brown sky beside EVE and the Drone
 i02412	IwZpOZ8rPZg	2412		scene:2.10,place:eidos-7	EVE hangs from a cable over a deep, overgrown gap between broken buildings
 i02448	IwZpOZ8rPZg	2448		scene:2.10,place:eidos-7	EVE stands at the locked gate of a club under its lit blue sign
-i02376	IwZpOZ8rPZg	2376		scene:2.10,enemy:creeper	A Creeper stands on its long, thin legs in the wet, overgrown grass
+i02376	IwZpOZ8rPZg	2377		scene:2.10,enemy:creeper	EVE among red Creepers in the wet, overgrown grass
 i02694	IwZpOZ8rPZg	2694		scene:2.11,place:eidos-7	A tall clean door bearing the Eidos mark opens into the Hall of Records
 i02730	IwZpOZ8rPZg	2730		scene:2.11	A huge curved screen of small panels looms at the far end of the Hall
 i02832	IwZpOZ8rPZg	2832		scene:2.11	EVE stands at the ringed Hyper Drive in the middle of the Hall
 i02838	IwZpOZ8rPZg	2838		scene:2.11,person:drone	With the Drone beside her, EVE turns away from the drive with the Hyper Cell
 i02634	IwZpOZ8rPZg	2634		scene:2.11,place:eidos-7	The tall victory monument rises over the Hall of Records among ruined blocks
 i02904	IwZpOZ8rPZg	2904		scene:2.12,enemy:corrupter	The Corrupter charges, its head a mass of black needles glowing poison green
-i02940	IwZpOZ8rPZg	2940		scene:2.12,enemy:corrupter	EVE faces the Corrupter as its needle head bristles and drips in the street
+i02940	IwZpOZ8rPZg	2939		scene:2.12,enemy:corrupter	The Corrupter’s head, spiked and glowing green, looms over EVE in the street
 i02952	IwZpOZ8rPZg	2952		scene:2.12,enemy:corrupter	EVE swings her blade into the Corrupter amid a burst of green slime
 i03060	IwZpOZ8rPZg	3060		scene:2.13,place:eidos-7	A colossal stone figure stands among tall cranes over the ruins of the Construction Zone
 i03468	IwZpOZ8rPZg	3468		scene:2.13,place:eidos-7	EVE and the Drone stand at the broken edge, looking over towers lost in golden haze
@@ -85,13 +85,13 @@ i03384	IwZpOZ8rPZg	3384		scene:2.13,enemy:cricket-slasher	A tall, thin Cricket S
 i03702	IwZpOZ8rPZg	3702		scene:2.14	In the dark of the sewers, points of light rise round EVE beside a pale dead body
 i03846	IwZpOZ8rPZg	3846		scene:2.14,place:eidos-7	Water pours into a round, mossy shaft deep under the city
 i03750	IwZpOZ8rPZg	3750		scene:2.14,enemy:barnacle	A pale, crusted Barnacle advances on EVE in a dripping underground hall
-i03762	IwZpOZ8rPZg	3762		scene:2.14,enemy:barnacle	EVE faces a Barnacle hunched behind its great rounded shield
+i03762	IwZpOZ8rPZg	3762		scene:2.14,enemy:barnacle	EVE, sword drawn, faces a Barnacle that stands upright behind its great crusted shield
 i03936	IwZpOZ8rPZg	3936		scene:2.14	EVE wades up a tunnel towards a square of daylight
 i03954	IwZpOZ8rPZg	3954		scene:2.15,place:eidos-7	An old Drop Pod lies half sunk in the red-brown earth of the crater
 i04038	IwZpOZ8rPZg	4038		scene:2.15,place:eidos-7	EVE halts before the wrecked pod of the 5th Airborne Squad in the bowl of the crater
 i04104	IwZpOZ8rPZg	4104		scene:2.16,enemy:gigas	Gigas, a stony giant with a spiked wheel for a head, raises two burning fists
 i04086	IwZpOZ8rPZg	4086		scene:2.16,enemy:gigas	The huge stone body of Gigas lumbers towards EVE across the crater floor
-i04116	IwZpOZ8rPZg	4116		scene:2.16,enemy:gigas	EVE clings to the spiked wheel of Gigas and tears it open
+i04116	IwZpOZ8rPZg	4117		scene:2.16,enemy:gigas	EVE clings to the spiked wheel of Gigas and drives her sword into it
 i04164	IwZpOZ8rPZg	4164		scene:2.16,person:drone	EVE holds up the first Alpha Core, a dark red ball, before the Drone
 i04236	IwZpOZ8rPZg	4236		scene:2.17,person:lily	Lily salutes smartly and reports as Engineering Support of the 5th Airborne Squad
 i04218	IwZpOZ8rPZg	4218		scene:2.17,person:lily	Lily, freckled, with short red-brown hair, answers that the distress signal was hers
@@ -150,20 +150,20 @@ i06264	IwZpOZ8rPZg	6264		scene:4.3,person:royal-guards	Royal Guard Quiel, red-ma
 i06282	IwZpOZ8rPZg	6282		scene:4.3,place:altess-levoire	The tall blue sign of Altess Levoire shines on the dark face of the cliff
 i06324	IwZpOZ8rPZg	6324		scene:4.3,person:royal-guards	Quiel swings her spear in a wide red arc as she duels EVE
 i06348	IwZpOZ8rPZg	6348		scene:4.3,person:royal-guards	Quiel stands aside after the duel and tells EVE that she has hope
-i06378	IwZpOZ8rPZg	6378		scene:4.4,place:altess-levoire	EVE stands in a round lift lined with blue screens under the sign of Eidos
+i06378	IwZpOZ8rPZg	6378		scene:4.4,place:altess-levoire	EVE walks into a round lift lined with blue screens, under the sign of Eidos
 i06420	IwZpOZ8rPZg	6420		scene:4.4	EVE reaches back for the sword folded in her hair, and it does not answer
 i06456	IwZpOZ8rPZg	6456		scene:4.4,place:altess-levoire	EVE switches on her torch and walks down a ramp into the dark
 i06534	IwZpOZ8rPZg	6534		scene:4.5,place:altess-levoire	A purification scanner floods the passage with turquoise light and sweeps over EVE
 i06540	IwZpOZ8rPZg	6540		scene:4.5,place:altess-levoire	The scanner’s honeycomb turns red as it refuses EVE
-i06552	IwZpOZ8rPZg	6552		scene:4.5	EVE swings across a dark trench on a hanging rope
+i06552	IwZpOZ8rPZg	6552		scene:4.5	EVE swings on a rope across a dark trench
 i06570	IwZpOZ8rPZg	6570		scene:4.5,enemy:test-subject	A red body bag bursts apart against a sealed door marked Eidos
 i06588	IwZpOZ8rPZg	6588		scene:4.6,place:altess-levoire	Hundreds of blue-lit capsules ring a vast drum, all pointing at the narrow bridge through it
 i06606	IwZpOZ8rPZg	6606		scene:4.6,place:altess-levoire	EVE walks the narrow bridge between tier upon tier of capsules
 i06660	IwZpOZ8rPZg	6660		scene:4.6,place:altess-levoire	A lit camp stands before a window where something burns orange behind the glass
 i06618	IwZpOZ8rPZg	6618		scene:4.6,enemy:test-subject	Red body bags burst into flame on the narrow bridge among the capsules
 i06690	IwZpOZ8rPZg	6690		scene:4.6b,place:altess-levoire	EVE moves through the dark Security Center, lit blue at its far end by the screens of its control room
-i06756	IwZpOZ8rPZg	6756		scene:4.6b	EVE stands in the control room over the bloody remains of the creature she has killed
-i06810	IwZpOZ8rPZg	6824		scene:4.6c,place:altess-levoire	Loose metal panels marked with crosses, circles and triangles hang in a bottomless shaft
+i06756	IwZpOZ8rPZg	6755		scene:4.6b	EVE walks through the control room towards the bloody remains of the creature she has killed
+i06810	IwZpOZ8rPZg	6810		scene:4.6c,place:altess-levoire	EVE stands on one of the marked metal panels that hang in a bottomless shaft
 i06870	IwZpOZ8rPZg	6870		scene:4.6c	EVE crouches with her torch below large black handwriting on the wall: For HUMANS! For LIFE!
 i07008	IwZpOZ8rPZg	7008		scene:4.6d,place:altess-levoire	Tall specimen tanks and a hanging generator fill the blue, misty preservation lab
 i07104	IwZpOZ8rPZg	7104		scene:4.6d,place:altess-levoire	A mirrored laser beam strikes the round generator between two rows of specimen tanks
@@ -217,14 +217,14 @@ i08646	IwZpOZ8rPZg	8646		scene:6.2,place:matrix-11	A dead man in red work clothe
 i08712	IwZpOZ8rPZg	8712		scene:6.2,enemy:skulling	EVE cuts into a Skull, the tentacles of its Skulling flailing round her
 i08802	IwZpOZ8rPZg	8802		scene:6.3,enemy:hive	EVE fires a blue beam into a Hive that blocks a subway carriage from floor to ceiling
 i08772	IwZpOZ8rPZg	8772		scene:6.3,place:matrix-11	EVE lingers in a dark carriage and wonders how long since a piano sounded here
-i08904	IwZpOZ8rPZg	8904		scene:6.3,enemy:skulling	EVE fights a large tentacled Skull in a red-lit stretch of tunnel
+i08904	IwZpOZ8rPZg	8900.5		scene:6.3,enemy:skulling	A large tentacled Skull bends over the rubble in a red-lit stretch of tunnel
 i08964	IwZpOZ8rPZg	8964		scene:6.4,place:matrix-11	Headlights blaze at the end of the tunnel as a runaway subway car bears down
 i09072	IwZpOZ8rPZg	9072		scene:6.4,place:matrix-11	Great stained gates open on the Landfill, its black water choked with rubbish
 i09078	IwZpOZ8rPZg	9078		scene:6.4,enemy:skulling	One of the walking dead lunges at EVE in the shallow black water
 i09150	IwZpOZ8rPZg	9150		scene:6.4	The chest in the black water springs open and lights up before EVE
 i09312	IwZpOZ8rPZg	9312		scene:6.5,place:matrix-11	Arms spread, EVE walks a single rail over a shaft with no visible bottom
 i09258	IwZpOZ8rPZg	9258		scene:6.5	EVE kneels beside a dead woman, pale as a doll, propped against the tunnel wall
-i09438	IwZpOZ8rPZg	9438		scene:6.5	A hanging subway car marked Matrix XI falls away with EVE scrambling on it
+i09438	IwZpOZ8rPZg	9440		scene:6.5	A subway car marked Matrix XI falls away below EVE, who hangs from a rope
 i09336	IwZpOZ8rPZg	9336		scene:6.5	A dead body walked by a Skulling rises over EVE on the rail bridge
 i09546	IwZpOZ8rPZg	9546		scene:6.6,place:matrix-11	EVE sits down in the red light of a supply camp beside its vending machine
 i09564	IwZpOZ8rPZg	9564		scene:6.6	EVE rests with folded arms while Adam and Lily quarrel over who navigates
@@ -235,7 +235,7 @@ i09876	IwZpOZ8rPZg	9876		scene:6.7b,place:matrix-11	A camp against a hut front, 
 i09786	IwZpOZ8rPZg	9786		scene:6.7b,enemy:skull-fighter	A Skull Fighter with a long-shafted blade sprawls towards EVE between steel drums
 i09840	IwZpOZ8rPZg	9840		scene:6.7b,enemy:hive	A Hive grown across the tunnel flares at its centre
 i09918	IwZpOZ8rPZg	9918		scene:6.8,enemy:stalker	The Stalker crouches on the rails in a patch of daylight, long arms spread wide
-i09966	IwZpOZ8rPZg	9966		scene:6.8,enemy:stalker	The Stalker rears up, its hollow sawing head glowing red above EVE
+i09966	IwZpOZ8rPZg	9964		scene:6.8,enemy:stalker	The Stalker rears up over EVE, long arms spread wide
 i09930	IwZpOZ8rPZg	9930		scene:6.8,enemy:stalker,place:matrix-11	EVE faces the Stalker in the factory-sized Rail Yard, yellow machinery behind it
 i10002	IwZpOZ8rPZg	10002		scene:6.8,enemy:stalker	EVE rides on the Stalker’s back with her sword driven into it
 i10038	IwZpOZ8rPZg	10038		scene:6.8b,place:matrix-11	A whole subway car rests high on the yellow arms of a giant vehicle
@@ -248,7 +248,7 @@ i10500	IwZpOZ8rPZg	10500		scene:6.10,place:matrix-11	The great sewer hall has be
 i10260	IwZpOZ8rPZg	10260		scene:6.10,place:matrix-11	A red-lit lift shutter framed with ivy stands on the far side of the hall
 i10302	IwZpOZ8rPZg	10302		scene:6.10	EVE fights one of the walking dead knee-deep in the sewer water
 i10806	IwZpOZ8rPZg	10806		scene:6.11,place:matrix-11	EVE walks a round brick drain lit from both sides
-i10662	IwZpOZ8rPZg	10662		scene:6.11,enemy:hive	A Hive sprawls with its tentacles across the passage as EVE attacks it
+i10662	IwZpOZ8rPZg	10664		scene:6.11,enemy:hive	A Hive, a knot of red flesh and roots, hangs before a barred gate as EVE comes near
 i10686	IwZpOZ8rPZg	10686		scene:6.11,place:matrix-11	Raw, fleshy growth has swallowed the wall and part of a gate
 i10704	IwZpOZ8rPZg	10704		scene:6.11	Two of the walking dead with tentacled heads crowd EVE by a doorway
 i10998	IwZpOZ8rPZg	10998		scene:6.12,place:matrix-11	A shrine of photographs, flowers and hundreds of candles stands under a hanging lantern
@@ -259,7 +259,7 @@ i10902	IwZpOZ8rPZg	10902		scene:6.12,place:matrix-11	EVE and the Drone stand in 
 i11316	IwZpOZ8rPZg	11316		scene:6.13,enemy:hive	A great Hive, a knot of red flesh and roots, hangs across the sewer passage
 i11424	IwZpOZ8rPZg	11424		scene:6.13	EVE stands on a goods lift where three dead soldiers lie
 i11460	IwZpOZ8rPZg	11460		scene:6.13,enemy:hive	EVE slashes at a Hive that has closed the lift shaft
-i11310	IwZpOZ8rPZg	11316		scene:6.13,place:matrix-11	Red growth with a pale, swollen mass at its heart covers the walls of the second sewer
+i11310	IwZpOZ8rPZg	11310		scene:6.13,place:matrix-11	Red growth thickens along the brick walls of the second sewer
 i11508	IwZpOZ8rPZg	11508		scene:6.14	EVE at the camp by the Temporary Armory, ringed in red light
 i11532	IwZpOZ8rPZg	11532		scene:6.15,enemy:juggernaut	The Juggernaut, a swollen dead soldier with golden masks for a face, seen close
 i11544	IwZpOZ8rPZg	11544		scene:6.15,enemy:juggernaut	The huge Juggernaut heaves up from among the piled containers
@@ -270,7 +270,7 @@ i11832	IwZpOZ8rPZg	11832		scene:6.16,place:matrix-11	EVE stands on a stack of ye
 i11748	IwZpOZ8rPZg	11748		scene:6.16,place:matrix-11	Rail tracks slope down into dark water beneath a red-lit signal frame
 i11916	IwZpOZ8rPZg	11916		scene:6.16,enemy:hive	A Hive with a glowing, spiked mouth grows among the drowned carriages
 i11904	IwZpOZ8rPZg	11904		scene:6.16,person:eve	Dripping wet, EVE stands on a gantry and finds the swim a waste of time
-i11940	IwZpOZ8rPZg	11940		scene:6.16	Under water, EVE finds a drowned soldier beside a green door
+i11940	IwZpOZ8rPZg	11940		scene:6.16	Under water, EVE finds a drowned soldier against a green metal wall
 i12054	IwZpOZ8rPZg	12054		scene:6.17	EVE slides past an iron drum and strikes it as red figures close in
 i12042	IwZpOZ8rPZg	12042		scene:6.17,place:matrix-11	A heavy door drops shut in the red alarm light and EVE calls it a trap
 i12198	IwZpOZ8rPZg	12198		scene:6.17,place:matrix-11	The last camp sits between two iron stairways, ringed with red light
@@ -303,7 +303,7 @@ i12930	IwZpOZ8rPZg	12930		scene:7.3,person:lily	Lily drops her head bashfully at
 i12972	IwZpOZ8rPZg	12972		scene:7.4	Adam, EVE and Lily watch the hologram of Raven rise above the workbench
 i12984	IwZpOZ8rPZg	12984		scene:7.4	Raven, transparent and teal, lays a hand on her chest as she speaks
 i13014	IwZpOZ8rPZg	13014		scene:7.4	Raven’s long hair and grave face shimmer in teal light
-i13002	IwZpOZ8rPZg	13002		scene:7.4,place:xion	The three stand round Lily’s bench in the safehouse as the Legacy plays
+i13002	IwZpOZ8rPZg	13004		scene:7.4,place:xion	The three stand round Lily’s bench in the safehouse as the Legacy plays
 i13068	IwZpOZ8rPZg	13068		scene:7.4	The palm-sized Legacy tin marked 02 lies dark on the bench
 i13116	IwZpOZ8rPZg	13116		scene:7.5,person:adam	Adam turns to Lily as she cries blasphemy and sacrilege
 i13128	IwZpOZ8rPZg	13128		scene:7.5,person:adam	Adam looks sideways, serious, after saying that the truth need not be kind
@@ -315,7 +315,7 @@ i13266	IwZpOZ8rPZg	13266		scene:8.1,person:adam	Adam, with the engine damaged, a
 i13260	IwZpOZ8rPZg	13260		scene:8.1,person:lily	EVE, Adam and Lily stand together beside the ship and take stock of the damage
 i13230	IwZpOZ8rPZg	13230		scene:8.1	One of the Tetrapod’s engines blazes white inside the yellow murk of the sandstorm
 i13326	IwZpOZ8rPZg	13326		scene:8.2,place:great-desert	EVE runs alone over rippled orange dunes towards a flat-topped outcrop of rock
-i13338	IwZpOZ8rPZg	13338		scene:8.2,place:great-desert	Below red crags EVE crosses the dunes, a huge piece of metal wreckage half buried beyond
+i13338	IwZpOZ8rPZg	13338		scene:8.2,place:great-desert	EVE runs over the dunes towards bare rocks and a huge piece of metal wreckage half buried in the sand
 i13314	IwZpOZ8rPZg	13314		scene:8.2,place:great-desert,person:drone	EVE sets out with the Drone across a hazy slope of sand towards distant ruins
 i13422	IwZpOZ8rPZg	13422		scene:8.3	EVE and Shael face each other before a stone tower, Shael’s long spear planted upright
 i13368	IwZpOZ8rPZg	13368		scene:8.3	Shael, masked in red, looks steadily at EVE at the entrance of Abyss Levoire
@@ -332,10 +332,10 @@ i13698	IwZpOZ8rPZg	13698		scene:8.4b,place:abyss-levoire	EVE crosses the sand-st
 i13740	IwZpOZ8rPZg	13740		scene:8.4b,place:abyss-levoire	EVE works a terminal in the control room, its green screen glowing over the littered desk
 i13668	IwZpOZ8rPZg	13668		scene:8.4b	EVE takes aim with the gun on her arm at red shapes across the dark lobby
 i13710	IwZpOZ8rPZg	13710		scene:8.4b,enemy:defiler	A tall red Defiler looms in a doorway as EVE levels her gun at it
-i13788	IwZpOZ8rPZg	13788		scene:8.4b	The white gate has slid open and EVE steps into the light beyond it
-i13806	IwZpOZ8rPZg	13806		scene:8.4c,place:abyss-levoire	Inside a vast cylinder hundreds of glowing teal capsules point inwards at the narrow gangway
+i13788	IwZpOZ8rPZg	13788		scene:8.4b	EVE stands before the white gate and its green screen in a bright beam of light
+i13806	IwZpOZ8rPZg	13804		scene:8.4c,place:abyss-levoire	Inside a vast cylinder hundreds of glowing teal capsules point inwards at the narrow gangway where EVE stands
 i13842	IwZpOZ8rPZg	13842		scene:8.4c,place:abyss-levoire	A hunched, many-limbed Naytiba rears before the ring of capsules as EVE takes aim
-i13836	IwZpOZ8rPZg	13836		scene:8.4c,place:abyss-levoire	EVE runs along the broken decks that stretch down the middle of the capsule cylinder
+i13836	IwZpOZ8rPZg	13836		scene:8.4c,place:abyss-levoire	EVE runs along the broken decks in the middle of the capsule cylinder, past a fire on the next one
 i13818	IwZpOZ8rPZg	13818		scene:8.4c	EVE aims along the gangway, surrounded on every side by glass capsules
 i13878	IwZpOZ8rPZg	13878		scene:8.4c	EVE fires at point-blank range in a dark hall where fog lies knee-deep
 i14076	IwZpOZ8rPZg	14076		scene:8.5,place:abyss-levoire	A net of red and yellow laser beams crosses the deep pit in front of EVE
@@ -344,9 +344,9 @@ i14010	IwZpOZ8rPZg	14010		scene:8.5	EVE’s charged shot burns down the long red
 i14106	IwZpOZ8rPZg	14106		scene:8.5	EVE balances along a narrow beam, seen from above, while the pit glows red below
 i13938	IwZpOZ8rPZg	13938		scene:8.5,place:abyss-levoire	EVE looks out from a railed gallery over a wide blue-lit hall of machinery
 i14160	IwZpOZ8rPZg	14160		scene:8.6,place:abyss-levoire	Trees have grown up in a room of brown-gold light where EVE crouches among the roots
-i14238	IwZpOZ8rPZg	14238		scene:8.6,place:abyss-levoire	EVE leaps towards a round platform hanging in the misty shaft of the collapsed wing
-i14196	IwZpOZ8rPZg	14196		scene:8.6,place:abyss-levoire	EVE climbs a glowing yellow mesh beside a red honeycomb of metal
-i14280	IwZpOZ8rPZg	14280		scene:8.6	EVE swings on a hanging rope through the pale beam of a floodlight
+i14238	IwZpOZ8rPZg	14238		scene:8.6,place:abyss-levoire	EVE stands on a round platform that hangs in the misty shaft of the collapsed wing
+i14196	IwZpOZ8rPZg	14196		scene:8.6,place:abyss-levoire	EVE runs along a wall of red and yellow metal mesh
+i14280	IwZpOZ8rPZg	14281		scene:8.6	EVE hangs from a rope in the pale beam of a floodlight
 i14304	IwZpOZ8rPZg	14304		scene:8.6,enemy:infector	An Infector with a swollen red head lurches at EVE as she fires
 i14358	IwZpOZ8rPZg	14358		scene:8.6	EVE runs through green haze towards an open hatch with yellow light behind it
 i14388	IwZpOZ8rPZg	14388		scene:8.7,enemy:maelstrom,place:abyss-levoire	The Maelstrom hangs before a huge glowing machine, a wheel of flesh with a round mouth
@@ -392,10 +392,10 @@ i15258	IwZpOZ8rPZg	15258		scene:10.2,enemy:cocoon,place:eidos-9	A red Cocoon tow
 i15246	IwZpOZ8rPZg	15246		scene:10.2,place:eidos-9	The Tetrapod flies in over the drowned towers and the great Ferris wheel of Eidos 9
 i15252	IwZpOZ8rPZg	15252		scene:10.2,place:eidos-9	Rooftops, a broken overpass and rusted girders stand out of the water in pink haze
 i15318	IwZpOZ8rPZg	15318		scene:10.2,enemy:hydra	A pink Hydra floats above EVE on the sunken road, its long arms curling
-i15414	IwZpOZ8rPZg	15414		scene:10.2,enemy:hydra	EVE strikes at a Hydra that hangs low over the road with trailing arms
+i15414	IwZpOZ8rPZg	15413		scene:10.2,enemy:hydra	EVE brings a Hydra down on the road, its trailing arms curling up round her
 i15726	IwZpOZ8rPZg	15726		scene:10.2,enemy:hydra	A great purple Hydra swoops down on EVE on the grassy island
 i15450	IwZpOZ8rPZg	15450		scene:10.2,enemy:cocoon	EVE dodges across the road beneath the spiked orange bud of a Cocoon
-i15648	IwZpOZ8rPZg	15648		scene:10.2,enemy:cocoon	EVE cuts at the thick trunk of a Cocoon rooted on a fenced roof
+i15648	IwZpOZ8rPZg	15651.5		scene:10.2,enemy:cocoon	EVE cuts at the thick trunk of a Cocoon rooted on a fenced roof
 i15294	IwZpOZ8rPZg	15294		scene:10.2,place:eidos-9	EVE walks a sunken road with rusted cars and towers fading into the haze
 i15666	IwZpOZ8rPZg	15666		scene:10.2,place:eidos-9	A roller coaster track leads EVE over the water towards a small green island
 i15900	IwZpOZ8rPZg	15900		scene:10.4,place:eidos-9	A bright red roller coaster track runs off over the sea from the high roof
@@ -434,7 +434,7 @@ i16836	IwZpOZ8rPZg	16836		scene:11.2	A dead soldier of the Legion lies in the na
 i16962	IwZpOZ8rPZg	16962		scene:11.3,place:spire-4	EVE sits by the burner at a camp under a yellow Orca sheet while Lily speaks
 i16908	IwZpOZ8rPZg	16908		scene:11.3,place:spire-4	EVE stands on a metal grating at the edge of a deep rocky crack under the dam
 i16896	IwZpOZ8rPZg	16896		scene:11.3	EVE walks through a great round pipe towards the heaps of debris beyond
-i16920	IwZpOZ8rPZg	16920		scene:11.3	EVE crosses a walkway beside a long row of red warning stripes
+i16920	IwZpOZ8rPZg	16920		scene:11.3	EVE walks over a metal grating between long rows of red warning stripes
 i17310	IwZpOZ8rPZg	17310		scene:11.4,place:spire-4	EVE stands before the open mouth of the Hypertube, a long bright shaft of rings
 i17334	IwZpOZ8rPZg	17334		scene:11.4,place:spire-4	EVE drops into the great tube, its walls striped with yellow and red
 i17364	IwZpOZ8rPZg	17364		scene:11.4	EVE slides down the Hypertube on her heels, bursting through debris in a shower of sparks
@@ -456,11 +456,11 @@ i17802	IwZpOZ8rPZg	17802		scene:11.6,place:spire-4	EVE picks her way past green 
 i17832	IwZpOZ8rPZg	17832		scene:11.6	At a camp EVE stretches her arms and asks Lily whether she is thinking about the Colony
 i17922	IwZpOZ8rPZg	17922		scene:11.7,place:spire-4	Wrecked lorries burn all over the wide yard outside the Raphael Space Center
 i18228	IwZpOZ8rPZg	18228		scene:11.7,place:spire-4	Under a great open ring in the roof the shaft of the orbit elevator climbs out of sight
-i18138	IwZpOZ8rPZg	18138		scene:11.7,enemy:heavy-droid	Two Heavy Droids with red shields advance on EVE through the contaminated hall
+i18138	IwZpOZ8rPZg	18140		scene:11.7,enemy:heavy-droid	Three Heavy Droids with red shields close in on EVE in the contaminated hall
 i18102	IwZpOZ8rPZg	18102		scene:11.7,enemy:droid	EVE cuts at a Droid beneath a wall of departure boards
 i18054	IwZpOZ8rPZg	18054		scene:11.7,place:spire-4	Grey roots hang down the walls, the contamination thick inside the space centre
 i18060	IwZpOZ8rPZg	18060		scene:11.7,person:drone	The Drone hovers beside EVE as she gazes up into the shaft
-i17964	IwZpOZ8rPZg	17964		scene:11.7	EVE slides at a crouching creature beside a burning lorry
+i17964	IwZpOZ8rPZg	17963		scene:11.7	EVE vaults over a crouching machine creature beside a burning lorry
 i18354	IwZpOZ8rPZg	18354		scene:11.8,enemy:belial	Belial swings a burning saw at EVE amid rings of blue light
 i18510	IwZpOZ8rPZg	18510		scene:11.8,enemy:belial	Belial stands with lightning dancing over its frame, the number 04 on its back
 i18432	IwZpOZ8rPZg	18432		scene:11.8,enemy:belial	Belial advances with its lamp burning red and a saw on each arm
@@ -496,7 +496,7 @@ i19836	IwZpOZ8rPZg	19836		scene:11.12	Something teal glints in a gap between the
 i19842	IwZpOZ8rPZg	19842		scene:11.12	EVE stands, sword drawn, and searches the wall after hearing something
 i19890	IwZpOZ8rPZg	19890		scene:11.13,place:spire-4	An enormous weeping cherry hangs glowing over the Vermillion Garden
 i19932	IwZpOZ8rPZg	19932		scene:11.13,enemy:karakuri	Karakuri’s painted doll face with yellow eyes peers over a rock, raw flesh behind it
-i20004	IwZpOZ8rPZg	20004		scene:11.13,enemy:karakuri	Karakuri’s white limbs and black hooped head tower over EVE in the red garden
+i20004	IwZpOZ8rPZg	19998		scene:11.13,enemy:karakuri	Karakuri towers over EVE in the red garden, white arms spread below its great dark ring
 i19956	IwZpOZ8rPZg	19956		scene:11.13,enemy:karakuri,place:spire-4	Karakuri stands before its great dark ring across a garden of red grass and yellow stones
 i20064	IwZpOZ8rPZg	20064		scene:11.13,enemy:karakuri	EVE grapples Karakuri close among the fallen pink petals
 i19902	IwZpOZ8rPZg	19902		scene:11.13,person:eve	EVE holds out her hand among the blossoms and says that she smells flowers
@@ -509,7 +509,7 @@ i20724	IwZpOZ8rPZg	20724		scene:11.15,enemy:democrawler	Democrawler raises a lon
 i20664	IwZpOZ8rPZg	20664		scene:11.15,enemy:democrawler	Under rings of green light Democrawler rears up with its ball of heads
 i20508	own-2025.06.16-00.11.11	681		scene:11.15,enemy:democrawler	Democrawler up close in the green light: a heap of black human heads on pale limbs
 i20460	IwZpOZ8rPZg	20460		scene:11.15,place:spire-4	The dark control room at the top of the tower is choked with cables
-i20538	IwZpOZ8rPZg	20538		scene:11.15,enemy:democrawler	A ring of white lightning flares as Democrawler attacks
+i20538	own-2025.06.16-00.11.11	438.5		scene:11.15,enemy:democrawler	EVE raises her sword against Democrawler, which towers over her on pale limbs and jointed metal legs, one clawed arm reaching out
 i20760	IwZpOZ8rPZg	20760		scene:11.15,enemy:demogorgon	A grey hand as large as a car closes round EVE
 i20796	IwZpOZ8rPZg	20796		scene:11.16,enemy:demogorgon	Demogorgon spreads its wings and tendrils around the head of the tower in space
 i20850	IwZpOZ8rPZg	20850		scene:11.16,enemy:demogorgon	Demogorgon fills the view, four-winged, its great eye shut above the Earth
@@ -542,7 +542,7 @@ i21552	IwZpOZ8rPZg	21552		scene:12.3,person:raven	Raven, pale and streaked with 
 i21522	IwZpOZ8rPZg	21522		scene:12.3,enemy:unidentified-naytiba	EVE drives her sword into the creature’s shoulder in a gush of blood
 i21534	IwZpOZ8rPZg	21534		scene:12.3,enemy:unidentified-naytiba	The creature’s shoulder splits open beneath its black and gold feathers
 i21564	IwZpOZ8rPZg	21564		scene:12.3	A red column of blood shoots up where the pale figure was
-i21516	IwZpOZ8rPZg	21516		scene:12.3,enemy:unidentified-naytiba	High under the dome EVE swings her sword at the winged creature
+i21516	IwZpOZ8rPZg	21515		scene:12.3,enemy:unidentified-naytiba	High under the dome EVE and the winged creature hurtle through the air
 i21582	IwZpOZ8rPZg	21582		scene:12.3,person:mann	Mann lies wounded on the floor and tells EVE to go to Orcal
 i21696	IwZpOZ8rPZg	21696		scene:12.4,person:orcal,place:xion	Orcal lies dying on the steps of the Hyper Drive, his robe gone
 i21678	IwZpOZ8rPZg	21678		scene:12.4,person:orcal	Red rings glow in raw flesh below Orcal’s grey beard as he says he is not human
