@@ -1,0 +1,66 @@
+# question	what a passage must contain to answer it (regular expression, capitals ignored)
+Who pulled EVE off the beach after the landing?	(adam|hoverbike|scavenger).{0,400}(pull|rescue|saved|smoke|drag)
+What is a Hyper Cell used for in Xion?	hyper cell[\s\S]{0,600}(cradle|sleep|energy)
+Where does EVE first meet Lily?	(drop pod|crater)[\s\S]{0,500}lily|lily[\s\S]{0,500}(drop pod|crater)
+How many Alpha Cores make a Master Core?	four[\s\S]{0,80}(alpha|core|fused)
+Who is the Elder Naytiba really?	(adam|raphael marks)[\s\S]{0,200}elder|elder[\s\S]{0,200}(adam|raphael marks)
+What did Raven look like as a human?	raven[\s\S]{0,300}(hair|pale|slim)
+How does Lily die in the bad ending?	providence[\s\S]{0,900}(cut|half|dies|death)
+Who sings at the Last Gulp?	enya
+Who owns Sisters' Junk?	kaya
+What colour are the crates that can be pushed?	orange
+Which walls can EVE run along?	red[\s\S]{0,60}(perforated|mesh)
+What opens doors that have no power?	fusion cell
+Which code opens the rear gate of the Flooded Commercial Sector?	ααμθβθ
+Who is the hacker of the 5th squad and where is her Memorystick?	iberis
+What happened to Tachy in Matrix 11?	tachy[\s\S]{0,600}(alpha|naytiba|kill me|killed)
+When is Tachy Mode unlocked?	tachy (mode|skills)[\s\S]{0,300}(lily|matrix 11|mission 7)
+When can EVE use Burst skills?	burst[\s\S]{0,300}stalker
+What is Karakuri and where does it fight?	karakuri[\s\S]{0,400}(garden|vermil)
+Which bosses are met in Spire 4?	(belial|democrawler|demogorgon|karakuri)
+Who guards the door of the Presence Chamber?	rael[\s\S]{0,300}(door|guard)
+What does Orcal confess in burning Xion?	orcal[\s\S]{0,800}(truth|knew|lied|confess|humans)
+Is Mother Sphere a goddess or a machine?	mother sphere[\s\S]{0,300}(artificial intelligence|\bai\b|machine|program|computer)
+Are the people of the Colony human?	andro-eidos
+How do people in Xion eat and drink?	(food|drink|cook|cells)[\s\S]{0,300}(xion|body|bodies|energy)
+What does the Great Desert's sandstorm come from?	(terraforming|fault|defect)
+Where are criminals banished to?	exile
+What does Clyde teach EVE?	fish
+What did the wives and husbands on the bulletin board ask for?	(wife|husband)
+How does EVE address Lily and Adam in conversation?	(first name|calls|address)[\s\S]{0,300}(lily|adam)
+What is the Drone able to do in Eidos 7?	drone[\s\S]{0,600}(scan|light|hack|cannot shoot)
+Can the Drone talk by itself?	(never speaks|no personality|voices are)
+What did the last historian of Xion write about?	luther
+What were the three great companies before the war?	(eidos)[\s\S]{0,200}(orca)[\s\S]{0,200}(tetrastar)|(orca)[\s\S]{0,200}(tetrastar)
+How does the Beholder attack?	beholder[\s\S]{0,500}(stretch|arm|whip|claw|strike|spit|laser|beam|swing|slam)
+Which song plays at the camp, and can EVE hear it?	(camp)[\s\S]{0,400}(song|music|jukebox|record|radio)
+What does Adam offer EVE at the end?	(hand|fusion|fuse|proposal)[\s\S]{0,400}(adam|eve)
+What does the third Legacy reveal?	third legacy[\s\S]{0,1200}(human|naytiba)
+Who was the robot in the scrap yard with a cable stuck under a crane?	d1g-g2r
+What is the price of a WB Pump?	1500
+What does EVE say when she sees the Earth from the elevator?	(earth|atmosphere|beautiful|blue)
+Who is Mael?	mael[\s\S]{0,300}android
+How tall is Gigas?	gigas[\s\S]{0,400}(times as tall|giant)
+Who killed Raven's sister soldiers?	raven
+What does the Solar Tower do?	solar tower[\s\S]{0,300}(terraform|power|energy)
+Why did Adam save EVE?	(not really sure|just felt|use of her|needed|saved)
+What is the Hypertube?	hypertube[\s\S]{0,400}(tunnel|transport|tube)
+Who is Quinn?	quinn[\s\S]{0,200}(report|journal)
+What are Memorysticks for?	memorystick[\s\S]{0,300}(memor|record|dead|digital)
+Where can EVE rest?	(camp|chair)[\s\S]{0,300}(rest|sit)
+What is Lily's secret hideout?	(atelier|hideout)
+What happens to D1G-g2r after it is freed?	(d1g-g2r|\bit\b)[\s\S]{0,600}(xion|gate|clean)
+Which fish live in the Oasis?	(oasis|fish)
+Who runs the hair salon?	kasim
+What does Providence look like?	(armour|machine|exo)[\s\S]{0,400}(arms|legs|blades)
+How did the people of the bookshop owner's family die?	(francis|librarian|brother)
+What did the Legion do in Matrix 11?	legion
+How does EVE get into Altess Levoire?	altess levoire[\s\S]{0,800}(gate|quiel|lift|door)
+What is the Freedom Liberation Alliance?	freedom liberation alliance
+Which outfits come from NIKKE?	nikke
+What does EVE say to Tachy before the first fight?	tachy
+How is the Nest opened?	(master core)[\s\S]{0,400}(door|open|nest)|(door|open|nest)[\s\S]{0,400}(master core)
+Who set Xion on fire?	(fire)[\s\S]{0,400}(not shown|raven|set)
+What is a perfect parry good for?	parry
+How long has Lily been on Earth?	two years
+Who is Arisa?	arisa[\s\S]{0,300}(maid|lift|android)

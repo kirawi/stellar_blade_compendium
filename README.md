@@ -18,6 +18,8 @@ Lore for writing stories set in the world of *Stellar Blade*. Full spoilers.
 
 The folder `docs/` holds a compendium website made from these files, for people to read: open `docs/index.html`. How it is built is described in `docs/README.md`.
 
+The folder `rag/` holds all of this once more as a database of about 3,600 short passages, for programs that look things up for a language model: `rag/chunks.jsonl`, or `python3 rag/search.py …`. It is made by `rag/build.py`; see `rag/README.md`.
+
 ## Instructions for a model writing a story
 
 1. Decide *when* the story is set, using section 4 of `writers_reference.md`. That fixes who is present, who is on comms, what EVE knows and what the Drone can do.
