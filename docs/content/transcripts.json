@@ -1,0 +1,11397 @@
+{
+"1.1":[
+[
+6,
+"Operator",
+"Transmitting final briefing."
+],
+[
+8,
+"Operator",
+"As of now, Airborne Squad 7 will exterminate the Alpha Naytibas occupying District 3."
+],
+[
+14,
+"Operator",
+"Their objective is the capture or dispatchment of the Elder Naytiba."
+],
+[
+18,
+"Operator",
+"Pods entering atmosphere."
+],
+[
+25,
+"Operator",
+"One minute until threshold is reached."
+],
+[
+36,
+"Operator",
+"The threshold has been surpassed. Activating shield."
+],
+[
+63,
+"Operator",
+"Code red. Code red."
+],
+[
+83,
+"Operator",
+"All available drop pods will be ejected according to Protocol B32."
+],
+[
+142,
+"EVE",
+"Ah, no!"
+]
+],
+"1.2":[
+[
+158,
+"EVE",
+"Ugh..."
+],
+[
+161,
+"SYSTEM",
+"07531 Pod Landing complete."
+],
+[
+165,
+"SYSTEM",
+"Removing physical shield. Opening hatch."
+],
+[
+172,
+"EVE",
+"The hatch..."
+],
+[
+173,
+"EVE",
+"Come on... Come on!"
+],
+[
+189,
+"EVE",
+"Ta... Tachy..."
+],
+[
+192,
+"Tachy",
+"EVE, are you alright?"
+],
+[
+195,
+"Tachy",
+"This place is dangerous."
+],
+[
+198,
+"Tachy",
+"Take my hand!"
+]
+],
+"1.3":[
+[
+230,
+"Tachy",
+"This way to the rendezvous."
+],
+[
+233,
+"Tachy",
+"You take the left! I'll take care of this side!"
+],
+[
+252,
+"Tachy",
+"I see you still have your combat senses."
+],
+[
+256,
+"EVE",
+"The rendezvous point is at 2 o'clock. 400 meters in front of us."
+],
+[
+264,
+"Tachy",
+"That was close."
+],
+[
+267,
+"Tachy",
+"Come here. Careful of your jump."
+],
+[
+283,
+"Tachy",
+"Watch out! It's an unlisted Naytiba."
+],
+[
+287,
+"Tachy",
+"I'll handle this one."
+],
+[
+287,
+"Tachy",
+"Watch out! There's more!"
+],
+[
+305,
+"Tachy",
+"Great! Let's go."
+],
+[
+309,
+"Tachy",
+"Are you alright, EVE?"
+],
+[
+310,
+"EVE",
+"Urgh... My body frame..."
+],
+[
+313,
+"Tachy",
+"Take this. It's first aid."
+],
+[
+317,
+"EVE",
+"Thank you..."
+],
+[
+322,
+"Tachy",
+"There's more of them!"
+],
+[
+341,
+"Tachy",
+"Let's get out of here before more of them show up."
+],
+[
+345,
+"EVE",
+"View secured! Rendezvous point in sight!"
+],
+[
+350,
+"Tachy",
+"This way!"
+],
+[
+355,
+"Tachy",
+"Watch out for Gardner's interception!"
+],
+[
+370,
+"Tachy",
+"Don't stop! Keep moving, EVE!"
+],
+[
+383,
+"EVE",
+"That was close."
+]
+],
+"1.4":[
+[
+386,
+"Tachy",
+"This isn't looking good. Let's go."
+],
+[
+392,
+"EVE",
+"Is that... an Alpha Naytiba?!"
+],
+[
+396,
+"Tachy",
+"Let's join them!"
+],
+[
+407,
+"EVE",
+"(scream)"
+],
+[
+416,
+"Tachy",
+"Urgh..."
+],
+[
+422,
+"Tachy",
+"Oh... My God..."
+],
+[
+430,
+"EVE",
+"No... No!!!"
+],
+[
+436,
+"EVE",
+"The squad's life signs..."
+],
+[
+439,
+"EVE",
+"We're the only two left..."
+],
+[
+449,
+"Tachy",
+"EVE..."
+],
+[
+451,
+"Tachy",
+"EVE! Pull yourself together!"
+],
+[
+456,
+"EVE",
+"Tachy..."
+],
+[
+459,
+"Tachy",
+"Listen to me!"
+],
+[
+461,
+"Tachy",
+"We haven't completed our mission!"
+],
+[
+465,
+"Tachy",
+"Now it's just up to us to see this mission through. Understand?"
+]
+],
+"1.5":[
+[
+494,
+"Tachy",
+"EVE, are you ready?"
+],
+[
+541,
+"EVE",
+"(breathing)"
+],
+[
+545,
+"Tachy",
+"It wasn't an Alpha... But it was a strong one."
+],
+[
+550,
+"Tachy",
+"You fought well. Even better than during training."
+],
+[
+553,
+"EVE",
+"We were all together, but then..."
+],
+[
+557,
+"EVE",
+"Ugh!"
+],
+[
+559,
+"Tachy",
+"The damage to your body frame is serious..."
+],
+[
+567,
+"Tachy",
+"We have to find the supply camp..."
+]
+],
+"1.6":[
+[
+574,
+"Tachy",
+"Wait, EVE! I hear something."
+],
+[
+578,
+"Tachy",
+"EVE!"
+],
+[
+589,
+"Tachy",
+"EVE! Are you alright?"
+],
+[
+607,
+"Tachy",
+"Alpha Naytiba..."
+],
+[
+631,
+"Tachy",
+"Here, friend. It's me you want."
+],
+[
+641,
+"Tachy",
+"No!!!"
+],
+[
+650,
+"Tachy",
+"Urgh."
+],
+[
+657,
+"Tachy",
+"EVE... Get out of here..."
+],
+[
+661,
+"EVE",
+"Tachy!!!"
+]
+],
+"2.1":[
+[
+716,
+"EVE",
+"It's quiet..."
+],
+[
+718,
+"Adam",
+"Still... Make sure to stay cautious."
+],
+[
+723,
+"Adam",
+"It's where the Alpha Naytiba is."
+],
+[
+752,
+"Adam",
+"Now, get ready. I'll be supporting with the drone."
+],
+[
+769,
+"EVE",
+"So this... Must be Eidos 7."
+],
+[
+773,
+"Adam",
+"Yes. This was the final battlefield of civilization."
+],
+[
+778,
+"Adam",
+"It was also known as a truly colossal city."
+],
+[
+787,
+"EVE",
+"Something is falling from the sky... A strange... Sensation..."
+],
+[
+793,
+"EVE",
+"This must be Earth's rain."
+],
+[
+796,
+"Adam",
+"We can admire the scenery later. We have a job to do here."
+],
+[
+803,
+"Adam",
+"The terrain data's changed recently."
+],
+[
+807,
+"Adam",
+"Falling debris. Be careful, EVE."
+],
+[
+810,
+"EVE",
+"Something is coming."
+],
+[
+813,
+"Adam",
+"It's a crustacean-type enemy. They're common around here."
+]
+],
+"2.2":[
+[
+827,
+"Adam",
+"This is the Legion that was killed in the Final War."
+],
+[
+833,
+"EVE",
+"There's an encrypted code in the Memorystick."
+],
+[
+836,
+"Adam",
+"It's a security code. A type of entry permit."
+],
+[
+838,
+"Adam",
+"Try entering the code."
+],
+[
+848,
+"Adam",
+"It worked!"
+],
+[
+851,
+"EVE",
+"The buildings are collapsing."
+],
+[
+854,
+"Adam",
+"It's because of the city's unstable terrain."
+],
+[
+856,
+"Adam",
+"You'll get used to it soon."
+]
+],
+"2.3":[
+[
+880,
+"Adam",
+"Huh? There's a Legion Camp in a place like this?"
+],
+[
+920,
+"Adam",
+"What's wrong?"
+],
+[
+926,
+"EVE",
+"Ah, it's nothing."
+],
+[
+930,
+"Adam",
+"From here on... you have to stay alert, EVE."
+],
+[
+961,
+"Adam",
+"Oh. It's one of the Legion's old supply boxes."
+],
+[
+965,
+"EVE",
+"Do you think there's anything useful?"
+],
+[
+966,
+"Adam",
+"Well, it's Legion, so compatibility shouldn't be an issue."
+],
+[
+970,
+"Adam",
+"Make sure to take everything."
+],
+[
+971,
+"Adam",
+"EVE... Be careful."
+],
+[
+973,
+"Adam",
+"You see the rapids below? If you fall, it's over."
+],
+[
+1016,
+"EVE",
+"Are other cities in a similar state?"
+],
+[
+1019,
+"Adam",
+"By comparison, this city's looking pretty good."
+],
+[
+1022,
+"Adam",
+"After the Colony Extinction, most places were nothing but dust."
+]
+],
+"2.4":[
+[
+1024,
+"Adam",
+"Huh? Wait, there's a fusion cell."
+],
+[
+1028,
+"Adam",
+"Let's open the car's hood."
+],
+[
+1028,
+"Adam",
+"Ah! Surprise!"
+],
+[
+1034,
+"EVE",
+"Fusion cell?"
+],
+[
+1036,
+"Adam",
+"It's a High-energy Compression Battery."
+],
+[
+1038,
+"Adam",
+"Thanks to that, Earth's night isn't dark yet."
+],
+[
+1041,
+"EVE",
+"Oh... It's the previous generation of the Infinity Cell."
+],
+[
+1046,
+"Adam",
+"Be sure to keep that, it's very valuable."
+],
+[
+1065,
+"Adam",
+"Damn!"
+],
+[
+1067,
+"Adam",
+"It's a trap...!"
+],
+[
+1119,
+"EVE",
+"We're in the clear. Where do we go now?"
+]
+],
+"2.5":[
+[
+1154,
+"EVE",
+"The Memorystick still has the security code registered... It also has record of a message log."
+],
+[
+1160,
+"Adam",
+"Scan complete!"
+],
+[
+1162,
+"Adam",
+"Do you see the ladder behind me?"
+],
+[
+1177,
+"Adam",
+"We have to go through this building."
+],
+[
+1179,
+"Adam",
+"Try putting the fusion cell you have, here."
+],
+[
+1207,
+"Adam",
+"The crack is quite deep, it's going to be difficult to pass."
+],
+[
+1213,
+"Adam",
+"We'll have to go across, past the Parking Tower."
+]
+],
+"2.6":[
+[
+1234,
+"EVE",
+"A supply camp... in a place like this...?"
+],
+[
+1237,
+"Adam",
+"Supply camp? What's that?"
+],
+[
+1241,
+"EVE",
+"It's a depot set up by the Airborne Squad who came here before."
+],
+[
+1245,
+"Adam",
+"Hmm... Looks like it's been abandoned for a long time..."
+],
+[
+1248,
+"Adam",
+"How come they set up a camp in a corner like this?"
+],
+[
+1252,
+"EVE",
+"Well, the supply camp also serves as an important base."
+],
+[
+1257,
+"Adam",
+"Is this parking lot important?"
+],
+[
+1262,
+"EVE",
+"It could also mean that this place is very dangerous..."
+],
+[
+1271,
+"Adam",
+"Then I guess, this place could be useful for us."
+],
+[
+1289,
+"EVE",
+"Adam."
+],
+[
+1290,
+"Adam",
+"Yeah?"
+],
+[
+1291,
+"EVE",
+"About yesterday... Thank you for saving me."
+],
+[
+1303,
+"Adam",
+"It's nothing really."
+],
+[
+1305,
+"Adam",
+"Though, I have used up almost all of the Exospine materials that I collected over the years..."
+],
+[
+1310,
+"EVE",
+"Oh..."
+],
+[
+1313,
+"Adam",
+"It's alright. It now means we can help each other."
+],
+[
+1324,
+"Adam",
+"We can track down the Alpha Naytiba together, and well, I'd have trouble making it out here by myself anyway."
+],
+[
+1332,
+"Adam",
+"If you can locate the Hall of Records, you'll have done more than enough."
+],
+[
+1337,
+"EVE",
+"Listen, don't worry."
+],
+[
+1339,
+"EVE",
+"I promise, I'll make sure to repay you."
+]
+],
+"2.7":[
+[
+1367,
+"Adam",
+"Look!"
+],
+[
+1374,
+"Adam",
+"That's not an ordinary enemy."
+],
+[
+1385,
+"EVE",
+"Adam, get back!"
+],
+[
+1459,
+"Adam",
+"You defeated it, EVE... Amazing."
+],
+[
+1463,
+"EVE",
+"... It wasn't an Alpha Naytiba."
+],
+[
+1467,
+"Adam",
+"It wasn't... But still so strong."
+],
+[
+1470,
+"Adam",
+"Things will only get harder."
+],
+[
+1475,
+"EVE",
+"Maybe."
+]
+],
+"2.8":[
+[
+1477,
+"EVE",
+"Anyway, please show me the next route, Adam."
+],
+[
+1481,
+"Adam",
+"Right. Hold on, let me take a look at the map data."
+],
+[
+1488,
+"Adam",
+"As the crow flies, the Hall of Records isn't too far from here."
+],
+[
+1492,
+"Adam",
+"But, an entire block is submerged."
+],
+[
+1496,
+"Adam",
+"We have to find a way to cross..."
+],
+[
+1499,
+"EVE",
+"Are you saying that there's no way?"
+],
+[
+1501,
+"Adam",
+"I found it!"
+],
+[
+1503,
+"Adam",
+"Do you see the sign behind the stone statue?"
+],
+[
+1505,
+"Adam",
+"There's a transportation device there that you can use."
+],
+[
+1510,
+"EVE",
+"What? You really think that these abandoned devices are still going to work?"
+],
+[
+1515,
+"Adam",
+"Well, the supply camp was in one piece."
+],
+[
+1517,
+"Adam",
+"Let's just try to stay positive?"
+],
+[
+1519,
+"EVE",
+"Uh huh, positive... sure."
+],
+[
+1688,
+"Adam",
+"You need to go there to get to the transportation device."
+],
+[
+1733,
+"Adam",
+"Nice!"
+],
+[
+1736,
+"EVE",
+"The road is submerged."
+],
+[
+1739,
+"Adam",
+"I know, but it's our only option..."
+],
+[
+1742,
+"EVE",
+"Ugh. Alright."
+],
+[
+1840,
+"EVE",
+"Adam."
+],
+[
+1841,
+"EVE",
+"I was... Very surprised, when I first met you."
+],
+[
+1846,
+"Adam",
+"Why?"
+],
+[
+1847,
+"EVE",
+"Back in the Colony, we learned that everyone on Earth was completely wiped out."
+],
+[
+1852,
+"Adam",
+"I'm sure it must have seemed that way... But, you can't expect Mother Sphere to know everything."
+],
+[
+1859,
+"EVE",
+"Then, there are other survivors out there, like you?"
+],
+[
+1863,
+"Adam",
+"Umm... Yes, but it's rare to see them."
+],
+[
+1868,
+"Adam",
+"Earth is still pretty inhospitable to humans."
+]
+],
+"2.9":[
+[
+1888,
+"Adam",
+"We're here."
+],
+[
+1889,
+"EVE",
+"Where's the transportation device?"
+],
+[
+1893,
+"Adam",
+"Try activating this monorail panel."
+],
+[
+1899,
+"EVE",
+"There is no power."
+],
+[
+1901,
+"Adam",
+"No worries. Let's check the power control room under the stairs."
+],
+[
+1913,
+"Adam",
+"You have to reorganize the code in order to restore power."
+],
+[
+1927,
+"Adam",
+"That's great!"
+],
+[
+1929,
+"Adam",
+"Try activating the monorail panel again."
+],
+[
+1939,
+"EVE",
+"Something is heading our way."
+],
+[
+1942,
+"Adam",
+"Don't worry, it's the monorail."
+],
+[
+1945,
+"EVE",
+"This ancient electronic device is... our transport?"
+],
+[
+1951,
+"Adam",
+"Alright then, after you."
+],
+[
+1983,
+"Adam",
+"EVE, are you alright?"
+],
+[
+1987,
+"EVE",
+"Oh... I was just remembering something from yesterday."
+],
+[
+1998,
+"EVE",
+"This city... It's so quiet... And... So lonesome."
+],
+[
+2004,
+"Adam",
+"Well, it's what happens when a city becomes devoid of humanity."
+],
+[
+2010,
+"Adam",
+"EVE, what are you going to do after you defeat the Alpha Naytiba?"
+],
+[
+2015,
+"EVE",
+"All Airborne Squad members exist for one sole purpose."
+],
+[
+2020,
+"EVE",
+"All we must do... Is complete the mission."
+],
+[
+2024,
+"Adam",
+"You mean... The extinction of all Naytibas, right?"
+],
+[
+2028,
+"Adam",
+"To think that the point of your existence is to snuff out another species..."
+],
+[
+2033,
+"Adam",
+"No fun in that."
+],
+[
+2051,
+"Adam",
+"We're here. Do you want to get off?"
+]
+],
+"2.10":[
+[
+2069,
+"EVE",
+"Looks like this used to be a plaza."
+],
+[
+2073,
+"Adam",
+"You're right, except it's underwater now."
+],
+[
+2079,
+"Adam",
+"The good thing is you won't have to go in the water."
+],
+[
+2083,
+"Adam",
+"The Hall of Records is that way."
+],
+[
+2113,
+"Adam",
+"As I thought..."
+],
+[
+2115,
+"EVE",
+"It's locked."
+],
+[
+2117,
+"Adam",
+"The security code will be in one of the Legion's soldiers."
+],
+[
+2121,
+"Adam",
+"We have no choice but to search the mall."
+],
+[
+2124,
+"Adam",
+"Let's look for the Legion in the Square Building."
+],
+[
+2148,
+"Adam",
+"It might be best to stay away from the water."
+],
+[
+2151,
+"Adam",
+"Looks like there's electricity running through it."
+],
+[
+2187,
+"EVE",
+"I see a hidden note here."
+],
+[
+2224,
+"Adam",
+"Shopping done!"
+],
+[
+2240,
+"EVE",
+"Adam."
+],
+[
+2241,
+"EVE",
+"Do you meet Airborne Squad Members from the Colony often?"
+],
+[
+2245,
+"Adam",
+"No, not really."
+],
+[
+2247,
+"Adam",
+"Yesterday, I just happened to be around the area."
+],
+[
+2251,
+"Adam",
+"I've never seen such a large-scale Airborne operation."
+],
+[
+2254,
+"EVE",
+"Why did you save me?"
+],
+[
+2257,
+"Adam",
+"Hmmm... I'm not really sure."
+],
+[
+2261,
+"Adam",
+"It just felt... right. Like, I was meant to."
+],
+[
+2266,
+"Adam",
+"It's hard to describe. It's just a... short... intense feeling."
+],
+[
+2298,
+"Adam",
+"Just what you'd expect from a pro."
+],
+[
+2321,
+"Adam",
+"It's a bit too far for that. How about you try jumping and dashing?"
+],
+[
+2353,
+"Adam",
+"Everything looks like an apocalypse."
+],
+[
+2355,
+"EVE",
+"What?"
+],
+[
+2357,
+"Adam",
+"Nothing. Just talking to myself."
+],
+[
+2410,
+"Adam",
+"Woah! Watch out! EVE!"
+],
+[
+2420,
+"Adam",
+"Are you okay?"
+],
+[
+2422,
+"EVE",
+"It's nothing."
+],
+[
+2444,
+"EVE",
+"I need a four-digit password."
+],
+[
+2447,
+"Adam",
+"Ugh. Another headache."
+],
+[
+2449,
+"Adam",
+"Okay, this sign reads TIME."
+],
+[
+2453,
+"Adam",
+"Could this be connected to the clock tower?"
+],
+[
+2492,
+"Adam",
+"I can see the Hall of Records! We're almost there now."
+]
+],
+"2.11":[
+[
+2521,
+"Adam",
+"It's a victory monument."
+],
+[
+2525,
+"Adam",
+"The Hall of Records is under there."
+],
+[
+2547,
+"EVE",
+"Nothing's happening."
+],
+[
+2550,
+"Adam",
+"Uhh... It wasn't like this before."
+],
+[
+2553,
+"Adam",
+"The system was put through a reset when the power was cut off."
+],
+[
+2557,
+"Adam",
+"I'll have to verify the credentials once power is restored."
+],
+[
+2561,
+"EVE",
+"Why don't we force our way in?"
+],
+[
+2562,
+"Adam",
+"Let's not do that. If the safety system goes off, we'll never be able to enter."
+],
+[
+2597,
+"Adam",
+"Oh! It's the code to the power control room."
+],
+[
+2599,
+"Adam",
+"These stairs lead to the power control room!"
+],
+[
+2635,
+"Adam",
+"Great! Power has been restored."
+],
+[
+2641,
+"Adam",
+"Let's find a Legion soldier with access codes."
+],
+[
+2668,
+"Adam",
+"I scanned the credentials!"
+],
+[
+2675,
+"Adam",
+"We'll head down to the Hall of Records now."
+],
+[
+2717,
+"Adam",
+"I can't believe we're in the Hall of Records... It's like a dream."
+],
+[
+2723,
+"Adam",
+"Now, all we have to do is find the hyper drive."
+],
+[
+2734,
+"Announcement",
+"At the start of the 22nd century, humanity's right to life was threatened by advanced global warming."
+],
+[
+2741,
+"Announcement",
+"Having foreseen this, Mother Sphere ensured mankind could meet this challenge."
+],
+[
+2747,
+"Announcement",
+"The eons-long process of natural adaptation resolved near-instantly."
+],
+[
+2752,
+"Announcement",
+"The Body Cell replaced the heart and made it possible to survive in environments without oxygen or water."
+],
+[
+2759,
+"Announcement",
+"Thanks to advances in biotechnology and nanotechnology, the inconveniences of aging and disease were a thing of the past."
+],
+[
+2768,
+"Announcement",
+"This created giant leaps forward in the development of hazardous industrial spaces, and space itself."
+],
+[
+2774,
+"Announcement",
+"We can now withstand the crushing pressures of the deepest oceans, and even exit a space station without the need of a spacesuit."
+],
+[
+2792,
+"Announcement",
+"Humanity's greatest and only hope for survival can be found in Mother Sphere."
+],
+[
+2798,
+"Announcement",
+"Please, enjoy the harmony and prosperity of Eidos 7, the first city ever built by Mother Sphere, the mother of all humanity."
+],
+[
+2805,
+"EVE",
+"I have no idea what that was all about."
+],
+[
+2809,
+"EVE",
+"Adam, did it make any sense to you?"
+],
+[
+2812,
+"Adam",
+"Mankind's past was buried with the Final War."
+],
+[
+2818,
+"Adam",
+"This must be a video from before that time."
+],
+[
+2825,
+"EVE",
+"Hyper Cell... Is this what you were looking for?"
+],
+[
+2829,
+"Adam",
+"Yes. You can extract it from the hyper drive."
+],
+[
+2843,
+"Adam",
+"Great! We accomplished our first objective."
+],
+[
+2850,
+"Adam",
+"Let's go before the emergency power runs out."
+],
+[
+2866,
+"Adam",
+"Phew... We got it... The Hyper Cell."
+],
+[
+2871,
+"Adam",
+"This is going to do a lot of good."
+],
+[
+2876,
+"Adam",
+"EVE, thank you."
+],
+[
+2879,
+"EVE",
+"... Um... Okay."
+],
+[
+2883,
+"EVE",
+"... Then, can you tell me where the Alpha Naytiba is?"
+],
+[
+2887,
+"Adam",
+"Haha, of course. It isn't far."
+]
+],
+"2.12":[
+[
+2966,
+"Adam",
+"You're gonna be totally exhausted before we even get to the Alpha."
+]
+],
+"2.13":[
+[
+3043,
+"EVE",
+"We've come quite far..."
+],
+[
+3046,
+"EVE",
+"How much more do we have to go?"
+],
+[
+3050,
+"Adam",
+"We just have to pass that sewage facility."
+],
+[
+3054,
+"Adam",
+"There must be a way to get across."
+],
+[
+3058,
+"Adam",
+"We can build ourselves a bridge if we use that crane."
+],
+[
+3130,
+"Adam",
+"ID card? Let's keep it for now."
+],
+[
+3175,
+"Adam",
+"It's a lift that goes to the upper floors."
+],
+[
+3177,
+"Adam",
+"We need power to make it move."
+],
+[
+3202,
+"EVE",
+"Adam, I have a question."
+],
+[
+3205,
+"Adam",
+"What is it?"
+],
+[
+3206,
+"EVE",
+"The Hyper Cell..."
+],
+[
+3209,
+"EVE",
+"If it's sustained the Hall of Records until now, it must be a huge source of energy."
+],
+[
+3215,
+"Adam",
+"Yes, even compared to a fusion cell."
+],
+[
+3219,
+"EVE",
+"Then, where are you planning to use this energy?"
+],
+[
+3223,
+"Adam",
+"Oh... Well, it's kind of a long story."
+],
+[
+3227,
+"Adam",
+"But I can explain more when you come back."
+],
+[
+3230,
+"EVE",
+"Understood. Loud and clear."
+],
+[
+3247,
+"Adam",
+"Try using the crane."
+],
+[
+3251,
+"EVE",
+"It's not working."
+],
+[
+3253,
+"Adam",
+"Hmm, but there is power. That's strange..."
+],
+[
+3259,
+"Adam",
+"Oh! We need an ID card if we want to operate it."
+],
+[
+3264,
+"Adam",
+"Three of them, actually."
+],
+[
+3269,
+"EVE",
+"If the ID cards are needed for the crane... Then they should be nearby."
+],
+[
+3273,
+"EVE",
+"I'll look for the closest one first."
+],
+[
+3281,
+"Adam",
+"Okay, you can take your time."
+],
+[
+3342,
+"Adam",
+"Just one more!"
+],
+[
+3367,
+"Adam",
+"We have to find a way to get to the other side..."
+],
+[
+3371,
+"Adam",
+"We could operate the crane to make a bridge."
+],
+[
+3392,
+"Adam",
+"Look, there's a generator here."
+],
+[
+3428,
+"Adam",
+"The lift should work now."
+],
+[
+3457,
+"Adam",
+"Wow! What a view!"
+],
+[
+3464,
+"EVE",
+"I wonder what it looked like before the war."
+],
+[
+3470,
+"Adam",
+"What do you think it looked like?"
+],
+[
+3474,
+"EVE",
+"Well, probably upright buildings, well-manicured flora, and... living people?"
+],
+[
+3480,
+"Adam",
+"That's it? You have no imagination..."
+],
+[
+3484,
+"Adam",
+"Then again, I guess you've never been here before..."
+],
+[
+3489,
+"Adam",
+"Imagine bustling streets, crystal clean air, and people smiling everywhere you look."
+],
+[
+3499,
+"EVE",
+"Have you ever seen something like that before, Adam?"
+],
+[
+3503,
+"Adam",
+"Yes... A long time ago."
+],
+[
+3524,
+"Adam",
+"Nice! Now, use them on the panel."
+],
+[
+3597,
+"Adam",
+"Let's go to where you placed the structure."
+]
+],
+"2.14":[
+[
+3618,
+"Adam",
+"Excellent. We're almost there."
+],
+[
+3621,
+"Adam",
+"We'll find the Alpha as soon as we get through this place."
+],
+[
+3656,
+"Adam",
+"Ah! It's collapsing!"
+],
+[
+3664,
+"Adam",
+"Do you think you can come down here?"
+],
+[
+3708,
+"EVE",
+"May your memories live on... forever."
+],
+[
+3760,
+"Adam",
+"Let's take a short break here."
+],
+[
+3786,
+"EVE",
+"It's not working."
+],
+[
+3787,
+"Adam",
+"We'll have to do this manually."
+],
+[
+3791,
+"Adam",
+"Oh? We can't do it manually without the key."
+],
+[
+3820,
+"Adam",
+"That's it! That's our key."
+],
+[
+3850,
+"Adam",
+"Ugh, there isn't enough water. Hold on..."
+],
+[
+3854,
+"Adam",
+"You have to dive down to open a different valve."
+],
+[
+3880,
+"Adam",
+"We found the key!"
+],
+[
+3911,
+"Adam",
+"This should be enough."
+],
+[
+3913,
+"Adam",
+"You can get out by going back to where you started."
+],
+[
+3924,
+"Adam",
+"This way!"
+],
+[
+3933,
+"Adam",
+"The exit's to the right!"
+],
+[
+3934,
+"Adam",
+"We're almost there."
+]
+],
+"2.15":[
+[
+3940,
+"Adam",
+"Phew... We're finally outside."
+],
+[
+3945,
+"Adam",
+"See that crater over there?"
+],
+[
+3949,
+"Adam",
+"That area is Alpha Naytiba territory."
+],
+[
+3953,
+"EVE",
+"What's a drop pod doing there?"
+],
+[
+3956,
+"Adam",
+"It was abandoned a long time ago."
+],
+[
+3959,
+"Adam",
+"Matter of fact, it's what made this crater."
+],
+[
+3967,
+"Adam",
+"Let's take a closer look."
+],
+[
+3996,
+"Adam",
+"EVE."
+],
+[
+3997,
+"Adam",
+"It's pretty faint, but I'm picking up a distress signal coming from that drop pod."
+],
+[
+4002,
+"EVE",
+"That means..."
+],
+[
+4004,
+"Adam",
+"There might still be survivors."
+],
+[
+4007,
+"EVE",
+"Really?"
+],
+[
+4008,
+"Adam",
+"I can't say for sure and the Alpha Naytiba could appear at any moment."
+],
+[
+4013,
+"Adam",
+"So, let's make sure we're well-prepared."
+],
+[
+4041,
+"Adam",
+"Hmm... Let's see what's here."
+],
+[
+4047,
+"EVE",
+"Wait, I hear something."
+],
+[
+4054,
+"Adam",
+"EVE! Look up!"
+]
+],
+"2.16":[
+[
+4150,
+"Adam",
+"My goodness."
+],
+[
+4153,
+"Adam",
+"I can't believe this."
+],
+[
+4157,
+"EVE",
+"This is the Alpha Naytiba."
+],
+[
+4161,
+"EVE",
+"You can tell by looking at its core."
+],
+[
+4164,
+"Adam",
+"An Alpha Core..."
+],
+[
+4174,
+"Adam",
+"If she were..."
+],
+[
+4178,
+"Adam",
+"EVE..."
+],
+[
+4180,
+"EVE",
+"Hmm?"
+],
+[
+4182,
+"Adam",
+"Ahh... There's something you need to know."
+],
+[
+4186,
+"Adam",
+"The truth is..."
+]
+],
+"2.17":[
+[
+4189,
+"Lily",
+"Hello! Here!"
+],
+[
+4192,
+"Lily",
+"Can somebody rescue me? Please?"
+],
+[
+4195,
+"Adam",
+"A human voice?"
+],
+[
+4196,
+"EVE",
+"In the pod!"
+],
+[
+4198,
+"Lily",
+"If you're there, please help!"
+],
+[
+4202,
+"Lily",
+"Ahhhh!"
+],
+[
+4204,
+"Adam",
+"W... what the...?"
+],
+[
+4206,
+"Lily",
+"Ugh... Ahh..."
+],
+[
+4208,
+"Adam",
+"A survivor from the Airborne Squad?"
+],
+[
+4212,
+"EVE",
+"Were you the one who sent the rescue signal?"
+],
+[
+4215,
+"Lily",
+"Huh...?"
+],
+[
+4217,
+"Lily",
+"Yes! Yes, it was me!"
+],
+[
+4221,
+"Lily",
+"You're a member of the 7th Airborne Squad, right?"
+],
+[
+4226,
+"EVE",
+"Yes."
+],
+[
+4227,
+"EVE",
+"And you?"
+],
+[
+4229,
+"Lily",
+"Right!"
+],
+[
+4230,
+"Lily",
+"Let me introduce myself."
+],
+[
+4233,
+"Lily",
+"I'm an Engineering Support of the 5th Airborne Squad."
+],
+[
+4237,
+"Lily",
+"Lily Artemis II."
+],
+[
+4240,
+"Lily",
+"But, you can just call me Lily. Hehe!"
+]
+],
+"2.18":[
+[
+4254,
+"Adam",
+"So just to recap, you were in that hideout waiting for another squad to arrive for almost two years?"
+],
+[
+4261,
+"EVE",
+"And then, you met us."
+],
+[
+4264,
+"Lily",
+"Yes! Thank you so much for saving me!"
+],
+[
+4267,
+"Lily",
+"I've been waiting a long time for the next Squad to come in!"
+],
+[
+4271,
+"Lily",
+"It's been really lonely here..."
+],
+[
+4274,
+"EVE",
+"It's really lucky we were able to find you when we did."
+],
+[
+4278,
+"Lily",
+"EVE, you're from the Airborne Squad Assault Force, right?"
+],
+[
+4283,
+"Lily",
+"Then, I can be your Engineering Support! Of course..."
+],
+[
+4287,
+"Lily",
+"I will need proper equipment first..."
+],
+[
+4290,
+"Adam",
+"Equipment... Hmm..."
+],
+[
+4293,
+"Adam",
+"Well... I did want to say something earlier..."
+],
+[
+4296,
+"Lily",
+"What is it?"
+],
+[
+4298,
+"Adam",
+"Actually, there's a city where other survivors besides me live."
+],
+[
+4304,
+"Lily",
+"What? Really?"
+],
+[
+4307,
+"Adam",
+"It's called Xion. Humanity's last city."
+],
+[
+4310,
+"Adam",
+"If we go there, there might be people that can help us."
+],
+[
+4314,
+"Adam",
+"I have a safehouse with some equipment I bet you would want."
+],
+[
+4317,
+"Lily",
+"Then, let's head there! Quickly!"
+],
+[
+4320,
+"Adam",
+"Before that, I would like to ask you something."
+],
+[
+4324,
+"Adam",
+"Currently, Xion is holding out under the guidance of “Orcal”, who is also our spiritual leader."
+],
+[
+4329,
+"Adam",
+"It's complicated."
+],
+[
+4332,
+"Adam",
+"EVE, I imagine completing your mission isn't any easier having lost your comrades."
+],
+[
+4338,
+"Adam",
+"So, please..."
+],
+[
+4340,
+"Adam",
+"Help me save Xion. If you do, I promise Orcal and I will do everything we can to help you on your mission."
+],
+[
+4348,
+"Adam",
+"It's about joining forces and helping each other, just like we did before."
+],
+[
+4352,
+"Adam",
+"Sound good?"
+],
+[
+4357,
+"EVE",
+"Yes... Thanks to teamwork I was able to get the Alpha Core..."
+],
+[
+4363,
+"Lily",
+"Maybe we can get more information in the city, EVE! Think about it!"
+],
+[
+4368,
+"EVE",
+"Yes. I suppose there's no reason to say no."
+],
+[
+4372,
+"EVE",
+"However, I want to decide after hearing the story from that person you're calling “Orcal”."
+],
+[
+4379,
+"Adam",
+"That shouldn't be a problem."
+],
+[
+4381,
+"Lily",
+"Okay! I can definitely get behind that idea!"
+],
+[
+4385,
+"Adam",
+"Well, I guess that settles that."
+],
+[
+4388,
+"Adam",
+"Alright then, let's head to Xion!"
+],
+[
+4391,
+"Lily",
+"Yes!"
+]
+],
+"3.1":[
+[
+4440,
+"Lily",
+"Wow, look at that! It's huge!"
+],
+[
+4444,
+"EVE",
+"It's surprising to see a city in a place like this."
+],
+[
+4449,
+"Adam",
+"During its prime, over a hundred thousand people called it home."
+],
+[
+4453,
+"Adam",
+"Obviously, now there are fewer..."
+],
+[
+4460,
+"Adam",
+"The place you see below is my safehouse."
+],
+[
+4464,
+"Adam",
+"The auxiliary engine's output is weak, so things can get bumpy. Hold on tight."
+],
+[
+4494,
+"Lily",
+"Wow, a whole city underneath the Wasteland!"
+],
+[
+4500,
+"Lily",
+"It's amazing."
+],
+[
+4507,
+"Adam",
+"Even in the darkest times, it's always safe to bet on human survival instinct."
+],
+[
+4514,
+"EVE",
+"So... Where do we go?"
+],
+[
+4518,
+"Adam",
+"No time for breaks. Typical EVE."
+],
+[
+4528,
+"Adam",
+"Orcal is in the Presence Chamber. Follow me."
+]
+],
+"3.2":[
+[
+4533,
+"Lily",
+"Looks like they built the city deep and high."
+],
+[
+4538,
+"Lily",
+"Are all those walls around the city supposed to protect it from Naytiba attacks?"
+],
+[
+4544,
+"EVE",
+"The walls don't seem to be as reinforced as well as they should be."
+],
+[
+4575,
+"Lily",
+"Wow, what is this place?"
+],
+[
+4577,
+"Lily",
+"I wonder how the Colony would react if they knew about this? Hehe."
+],
+[
+4582,
+"EVE",
+"Most likely, there will be a protocol to rescue everyone."
+],
+[
+4586,
+"EVE",
+"It'll be a big project."
+],
+[
+4587,
+"Lily",
+"But, the only way it'll be possible to contact the Colony will be to finish the mission."
+],
+[
+4592,
+"Lily",
+"I hope that day comes soon!"
+],
+[
+4604,
+"Lily",
+"Adam, why are the streets so... empty?"
+],
+[
+4608,
+"Lily",
+"Is everyone hiding because of us?"
+],
+[
+4611,
+"Adam",
+"We have a situation, here."
+],
+[
+4615,
+"Lily",
+"A situation?"
+],
+[
+4620,
+"Adam",
+"You'll see when you get to the Presence Chamber."
+]
+],
+"3.3":[
+[
+4640,
+"Adam",
+"EVE. Here."
+],
+[
+4669,
+"Adam",
+"Come on. We're almost there."
+],
+[
+4688,
+"Adam",
+"Hey Rael. It's been a while."
+],
+[
+4691,
+"Rael",
+"Looks like you brought guests."
+],
+[
+4693,
+"Adam",
+"Very important guests. Can you open the door?"
+],
+[
+4696,
+"Rael",
+"Go. Orcal is waiting for you."
+],
+[
+4701,
+"Adam",
+"See you soon, Rael."
+]
+],
+"3.4":[
+[
+4720,
+"Lily",
+"Whoa, this place!"
+],
+[
+4722,
+"Lily",
+"This is where the memories are kept, right?"
+],
+[
+4730,
+"Adam",
+"You've got a keen eye. That's right. The Presence Chamber is where memories are stored."
+],
+[
+4735,
+"Adam",
+"The memories of those who couldn't make it back to Mother Sphere."
+],
+[
+4744,
+"Adam",
+"Over here."
+],
+[
+4755,
+"Orcal",
+"Oh... I see we have guests."
+],
+[
+4760,
+"Orcal",
+"Welcome."
+],
+[
+4765,
+"Adam",
+"Let me start the introductions. This is Xion's prophet, Orcal."
+],
+[
+4771,
+"EVE",
+"I'm Airborne Squad Member EVE."
+],
+[
+4774,
+"Lily",
+"My name's Lily, pleased to meet you!"
+],
+[
+4777,
+"Orcal",
+"Adam has told me all about you."
+],
+[
+4781,
+"Orcal",
+"You defeated an Alpha Naytiba."
+],
+[
+4785,
+"Orcal",
+"Could you show me anything it might have dropped?"
+],
+[
+4795,
+"EVE",
+"Here..."
+],
+[
+4796,
+"Orcal",
+"Oh, it's an Alpha Core. Please... a moment."
+],
+[
+4806,
+"Orcal",
+"Your objective is to rid the world of the Elder Naytiba... the leader of all other Naytibas."
+],
+[
+4814,
+"Orcal",
+"Well, then I suppose you're trying to use the Alpha Core as a key to open the way forward to the Nest... Is that right?"
+],
+[
+4823,
+"EVE",
+"How did you... know that?"
+],
+[
+4826,
+"Orcal",
+"Unfortunately... The Nest cannot be opened with the Alpha Core alone."
+],
+[
+4833,
+"Lily",
+"What? No way."
+],
+[
+4836,
+"EVE",
+"But is... Is there really no other way to reach the nest?"
+],
+[
+4841,
+"Orcal",
+"By fusing 4 Alpha Cores together, you create something called a “Master Core”."
+],
+[
+4848,
+"Orcal",
+"Only with the Master Core will you be able to reach the very deepest corner of the Nest."
+],
+[
+4855,
+"Lily",
+"How... How do you know all this?"
+],
+[
+4859,
+"Orcal",
+"Thanks to my personal link to the facility on the surface."
+],
+[
+4864,
+"Orcal",
+"I can search anywhere and everywhere on Earth, all I require is the right amount of energy."
+],
+[
+4872,
+"Lily",
+"That would also mean that you'd be able to track down the Alpha Naytiba!"
+],
+[
+4878,
+"Orcal",
+"That's enough for introductions."
+],
+[
+4881,
+"Orcal",
+"Adam, please insert the Hyper Cell."
+],
+[
+4890,
+"Adam",
+"EVE, here."
+]
+],
+"3.5":[
+[
+4928,
+"Adam",
+"EVE, Lily, this way."
+],
+[
+4932,
+"Lily",
+"Ah, it's so dark... I really don't like the dark..."
+],
+[
+4939,
+"Adam",
+"This is the Hyper Drive. The source of all of Xion's energy."
+],
+[
+4944,
+"Adam",
+"EVE, the Hyper Cell you brought will bring light to Xion."
+],
+[
+4949,
+"Adam",
+"Here, try putting the Hyper Cell in here."
+],
+[
+4986,
+"Lily",
+"Whoa..."
+],
+[
+4990,
+"Lily",
+"Is this some kind of... graveyard?"
+],
+[
+4995,
+"Adam",
+"No, the people here are in a deep sleep due to energy depletion."
+],
+[
+5003,
+"Adam",
+"Carrying on this way... it can only bring darkness."
+],
+[
+5011,
+"Adam",
+"EVE, please help us."
+],
+[
+5022,
+"Adam",
+"Thanks to the Hyper Cell EVE acquired, they're safe for the time being."
+],
+[
+5028,
+"EVE",
+"I'm glad I was able to do something of significance."
+],
+[
+5031,
+"Lily",
+"Do we need more Hyper Cells if the citizens ever want to wake up?"
+],
+[
+5036,
+"Adam",
+"Yes. We need three more Hyper Cells if we ever want to fully rebuild Xion."
+],
+[
+5043,
+"Adam",
+"Let's go back to Orcal and you can hear the rest of the story."
+]
+],
+"3.6":[
+[
+5050,
+"Orcal",
+"Ah... Outsiders."
+],
+[
+5054,
+"Orcal",
+"Thank you for your hard work."
+],
+[
+5056,
+"Orcal",
+"Thanks to you, the lives of tens of thousands of people have been extended."
+],
+[
+5063,
+"Orcal",
+"And my personal link is also stabilizing."
+],
+[
+5067,
+"Lily",
+"That's great news!"
+],
+[
+5069,
+"Lily",
+"Does that mean we can figure out the location of the Alpha Naytiba now?"
+],
+[
+5074,
+"Mann",
+"All the Elder's energy is still being directed at maintaining the Cradle."
+],
+[
+5078,
+"Lily",
+"Who... who are you?"
+],
+[
+5081,
+"Adam",
+"Ah, this here is Mann, a sentinel commander. He also serves as Orcal's bodyguard."
+],
+[
+5087,
+"Orcal",
+"Haha! My skills are still limited, shall we say, so I am not yet able to reach new areas."
+],
+[
+5095,
+"Orcal",
+"However, with the power of more Hyper Cells, I'm certain I can track the location of the Alpha Naytiba."
+],
+[
+5104,
+"Orcal",
+"That's why I'll have to ask you for a little more help."
+],
+[
+5108,
+"Orcal",
+"Altess Levoire... A place out in the Wasteland, a ruin of the past."
+],
+[
+5114,
+"Orcal",
+"Can we count on you to retrieve another Hyper Cell from there?"
+],
+[
+5120,
+"Adam",
+"EVE, I'm sure it'll be of help."
+],
+[
+5124,
+"EVE",
+"Yes. We have no other choice."
+],
+[
+5129,
+"EVE",
+"Adam, Lily, I'll be counting on you."
+],
+[
+5135,
+"Mann",
+"It won't be easy."
+],
+[
+5138,
+"Mann",
+"Make sure to be well-prepared."
+]
+],
+"3.7":[
+[
+5178,
+"Lily",
+"Phew. I feel better now that we're outside."
+],
+[
+5183,
+"Adam",
+"Haha, things can get pretty intense in the Presence Chamber."
+],
+[
+5187,
+"Lily",
+"Yeah, that scary-looking guy wouldn't stop staring at me!"
+],
+[
+5191,
+"Adam",
+"I know he doesn't look it, but he's friendlier than you'd think."
+],
+[
+5197,
+"Adam",
+"I have to finish the maintenance on the Tetrapod before we leave..."
+],
+[
+5201,
+"Adam",
+"EVE, can I ask you for a favor?"
+],
+[
+5205,
+"Adam",
+"I ordered a propulsion control board from a parts store called Sisters' Junk."
+],
+[
+5210,
+"Adam",
+"Can you go pick up the order and meet me back at the safehouse?"
+],
+[
+5214,
+"Adam",
+"Feel free to look around the city while you do."
+],
+[
+5218,
+"EVE",
+"Okay."
+],
+[
+5220,
+"Lily",
+"I'm going to borrow Adam's workshop for a bit. I want to tinker with the drone."
+],
+[
+5226,
+"Adam",
+"Alright, let's all finish what we have to do and meet back at the Tetrapod."
+]
+],
+"3.8":[
+[
+5239,
+"Liam",
+"You looking for Sisters' Junk?"
+],
+[
+5243,
+"Liam",
+"Keep going down this road until you see the stairs on the right."
+],
+[
+5248,
+"Liam",
+"Anyways, it's been a while since I've seen an Angel."
+]
+],
+"3.9":[
+[
+5276,
+"Kaya",
+"Ah... Angel..."
+],
+[
+5280,
+"Kaya",
+"I can't believe the Angel is here!"
+],
+[
+5284,
+"EVE",
+"Are you the owner of the shop?"
+],
+[
+5288,
+"Kaya",
+"Th-that's right... At least, for now."
+],
+[
+5293,
+"EVE",
+"Adam sent me to pick up the new propulsion control board he ordered."
+],
+[
+5297,
+"EVE",
+"I'm here. Is it ready?"
+],
+[
+5300,
+"Kaya",
+"Uh huh, it's ready! I even have a spare one too."
+],
+[
+5306,
+"EVE",
+"Good to know."
+],
+[
+5307,
+"EVE",
+"Let's see. How much is that going to cost?"
+],
+[
+5313,
+"Kaya",
+"N-no-no-no! You can just take this."
+],
+[
+5318,
+"Kaya",
+"I heard you've come to help us. Of course I'll do what I can to help you, as well."
+],
+[
+5327,
+"EVE",
+"Really? Then... I'll accept it. Thank you."
+],
+[
+5333,
+"EVE",
+"In return... Is there something else I can maybe help you with?"
+],
+[
+5337,
+"Kaya",
+"Huh?! Oh, N-no, no..."
+],
+[
+5342,
+"EVE",
+"Haha. It's just that, you looked like you had something weighing on your mind."
+],
+[
+5347,
+"Kaya",
+"Did I, now? I guess I can't hide anything from you, Angel."
+],
+[
+5355,
+"EVE",
+"Do you want to give me the full story?"
+],
+[
+5358,
+"Kaya",
+"Alright. One day, I was out working in the Scrap Plains of the Wasteland."
+],
+[
+5364,
+"Kaya",
+"...when I ran into some Naytibas. I had to ditch my bike and my trunk during the escape."
+],
+[
+5371,
+"Kaya",
+"The bike got caught between hunks of metal... I had to leave it behind or I wouldn't have made it out alive."
+],
+[
+5378,
+"EVE",
+"A bike... Can you give me the exact location?"
+],
+[
+5383,
+"EVE",
+"I do have to go out to the Wasteland, I'll go ahead and find out."
+],
+[
+5388,
+"Kaya",
+"Oh... Thank you very much."
+]
+],
+"3.10":[
+[
+5436,
+"Lily",
+"EVE! Come take a look! Come!"
+],
+[
+5446,
+"EVE",
+"Huh... A drone?"
+],
+[
+5448,
+"Lily",
+"Stretch your arm out in front of you...go on. Hehe."
+],
+[
+5464,
+"EVE",
+"The drone is... different."
+],
+[
+5466,
+"Lily",
+"Yes! This is no longer the drone you knew!"
+],
+[
+5471,
+"Lily",
+"It's an all-new, upgraded Drone 2.0 that can launch long-range projectiles!"
+],
+[
+5477,
+"Lily",
+"No... This is more than just an upgrade! It's an evolution!"
+],
+[
+5490,
+"Lily",
+"Now, try hitting the target!"
+],
+[
+5493,
+"Lily",
+"Great!"
+],
+[
+5496,
+"Lily",
+"Relax!"
+],
+[
+5497,
+"Lily",
+"Right on target again!"
+],
+[
+5500,
+"Lily",
+"Let's try again."
+],
+[
+5505,
+"Lily",
+"Perfect!"
+],
+[
+5509,
+"EVE",
+"That's amazing, Lily."
+],
+[
+5512,
+"Lily",
+"Colony tech, at your service! What do you think?"
+],
+[
+5516,
+"Adam",
+"Tsk... Damn kid. Tinkering with my drone..."
+],
+[
+5520,
+"EVE",
+"It'll be very useful for the mission. Thanks, Lily."
+],
+[
+5525,
+"Lily",
+"Great! Let me know if you ever run out of ammunition!"
+]
+],
+"3.11":[
+[
+5535,
+"EVE",
+"I brought back what you asked for. Here."
+],
+[
+5539,
+"Adam",
+"Great work, EVE."
+],
+[
+5541,
+"Adam",
+"How was your walk around the city?"
+],
+[
+5544,
+"EVE",
+"It looked a little sad... so much empty space."
+],
+[
+5550,
+"EVE",
+"Anyway, let's go to the Wasteland, Adam."
+],
+[
+5554,
+"Adam",
+"Well, there are still some issues with the Tetrapod's steering system... So, I'm afraid we're not able to leave just yet."
+],
+[
+5562,
+"EVE",
+"Then when will you be ready?"
+],
+[
+5565,
+"Adam",
+"Unfortunately, It's going to take longer than a day."
+],
+[
+5570,
+"EVE",
+"Then I'll go ahead on foot. You can use the drone to guide me."
+],
+[
+5574,
+"Adam",
+"What? The Wasteland is a lot bigger than you think."
+],
+[
+5579,
+"EVE",
+"I can't just sit here and wait."
+],
+[
+5581,
+"EVE",
+"In fact, I want to see the Wasteland with my own eyes."
+],
+[
+5587,
+"Adam",
+"You're one of a kind, EVE."
+],
+[
+5590,
+"Adam",
+"Alright, I'll guide you with the drone."
+],
+[
+5597,
+"Lily",
+"EVE, please be careful!"
+],
+[
+5600,
+"EVE",
+"Yes. Thank you."
+],
+[
+5604,
+"Adam",
+"The Wasteland is that way."
+],
+[
+5618,
+"Lily",
+"EVE! EVE, there's something I didn't tell you."
+],
+[
+5622,
+"Lily",
+"It's about time the drone got an upgrade! Come over here!"
+],
+[
+5630,
+"Lily",
+"I want to go to the Wasteland too. Or... do you think I'd just get in the way?"
+],
+[
+5639,
+"Lily",
+"I'm starting to like this place. Hehe."
+]
+],
+"4.1":[
+[
+5671,
+"EVE",
+"The lone and level sands... stretch far away."
+],
+[
+5675,
+"Lily",
+"This is the largest land I've ever seen in my life."
+],
+[
+5680,
+"Adam",
+"And yet danger lurks around every corner."
+],
+[
+5683,
+"Adam",
+"Watch your step. If you trip, you might find yourself caught in the arms of death."
+],
+[
+5689,
+"Adam",
+"Alright, I've entered the scanned coordinates of Altess Levoire. Let's go."
+]
+],
+"4.2":[
+[
+5708,
+"EVE",
+"The camp doesn't have power."
+],
+[
+5711,
+"Adam",
+"Huh? Let's see. Hmm..."
+],
+[
+5716,
+"Adam",
+"It looks like a good amount of the camp's energy is being supplied by nearby areas."
+],
+[
+5721,
+"Adam",
+"I think there's an issue with the supply network."
+],
+[
+5725,
+"EVE",
+"What can we do about it?"
+],
+[
+5727,
+"Adam",
+"Ahh, this is gonna be tricky."
+],
+[
+5735,
+"Adam",
+"Outside of Xion, there's a Solar Tower that supports energy links to nearby facilities."
+],
+[
+5740,
+"Adam",
+"It seems like there might be a problem with the tower."
+],
+[
+5744,
+"Adam",
+"We're going to have to go and check."
+]
+],
+"4.2b":[
+[
+5767,
+"Adam",
+"It's rare so make sure to hold onto it if you come across one."
+],
+[
+6114,
+"Adam",
+"Wow, great moves. Almost as good as mine."
+],
+[
+6119,
+"EVE",
+"It must be the drone, not you."
+],
+[
+6148,
+"Adam",
+"Keep following the path and you'll see Altess Levoire."
+]
+],
+"4.3":[
+[
+6247,
+"EVE",
+"Are we going to need a security code?"
+],
+[
+6250,
+"Adam",
+"No, but getting ourselves inside might prove to be a bit of a challenge."
+],
+[
+6255,
+"EVE",
+"Huh?"
+],
+[
+6256,
+"Adam",
+"You'll find out."
+],
+[
+6264,
+"Quiel",
+"Halt, outsider."
+],
+[
+6269,
+"EVE",
+"Who are you?"
+],
+[
+6272,
+"Quiel",
+"I'm Royal Guard Quiel. I'm under direct orders from Orcal to protect the ruins."
+],
+[
+6278,
+"Quiel",
+"Do you know this is a restricted area?"
+],
+[
+6284,
+"Lily",
+"Wait... Wait, but we are here to do a favor for Orcal!"
+],
+[
+6290,
+"Quiel",
+"Even so, I can't let anyone in who isn't qualified."
+],
+[
+6294,
+"EVE",
+"Qualified?"
+],
+[
+6297,
+"Quiel",
+"If you manage to defeat me... I'll let you pass."
+],
+[
+6303,
+"EVE",
+"Well, if that's the case."
+],
+[
+6340,
+"Quiel",
+"Very good..."
+],
+[
+6343,
+"Quiel",
+"I underestimated your ability to fight on equal footing with the Alpha Naytiba."
+],
+[
+6348,
+"Quiel",
+"It was an honor to spar with you."
+],
+[
+6351,
+"EVE",
+"We can enter now, right?"
+],
+[
+6354,
+"Quiel",
+"Yes."
+],
+[
+6356,
+"Quiel",
+"Altess Levoire has been contaminated by Naytibas for a long time."
+],
+[
+6362,
+"Quiel",
+"No one has ever made it back alive."
+],
+[
+6365,
+"Quiel",
+"However, with you... I have hope."
+]
+],
+"4.4":[
+[
+6422,
+"EVE",
+"The blade... stopped working all of a sudden."
+],
+[
+6426,
+"Adam",
+"Huh? The drone scan isn't working either. Hold on."
+],
+[
+6430,
+"Adam",
+"This is bad. There's an unusual electromagnetic security field disrupting the system."
+],
+[
+6437,
+"EVE",
+"There should be Naytibas around here."
+],
+[
+6440,
+"Adam",
+"Ah! Equipping the drone is still possible. Same goes for shooting at range!"
+],
+[
+6444,
+"Adam",
+"I guess we should thank Lily for that."
+],
+[
+6447,
+"EVE",
+"That's more than enough. Entering now."
+]
+],
+"4.5":[
+[
+6484,
+"Lily",
+"From the outside, the ruins looked old..."
+],
+[
+6488,
+"Lily",
+"But, inside, it looks so modern..."
+],
+[
+6492,
+"Lily",
+"Something about this feels off, to me."
+],
+[
+6495,
+"Lily",
+"The time period doesn't seem to line up at all."
+],
+[
+6500,
+"EVE",
+"I feel the same."
+],
+[
+6542,
+"Adam",
+"Uh! On the floor! Step back!"
+],
+[
+6548,
+"Adam",
+"There's a rope in front of you."
+],
+[
+6570,
+"Adam",
+"Well that's one way to greet people."
+]
+],
+"4.6":[
+[
+6585,
+"Lily",
+"Wow... This place..."
+],
+[
+6589,
+"EVE",
+"...is filled with capsules."
+],
+[
+6591,
+"Lily",
+"Was it a research facility?"
+],
+[
+6636,
+"Adam",
+"EVE! It's a Naytiba!!"
+],
+[
+6648,
+"Adam",
+"There's a camp."
+]
+],
+"4.6b":[
+[
+6737,
+"Adam",
+"It can only be opened with the remote panel. There should be one in the control room."
+],
+[
+6738,
+"EVE",
+"I can't let my guard down, not here."
+],
+[
+6768,
+"Adam",
+"It's open. Let's head to the gates."
+]
+],
+"4.6c":[
+[
+6804,
+"Adam",
+"Hmm... Maybe the pattern under your feet is a hint?"
+],
+[
+6848,
+"Adam",
+"Great. Let's move to the next area."
+]
+],
+"4.6d":[
+[
+6878,
+"Adam",
+"I'm detecting a fusion cell in that generator."
+],
+[
+6881,
+"Adam",
+"Let's get it out of there."
+],
+[
+6962,
+"Adam",
+"The door on the other side's open."
+],
+[
+7004,
+"Adam",
+"The laser is on! Let's go down."
+],
+[
+7112,
+"Adam",
+"Great! Success."
+]
+],
+"4.6e":[
+[
+7140,
+"Lily",
+"...this lab..."
+],
+[
+7141,
+"Lily",
+"Do you think humans used this facility to study Naytibas?"
+],
+[
+7147,
+"EVE",
+"Yes, they might have done, Lily."
+],
+[
+7149,
+"EVE",
+"After all, knowing your enemy is often the first step towards defeating them."
+],
+[
+7154,
+"EVE",
+"But this place seems more like a manufacturing facility, to me."
+]
+],
+"4.7":[
+[
+7197,
+"Adam",
+"All the lights are red... I have a bad feeling."
+],
+[
+7207,
+"Adam",
+"Damn! We're stuck!"
+],
+[
+7226,
+"Adam",
+"They passed through the lasers without a single scratch!"
+],
+[
+7251,
+"Adam",
+"Phew. I'm glad you made it."
+],
+[
+7273,
+"Adam",
+"Done. The elevator should work now."
+]
+],
+"4.7b":[
+[
+7289,
+"Adam",
+"There's contamination here as well?"
+],
+[
+7292,
+"Adam",
+"There should be a weakness."
+],
+[
+7297,
+"Adam",
+"Great job!"
+],
+[
+7325,
+"Adam",
+"...Contamination is advancing here."
+],
+[
+7335,
+"Adam",
+"We're almost there."
+],
+[
+7345,
+"EVE",
+"The path is blocked."
+],
+[
+7347,
+"Adam",
+"I'll look for a different route."
+],
+[
+7350,
+"Adam",
+"We can take a detour through the vent."
+]
+],
+"4.7c":[
+[
+7368,
+"Adam",
+"It's closed. We have to look for a security code."
+],
+[
+7381,
+"Adam",
+"It was somewhere nearby."
+],
+[
+7387,
+"Adam",
+"Try entering the code."
+],
+[
+7399,
+"Adam",
+"It worked!"
+],
+[
+7410,
+"Adam",
+"The wind is making it hard to control the drone."
+],
+[
+7425,
+"Adam",
+"Come on, let's get out of here."
+]
+],
+"4.8":[
+[
+7502,
+"Adam",
+"A supply camp is here as well..."
+],
+[
+7505,
+"Adam",
+"Let's take a breath anyway."
+],
+[
+7530,
+"EVE",
+"The Naytibas here... they look almost human."
+],
+[
+7534,
+"EVE",
+"These Naytibas are definitely different from the ones on the surface."
+],
+[
+7539,
+"EVE",
+"A lot of them aren't even on our list of Naytibas."
+],
+[
+7542,
+"EVE",
+"Elder... You're keeping something from us... What is it?"
+]
+],
+"4.9":[
+[
+7575,
+"Adam",
+"Be careful, EVE. It grew by consuming the Hyper Cell."
+],
+[
+7618,
+"Adam",
+"Look, it's a Hyper Drive."
+],
+[
+7635,
+"EVE",
+"The Hyper Cell's preservation status is... good."
+],
+[
+7638,
+"Adam",
+"Great, be careful with it now."
+],
+[
+7641,
+"Adam",
+"You should head back. I'll have the pod waiting for you once you go outside."
+]
+],
+"4.10":[
+[
+7646,
+"EVE",
+"Huh? Wait!"
+],
+[
+7648,
+"EVE",
+"There's... There's a Legacy here!"
+],
+[
+7651,
+"Adam",
+"A Legacy? What's that?"
+],
+[
+7654,
+"EVE",
+"It's a device with records left by the Airborne Squad before me."
+],
+[
+7658,
+"EVE",
+"They leave important information for the next Airborne Squad."
+],
+[
+7662,
+"Adam",
+"I see. But why would an Airborne Squad come all the way here?"
+],
+[
+7668,
+"Lily",
+"Maybe they knew something about the Alpha or the Elder."
+],
+[
+7672,
+"EVE",
+"I'll check the Legacy."
+],
+[
+7683,
+"Raven",
+"Day 8 after the 2nd dive, 3rd record."
+],
+[
+7688,
+"Raven",
+"Legacy Account Raven. Remaining survivors: Ripley and Aniss."
+],
+[
+7694,
+"Raven",
+"Aniss is in a bad condition. Death is very likely at this rate."
+],
+[
+7700,
+"Raven",
+"We discovered this laboratory 4.47 kilometers from the drop-off point."
+],
+[
+7707,
+"Raven",
+"It seems to be a facility that studied Naytibas, but it's hard to obtain accurate information due to severe contamination."
+],
+[
+7715,
+"Raven",
+"However, I discovered an astonishing fact while searching through the data."
+],
+[
+7720,
+"Raven",
+"Before the war we call the Final War, there was another war."
+],
+[
+7726,
+"Raven",
+"It was a war fought between humanity, and the androids humanity had themselves created: the so-called Andro-Eidos."
+],
+[
+7737,
+"Raven",
+"Humans lost the war... against their own creation."
+],
+[
+7741,
+"Raven",
+"The few humans who did survive hid in underground facilities, but the hunt was far from over."
+],
+[
+7748,
+"Raven",
+"However, an unexpected factor turned the tide of the war."
+],
+[
+7753,
+"Raven",
+"With mankind at the verge of extinction, Naytibas, powerful creatures from an unknown origin, appeared out of nowhere."
+],
+[
+7761,
+"Raven",
+"The war with the Naytibas brought about the destruction of the androids..."
+],
+[
+7767,
+"Raven",
+"And so, during this time, mankind was able to make its escape to the Colony."
+],
+[
+7773,
+"Raven",
+"From now on, I plan to investigate the origin of Naytibas."
+],
+[
+7777,
+"Raven",
+"Hopefully at the origin point I should find the Elder Naytiba."
+],
+[
+7782,
+"Raven",
+"To anyone who may be watching."
+],
+[
+7785,
+"Raven",
+"May Mother Sphere's blessings be with you..."
+]
+],
+"4.11":[
+[
+7797,
+"EVE",
+"I didn't think a record like this existed..."
+],
+[
+7801,
+"Lily",
+"And... there was another big war before the Final War..."
+],
+[
+7807,
+"Lily",
+"I never learned about anything like that at the Colony."
+],
+[
+7810,
+"EVE",
+"What do you think, Adam?"
+],
+[
+7812,
+"Adam",
+"The history of mankind is riddled with conflict. It's hardly a surprise to hear about wars before the Final War."
+],
+[
+7820,
+"EVE",
+"Even so... It's strange that this wasn't passed down."
+],
+[
+7825,
+"EVE",
+"I'll retrieve the Legacy and go back."
+],
+[
+7828,
+"Adam",
+"Wait a moment, EVE. I can pick you up with the Tetrapod."
+],
+[
+7832,
+"EVE",
+"Okay. I'll be waiting."
+]
+],
+"5.1":[
+[
+7856,
+"Adam",
+"You did great, EVE. Shall we go back to Xion?"
+],
+[
+7861,
+"Adam",
+"Let's get on board."
+],
+[
+7914,
+"Lily",
+"...To distribute the power of the Hyper Cell..."
+],
+[
+7917,
+"Lily",
+"Huh? I didn't know you were next to me."
+],
+[
+7921,
+"Lily",
+"Did you go to the Presence Chamber already?"
+],
+[
+7925,
+"Lily",
+"I'll head to the Presence Chamber soon. Hehe."
+],
+[
+8054,
+"Orcal",
+"Oh... As expected."
+],
+[
+8057,
+"Orcal",
+"My eyes did not deceive me."
+],
+[
+8060,
+"Orcal",
+"Excellent work, Adam. I'll leave this one to you as well."
+],
+[
+8067,
+"Adam",
+"Let's go to the Hyper Drive."
+],
+[
+8075,
+"Engineer",
+"Secondary drive energy injection."
+],
+[
+8086,
+"Lily",
+"Whoa... It looks brighter now!"
+],
+[
+8090,
+"Adam",
+"Yes. What we're doing is really worth it."
+],
+[
+8130,
+"Orcal",
+"Once again, thank you."
+],
+[
+8133,
+"EVE",
+"Now it's your turn."
+],
+[
+8136,
+"Mann",
+"Wait. He will give you an answer."
+],
+[
+8147,
+"Orcal",
+"There's a sewage treatment facility and a Train Graveyard in the old city center..."
+],
+[
+8153,
+"Orcal",
+"I am detecting the frequencies of an Alpha Naytiba coming from Matrix 11."
+],
+[
+8159,
+"EVE",
+"Matrix 11..."
+],
+[
+8162,
+"Orcal",
+"I will forward the map data to the Tetrapod."
+],
+[
+8166,
+"Orcal",
+"It will guide you as you attempt to travel to the Alpha Naytiba's location."
+],
+[
+8172,
+"Lily",
+"Thanks for helping us. It means a lot."
+],
+[
+8176,
+"Orcal",
+"None of this can compare to all that you have done for Xion, I assure you."
+],
+[
+8182,
+"Orcal",
+"Mmm... I wish you luck."
+]
+],
+"5.2":[
+[
+8214,
+"Lily",
+"The town seems... different!"
+],
+[
+8218,
+"EVE",
+"I see more people. More signs..."
+],
+[
+8222,
+"Adam",
+"I told you, what we've accomplished has been well worth it."
+],
+[
+8227,
+"Adam",
+"I don't think we'll be catching any more sideways glances."
+],
+[
+8233,
+"Lily",
+"That's great to hear. To be honest, I was getting a bit anxious."
+],
+[
+8238,
+"Adam",
+"I'm heading over to the Tetrapod. Why don't you take some time to enjoy the new scenery."
+]
+],
+"5.3":[
+[
+8274,
+"Lily",
+"EVE, you're here!"
+],
+[
+8277,
+"Lily",
+"Look over here."
+],
+[
+8280,
+"EVE",
+"What's this?"
+],
+[
+8284,
+"Lily",
+"Hehe. This here is an Alpha Signal Meter!"
+],
+[
+8288,
+"Lily",
+"This device uses the subtle resonance from the Alpha Core to pinpoint its location."
+],
+[
+8295,
+"Lily",
+"It can't reach a super-long distance, but..."
+],
+[
+8300,
+"Lily",
+"You'll find it useful once you head over to the location Orcal told you about."
+],
+[
+8306,
+"Adam",
+"Wow, good work. You're gonna put me out of a job."
+],
+[
+8311,
+"Lily",
+"I thought you were already out of a job. Hehe."
+],
+[
+8315,
+"Adam",
+"You little brat."
+],
+[
+8318,
+"EVE",
+"Thank you for helping me out all the time, Lily."
+],
+[
+8323,
+"Lily",
+"And just... one more!"
+],
+[
+8326,
+"Lily",
+"Can you turn around for me?"
+],
+[
+8337,
+"Lily",
+"Here! Done."
+],
+[
+8339,
+"EVE",
+"What have you done, Lily?"
+],
+[
+8342,
+"Lily",
+"I customized the power distribution of the body cell."
+],
+[
+8347,
+"Lily",
+"Doesn't your body feel lighter?"
+],
+[
+8351,
+"EVE",
+"Something... does feel different."
+],
+[
+8355,
+"Lily",
+"If you try jumping, I bet you'll notice the difference. Hehe."
+]
+],
+"5.4":[
+[
+8378,
+"Adam",
+"So, you're ready to go?"
+],
+[
+8380,
+"Adam",
+"Matrix 11 is an underground facility."
+],
+[
+8384,
+"Adam",
+"The search perimeter is extensive, so make sure you're prepared."
+],
+[
+8390,
+"EVE",
+"All preparations are complete."
+],
+[
+8392,
+"Lily",
+"Finally! Looks like the time has come to test out the Alpha Signal Meter!"
+],
+[
+8397,
+"Adam",
+"Yes. And if it functions as intended, things should be a lot easier."
+],
+[
+8403,
+"Adam",
+"Alright, let me take you to Matrix 11."
+]
+],
+"6.1":[
+[
+8541,
+"Adam",
+"Ugh. The building is old, most things don't even work."
+],
+[
+8546,
+"EVE",
+"An underground facility... Is it some kind of bunker?"
+],
+[
+8551,
+"Adam",
+"It became one, yeah, but it was a subway station first."
+],
+[
+8554,
+"Adam",
+"The subway moves people around the city using a web-like system."
+],
+[
+8558,
+"Adam",
+"Or, well, it used to do that."
+],
+[
+8562,
+"Adam",
+"Alright then, let's go get us an Alpha Core."
+],
+[
+8566,
+"EVE",
+"Lily, did you locate the core?"
+],
+[
+8569,
+"Lily",
+"One moment please! I'm rebuilding the map data."
+],
+[
+8574,
+"EVE",
+"I'll go inside first."
+],
+[
+8589,
+"Adam",
+"Watch out!"
+],
+[
+8590,
+"Adam",
+"This place is old, structural integrity might be compromised."
+]
+],
+"6.2":[
+[
+8639,
+"Adam",
+"Why don't we keep that door open?"
+],
+[
+8641,
+"Adam",
+"We don't know what might happen."
+],
+[
+8642,
+"Adam",
+"Looks like they used to work here."
+],
+[
+8644,
+"Adam",
+"Let's take a look."
+],
+[
+8661,
+"Adam",
+"Hold on... I heard something..."
+],
+[
+8665,
+"Adam",
+"Behind you!"
+],
+[
+8671,
+"Adam",
+"The Naytiba is using a dead body as its host!"
+],
+[
+8693,
+"Adam",
+"Wow, I've never seen a Naytiba use a corpse as its host."
+],
+[
+8698,
+"EVE",
+"We'll probably encounter more of them soon enough."
+],
+[
+8701,
+"Adam",
+"I hope not..."
+],
+[
+8718,
+"Adam",
+"Huh? EVE!"
+],
+[
+8720,
+"Adam",
+"I'm picking up a supply signal."
+],
+[
+8730,
+"Adam",
+"Argh! It's an ambush!"
+],
+[
+8752,
+"Adam",
+"EVE, oil drums rolling around here again."
+]
+],
+"6.3":[
+[
+8766,
+"EVE",
+"Here as well..."
+],
+[
+8767,
+"Adam",
+"Yes, there are traces of survivors that lived here."
+],
+[
+8771,
+"EVE",
+"I wonder how long it's been since the sound of a piano echoed down this tunnel."
+],
+[
+8809,
+"Adam",
+"Ugh... That was so gross."
+],
+[
+8813,
+"Adam",
+"Or I guess... grosser than usual."
+],
+[
+8815,
+"EVE",
+"Looked like they slowly took over the train."
+],
+[
+8923,
+"Adam",
+"This place looks safe."
+],
+[
+8925,
+"Adam",
+"Let's rest for a bit."
+]
+],
+"6.4":[
+[
+8973,
+"Adam",
+"Phew, close one, too focused on treasure."
+],
+[
+9004,
+"Adam",
+"Let's store the code, careful not to lose it."
+],
+[
+9051,
+"Adam",
+"Ugh... The landfill...!"
+],
+[
+9054,
+"EVE",
+"There are a lot of them."
+],
+[
+9056,
+"Adam",
+"Assess the situation before engaging."
+],
+[
+9106,
+"Adam",
+"Whew, that was tougher than expected."
+],
+[
+9108,
+"Adam",
+"Are you alright?"
+],
+[
+9110,
+"EVE",
+"This is nothing. Let's open the box."
+],
+[
+9152,
+"Adam",
+"It's a fusion cell. There was a fusion drive upstairs. Shall we go?"
+],
+[
+9197,
+"Adam",
+"I can finally see the light."
+],
+[
+9199,
+"Adam",
+"I can also see some tough looking Naytibas."
+],
+[
+9202,
+"EVE",
+"Leave it to me."
+]
+],
+"6.5":[
+[
+9266,
+"EVE",
+"May your memories live on... forever."
+],
+[
+9287,
+"Lily",
+"EVE, map data restoration complete!"
+],
+[
+9289,
+"EVE",
+"That's great, but the road ended."
+],
+[
+9293,
+"Lily",
+"Hmm... the core's signal is leading to the road up there."
+],
+[
+9297,
+"EVE",
+"Then, let's find a way up."
+],
+[
+9299,
+"Adam",
+"Wait... You're really going there?"
+],
+[
+9310,
+"EVE",
+"Ugh...!"
+],
+[
+9311,
+"Adam",
+"Are you sure about this? One wrong step and it's over."
+],
+[
+9315,
+"EVE",
+"I'm fine."
+],
+[
+9319,
+"Adam",
+"EVE, whatever you do, don't look down."
+],
+[
+9323,
+"Adam",
+"Oh, come on."
+],
+[
+9391,
+"Adam",
+"I see a rope."
+],
+[
+9435,
+"Adam",
+"Wow!"
+],
+[
+9445,
+"Adam",
+"Ugh. Are you alright?"
+],
+[
+9477,
+"Adam",
+"Let's go, it's collapsing!"
+],
+[
+9488,
+"Adam",
+"EVE! This way!"
+],
+[
+9494,
+"Adam",
+"Damn it! Run!"
+],
+[
+9512,
+"Adam",
+"Phew... That's enough excitement for one day."
+],
+[
+9516,
+"EVE",
+"(breathing) That was close... Thank you."
+],
+[
+9519,
+"Adam",
+"Wow, a thank you? For me? I could get used to this."
+],
+[
+9534,
+"Adam",
+"Head towards that door."
+]
+],
+"6.6":[
+[
+9536,
+"EVE",
+"It's a supply camp."
+],
+[
+9538,
+"Adam",
+"Ahh... Let's take a break this time."
+],
+[
+9552,
+"Lily",
+"How far are you from the alpha core?"
+],
+[
+9554,
+"Adam",
+"Hey, hey! Don't push me while I'm operating!"
+],
+[
+9558,
+"Lily",
+"I know you're taking a break! Hmph."
+],
+[
+9562,
+"Lily",
+"Are you sure this is the right way? Maybe I should be in charge of navigation."
+],
+[
+9566,
+"Adam",
+"Hmm, how about you do your job and I'll do mine?"
+],
+[
+9570,
+"EVE",
+"Alright, stop it, both of you. Let's go."
+]
+],
+"6.7":[
+[
+9584,
+"Adam",
+"It's the Train Graveyard."
+],
+[
+9586,
+"Adam",
+"Ahh! Another tremor!"
+],
+[
+9589,
+"EVE",
+"Let's go."
+],
+[
+9590,
+"Adam",
+"Wait, wait, slow down!"
+],
+[
+9673,
+"Adam",
+"It's falling apart."
+],
+[
+9675,
+"Adam",
+"Let's get out of here."
+]
+],
+"6.7b":[
+[
+9722,
+"Adam",
+"Lucky us! I spy a supply box."
+],
+[
+9732,
+"Adam",
+"No such thing as a free lunch..."
+],
+[
+9859,
+"Adam",
+"There's a road up here."
+],
+[
+9862,
+"Adam",
+"And a camp up ahead."
+],
+[
+9864,
+"Adam",
+"Let's stop. I want to take off my headset."
+]
+],
+"6.8":[
+[
+9897,
+"Adam",
+"EVE, wait..."
+],
+[
+9899,
+"Adam",
+"Did you hear that sound up there?"
+],
+[
+9901,
+"EVE",
+"Yes, I heard it."
+],
+[
+9904,
+"EVE",
+"Get ready."
+],
+[
+9909,
+"Adam",
+"Is it hiding?"
+],
+[
+10011,
+"Adam",
+"Fantastic finish!"
+]
+],
+"6.8b":[
+[
+10018,
+"Adam",
+"A train on top of the lift... This doesn't look easy either."
+],
+[
+10023,
+"EVE",
+"Let's go up and take a look."
+],
+[
+10038,
+"Adam",
+"I think that lift was probably used to clean the train cars?"
+],
+[
+10042,
+"Adam",
+"How about we use the control panel to go across?"
+],
+[
+10046,
+"Adam",
+"The exit's on that side."
+]
+],
+"6.9":[
+[
+10105,
+"Adam",
+"I'm detecting a core signal coming from below."
+],
+[
+10110,
+"Adam",
+"I'm thinking we're gonna need to cut through the sewer system."
+],
+[
+10114,
+"EVE",
+"Another sewer?"
+],
+[
+10117,
+"EVE",
+"I'd like to avoid getting wet..."
+],
+[
+10120,
+"Adam",
+"This transportation network was built on top of the sewer system."
+],
+[
+10126,
+"Adam",
+"If you don't like it, we could always find another way."
+],
+[
+10130,
+"Adam",
+"What... What was that sound?"
+],
+[
+10140,
+"EVE",
+"That noise... It... It isn't normal..."
+],
+[
+10146,
+"EVE",
+"Why's that sound coming from the Airborne Squad channel?"
+],
+[
+10150,
+"Adam",
+"Naytibas shouldn't be able to hack communication lines."
+],
+[
+10155,
+"Lily",
+"Oh? That sound and the negative pattern from the alpha core match!"
+],
+[
+10160,
+"Adam",
+"What the hell... What exactly is happening down there?"
+],
+[
+10165,
+"EVE",
+"We'll have to find out ourselves."
+],
+[
+10168,
+"EVE",
+"Let's hurry."
+],
+[
+10179,
+"Lily",
+"That sound... It might be a survivor from the Airborne Squad!"
+],
+[
+10184,
+"EVE",
+"Alright, Lily. I'll hurry."
+],
+[
+10186,
+"Adam",
+"Lily... I need this communication line."
+],
+[
+10189,
+"Lily",
+"Hmph! Meanie!"
+],
+[
+10191,
+"Adam",
+"What? You were the one that interrupted..."
+],
+[
+10194,
+"EVE",
+"Stop! We've got to focus."
+]
+],
+"6.10":[
+[
+10249,
+"EVE",
+"This area..."
+],
+[
+10251,
+"Adam",
+"Wow, this place looks complicated."
+],
+[
+10255,
+"Adam",
+"We're going to have to take that elevator up. That's how we reach the exit."
+],
+[
+10263,
+"Adam",
+"We can go left or down that ladder."
+],
+[
+10266,
+"Adam",
+"Should we take a look at that path first?"
+],
+[
+10307,
+"Adam",
+"We'll have to get this moving to go upstairs."
+],
+[
+10311,
+"EVE",
+"I'll look for the fusion cell."
+],
+[
+10413,
+"Adam",
+"Found it! Now, let's go downstairs."
+],
+[
+10461,
+"Adam",
+"Found it! The floodgate controller."
+],
+[
+10501,
+"Adam",
+"Hear that? Sounds like water!"
+],
+[
+10504,
+"EVE",
+"It's that path."
+],
+[
+10506,
+"Adam",
+"Let's go back."
+],
+[
+10602,
+"Adam",
+"Well, it's flooded. Expected as much."
+],
+[
+10605,
+"Adam",
+"Can you get to where the hazard lights are flashing?"
+],
+[
+10609,
+"EVE",
+"Ugh... More swimming..."
+]
+],
+"6.11":[
+[
+10631,
+"EVE",
+"It's like we're just going around in circles."
+],
+[
+10635,
+"Adam",
+"Don't worry. I'm keeping track of our steps."
+],
+[
+10673,
+"EVE",
+"This one contaminated a non-living thing."
+],
+[
+10676,
+"EVE",
+"Are the Naytibas going through a change?"
+],
+[
+10745,
+"EVE",
+"May your memories live on... forever."
+],
+[
+10772,
+"Adam",
+"I'm afraid we have to give up."
+],
+[
+10816,
+"Adam",
+"Yes...!"
+],
+[
+10818,
+"EVE",
+"You happy?"
+],
+[
+10847,
+"Adam",
+"Wow, that spooked me."
+],
+[
+10850,
+"EVE",
+"I was focused on the box. That was bad of me."
+],
+[
+10854,
+"Adam",
+"It wasn't that bad."
+]
+],
+"6.12":[
+[
+10897,
+"EVE",
+"I can feel warmth from this place."
+],
+[
+10900,
+"Adam",
+"There's evidence that survivors were once here..."
+],
+[
+10921,
+"EVE",
+"I wonder... What led everyone to stay in a place like this."
+],
+[
+10925,
+"Adam",
+"All I know is that we're the only ones here right now."
+],
+[
+10960,
+"Adam",
+"Just as I thought... Groups of survivors were set up here."
+],
+[
+10965,
+"Adam",
+"From the looks of it, this place has been abandoned for a long time."
+],
+[
+10970,
+"EVE",
+"Then... Why do I feel warm?"
+],
+[
+10973,
+"Adam",
+"Well, let's take a look around."
+],
+[
+10997,
+"Adam",
+"This is..."
+],
+[
+10998,
+"EVE",
+"It's a place to honor the dead."
+],
+[
+11003,
+"EVE",
+"They're still waiting for the salvation Mother Sphere promised them."
+],
+[
+11009,
+"Adam",
+"Damn."
+],
+[
+11013,
+"EVE",
+"I want to send the memories left here to Mother Sphere. That's where they belong."
+],
+[
+11021,
+"Adam",
+"I'll help."
+],
+[
+11023,
+"Lily",
+"Me, too! Me, too!"
+],
+[
+11025,
+"EVE",
+"Thank you, both of you."
+],
+[
+11159,
+"EVE",
+"I think someone slept here."
+],
+[
+11161,
+"Adam",
+"Not a good place for sweet dreams..."
+]
+],
+"6.13":[
+[
+11224,
+"Adam",
+"We escaped, but it's just another sewer."
+],
+[
+11228,
+"EVE",
+"It's like a matryoshka doll..."
+],
+[
+11231,
+"Adam",
+"A matry... what now? What are you saying?"
+],
+[
+11309,
+"Adam",
+"Things keep getting worse and worse."
+],
+[
+11312,
+"EVE",
+"It means we're getting closer to the source."
+],
+[
+11315,
+"Adam",
+"It's creepy..."
+],
+[
+11413,
+"Adam",
+"EVE, over there."
+],
+[
+11414,
+"Adam",
+"It looks like this old generator still works."
+],
+[
+11416,
+"Adam",
+"This is how we operate the lift? Ugh... I hate things like this."
+],
+[
+11422,
+"EVE",
+"Why?"
+],
+[
+11423,
+"Adam",
+"You've never seen... movies? This is a classic trope."
+],
+[
+11473,
+"Adam",
+"Let's try using the lift again."
+]
+],
+"6.14":[
+[
+11499,
+"Adam",
+"It's a little too quiet..."
+]
+],
+"6.15":[
+[
+11516,
+"Adam",
+"EVE, shh! Over there."
+],
+[
+11638,
+"Adam",
+"Whew. That was close."
+],
+[
+11641,
+"Adam",
+"That was a tough opponent."
+],
+[
+11644,
+"Adam",
+"EVE, you okay?"
+],
+[
+11647,
+"EVE",
+"Yes. Let's continue."
+]
+],
+"6.16":[
+[
+11740,
+"Adam",
+"A lift route without an actual lift..."
+],
+[
+11744,
+"EVE",
+"What?"
+],
+[
+11746,
+"Adam",
+"Oh nothing, it just has bad news written all over it."
+],
+[
+11749,
+"Adam",
+"Damn. It's been flooded with water."
+],
+[
+11753,
+"EVE",
+"Ugh. Again?"
+],
+[
+11771,
+"EVE",
+"Let's try scanning."
+],
+[
+11776,
+"Adam",
+"There are three gates, and a bunch of other things."
+],
+[
+11780,
+"EVE",
+"Our priority is finding an exit."
+],
+[
+11782,
+"Adam",
+"How come you don't like swimming?"
+],
+[
+11785,
+"EVE",
+"I don't really know... I guess, it just makes me think back to when I was born."
+],
+[
+11790,
+"EVE",
+"Aren't the waters here on Earth usually... contaminated?"
+],
+[
+11794,
+"Adam",
+"Well, it isn't great for our bodies."
+],
+[
+11797,
+"Adam",
+"Just the thought of cleaning this drone is making me dizzy."
+],
+[
+11851,
+"Adam",
+"Just forget about the broken door, for now."
+],
+[
+11939,
+"EVE",
+"Got it. Now let's go."
+],
+[
+11942,
+"Adam",
+"Already?"
+],
+[
+11944,
+"Adam",
+"How about we look around a little more? Just a little."
+],
+[
+11948,
+"EVE",
+"I mean, what's the point?"
+],
+[
+11951,
+"Adam",
+"For this kind of work, a thorough search is the bare minimum."
+],
+[
+12006,
+"EVE",
+"It was a waste of time."
+],
+[
+12008,
+"Adam",
+"A waste? Can't say it was entirely useless, though."
+],
+[
+12012,
+"EVE",
+"I don't care about that. I just want a bath."
+]
+],
+"6.17":[
+[
+12037,
+"Adam",
+"W... what?"
+],
+[
+12041,
+"EVE",
+"It's a trap!"
+],
+[
+12046,
+"Adam",
+"Here!"
+],
+[
+12056,
+"Adam",
+"Ahh!"
+],
+[
+12059,
+"Adam",
+"Y-you okay?!"
+],
+[
+12061,
+"EVE",
+"Ah... I'm fine."
+],
+[
+12063,
+"Adam",
+"It's collapsing! EVE, run!"
+],
+[
+12085,
+"Adam",
+"EVE! No!"
+],
+[
+12129,
+"EVE",
+"Ugh."
+],
+[
+12130,
+"Adam",
+"Are you alright?"
+],
+[
+12132,
+"EVE",
+"For now..."
+],
+[
+12134,
+"Adam",
+"EVE! Look up!"
+],
+[
+12137,
+"Adam",
+"Jump!"
+],
+[
+12148,
+"Adam",
+"Well, got to love a challenge..."
+],
+[
+12153,
+"EVE",
+"This place. The air's different."
+],
+[
+12157,
+"Adam",
+"I feel it, too. I'm getting nervous."
+],
+[
+12192,
+"Adam",
+"Okay, that was close... How about we take a breather?"
+],
+[
+12208,
+"Lily",
+"We're very close to the Alpha Signal."
+],
+[
+12212,
+"Lily",
+"It looks like the Alpha Naytiba is just up these stairs."
+],
+[
+12222,
+"Adam",
+"EVE! Look at this!"
+],
+[
+12226,
+"EVE",
+"This... Is a 2nd Airborne Squad Legacy."
+],
+[
+12231,
+"Lily",
+"Let's check it out."
+],
+[
+12234,
+"Lily",
+"Maybe we'll be able to finally solve the mystery of that last Legacy."
+],
+[
+12239,
+"Adam",
+"Wait, hold on a minute, playing it here could provoke the other Naytibas."
+],
+[
+12244,
+"Adam",
+"Don't worry, we'll still have time to check the Legacy after retrieving the Alpha Core."
+],
+[
+12249,
+"EVE",
+"Yes. For now, we should focus on fighting the Alpha Naytiba."
+],
+[
+12254,
+"EVE",
+"I'll hold on to it. Let's go."
+]
+],
+"6.18":[
+[
+12287,
+"EVE",
+"What is this place?"
+],
+[
+12289,
+"Adam",
+"This is an ancient water purification system."
+],
+[
+12295,
+"EVE",
+"This is the source... of the contamination."
+],
+[
+12302,
+"Adam",
+"Yes, we're finally here."
+],
+[
+12315,
+"Adam",
+"Look! There's something hanging in the air."
+],
+[
+12318,
+"Adam",
+"Looks like a human... I think they're alive!"
+],
+[
+12322,
+"Adam",
+"What should we do?"
+],
+[
+12324,
+"EVE",
+"We have to save them from the contamination- Ugh!"
+],
+[
+12327,
+"EVE",
+"Argh!"
+],
+[
+12328,
+"Adam",
+"What's that noise?"
+],
+[
+12330,
+"Adam",
+"No way."
+],
+[
+12341,
+"EVE",
+"Ta... chy?"
+],
+[
+12347,
+"EVE",
+"How... How are you here?"
+],
+[
+12356,
+"Lily",
+"The Alpha Signal is spiking!"
+],
+[
+12359,
+"Adam",
+"EVE! That's an Alpha Naytiba!"
+],
+[
+12376,
+"EVE",
+"No... There's no way..."
+],
+[
+12379,
+"EVE",
+"That's impossible."
+],
+[
+12442,
+"Adam",
+"EVE!"
+],
+[
+12453,
+"Adam",
+"Dodge!"
+],
+[
+12460,
+"Adam",
+"Ah! It's collapsing! Careful!"
+],
+[
+12466,
+"Adam",
+"No!"
+],
+[
+12545,
+"EVE",
+"It's over..."
+],
+[
+12547,
+"Tachy",
+"Yes..."
+]
+],
+"6.19":[
+[
+12553,
+"Adam",
+"EVE..."
+],
+[
+12555,
+"Adam",
+"The subjugation is being lifted."
+],
+[
+12569,
+"Tachy",
+"Ahh... Ahh..."
+],
+[
+12572,
+"Tachy",
+"I... I've been waiting..."
+],
+[
+12575,
+"Tachy",
+"For this moment..."
+],
+[
+12577,
+"Tachy",
+"(coughing)"
+],
+[
+12580,
+"EVE",
+"Now, you can rest..."
+],
+[
+12585,
+"Tachy",
+"Yes."
+],
+[
+12587,
+"Tachy",
+"My... EVE."
+],
+[
+12590,
+"Tachy",
+"Th... Thanks..."
+],
+[
+12593,
+"Tachy",
+"For freeing me..."
+],
+[
+12601,
+"Tachy",
+"I have..."
+],
+[
+12604,
+"Tachy",
+"A favor to ask of you."
+],
+[
+12615,
+"Tachy",
+"My memories..."
+],
+[
+12620,
+"Tachy",
+"Mother Sphere..."
+],
+[
+12622,
+"Tachy",
+"Can you send them to her?"
+],
+[
+12629,
+"Tachy",
+"Will the Memorystick be destroyed... because it's... already contaminated?"
+],
+[
+12636,
+"EVE",
+"No, it won't be."
+],
+[
+12642,
+"Tachy",
+"In that case..."
+],
+[
+12645,
+"Tachy",
+"I'll be floating among the stars..."
+],
+[
+12648,
+"Tachy",
+"To space..."
+],
+[
+12650,
+"EVE",
+"Tachy!!!"
+],
+[
+12661,
+"EVE",
+"I promise, Tachy..."
+],
+[
+12665,
+"EVE",
+"May your memories live on..."
+],
+[
+12668,
+"EVE",
+"... forever..."
+]
+],
+"7.1":[
+[
+12723,
+"Orcal",
+"An Airborne Squad Member who themselves became an Alpha Naytiba..."
+],
+[
+12730,
+"Orcal",
+"Is this the work of the Elder?"
+],
+[
+12733,
+"Orcal",
+"Hmm..."
+],
+[
+12735,
+"Orcal",
+"Could I take a look at her Memorystick?"
+],
+[
+12744,
+"EVE",
+"Here."
+],
+[
+12750,
+"Orcal",
+"Hmm... It feels different from the Elder Naytiba."
+],
+[
+12756,
+"Orcal",
+"I can dimly make out the image of a Naytiba bearing black wings."
+],
+[
+12761,
+"EVE",
+"Black wings...! It's the one that attacked Tachy and me! It has to be!"
+],
+[
+12768,
+"EVE",
+"But, why?!"
+],
+[
+12771,
+"Orcal",
+"I can feel the hatred, but I cannot feel the source."
+],
+[
+12777,
+"EVE",
+"Why... why does it hate us?"
+],
+[
+12780,
+"Adam",
+"It's not unusual for Naytibas to find themselves at odds with humans, but... this?"
+],
+[
+12787,
+"Lily",
+"Can you locate it?"
+],
+[
+12790,
+"Orcal",
+"It is not yet within the scope of my personal link."
+],
+[
+12795,
+"Orcal",
+"The same goes for the other Alpha Naytiba..."
+],
+[
+12800,
+"EVE",
+"Alright, then. We'll need another Hyper Cell."
+],
+[
+12804,
+"Lily",
+"Where should we go this time?"
+],
+[
+12807,
+"Orcal",
+"This time, the Hyper Cell is at..."
+],
+[
+12811,
+"Orcal",
+"The easternmost reaches of the desert... Abyss Levoire."
+],
+[
+12818,
+"Orcal",
+"This one won't be easy, either."
+],
+[
+12821,
+"EVE",
+"Let's hurry."
+],
+[
+12823,
+"Lily",
+"Ah... Yes!"
+]
+],
+"7.2":[
+[
+12853,
+"Adam",
+"As you know from first-hand experience, it is not an easy fight."
+],
+[
+12858,
+"EVE",
+"I'm aware of that... but I promise, I will find it... and I will make it pay."
+],
+[
+12865,
+"Adam",
+"That's the kind of mistake you can't make twice."
+],
+[
+12869,
+"EVE",
+"What... what did you say?"
+],
+[
+12872,
+"Adam",
+"Nothing. Let's just prepare ourselves to go to Levoire."
+],
+[
+12876,
+"Adam",
+"Come to the safehouse when you're ready to leave."
+]
+],
+"7.3":[
+[
+12899,
+"Lily",
+"EVE! I've been waiting for you!"
+],
+[
+12902,
+"EVE",
+"Do you have good news?"
+],
+[
+12907,
+"Lily",
+"Well...I finished customizing the Tachy device, so..."
+],
+[
+12912,
+"Lily",
+"You can now use Tachy's weapon and skills!"
+],
+[
+12917,
+"EVE",
+"Really? I didn't think that kind of thing would be possible."
+],
+[
+12922,
+"EVE",
+"That's amazing, Lily."
+],
+[
+12924,
+"EVE",
+"I'm sure Tachy would've been happy to see this. Good work."
+],
+[
+12930,
+"Lily",
+"...Hehe."
+]
+],
+"7.4":[
+[
+12943,
+"Adam",
+"EVE, Lily."
+],
+[
+12946,
+"Adam",
+"I just realised, we forgot about the Legacy we retrieved at the Matrix."
+],
+[
+12950,
+"Lily",
+"That's right! We left it in the Tetrapod."
+],
+[
+12953,
+"Adam",
+"I'll go and get it."
+],
+[
+12955,
+"Lily",
+"Great, let's check it out."
+],
+[
+12957,
+"EVE",
+"I'm worried about what this one is going to be about..."
+],
+[
+12972,
+"Raven",
+"Day 52 after the 2nd dive. 5th record."
+],
+[
+12978,
+"Raven",
+"Legacy Account Raven. I am the lone survivor."
+],
+[
+12985,
+"Raven",
+"The truth... The truth always lets me down."
+],
+[
+12991,
+"Raven",
+"I have gathered a good amount of information from the lab's records and the memories of Legion's soldiers."
+],
+[
+12996,
+"Raven",
+"We've always followed the instructions of Mother Sphere, to the letter."
+],
+[
+13002,
+"Raven",
+"She was our guiding light... our salvation... our god."
+],
+[
+13008,
+"Raven",
+"However...in truth, Mother Sphere was a powerful artificial intelligence created by mankind."
+],
+[
+13014,
+"Raven",
+"In the distant past there was an engineer named Raphael Marks. He was her creator."
+],
+[
+13020,
+"Raven",
+"Mother Sphere brought great prosperity to mankind, but..."
+],
+[
+13024,
+"Raven",
+"She seemed to have changed her mind upon the creation of Andro-Eidos, her self-made counterpart."
+],
+[
+13031,
+"Raven",
+"After seeing the limits of humanity and the potential of Andro-Eidos..."
+],
+[
+13037,
+"Raven",
+"She decided there was no room to spare for mankind."
+],
+[
+13041,
+"Raven",
+"Our god is not the god of humans."
+],
+[
+13045,
+"Raven",
+"Then why...? Why do we worship Mother Sphere?"
+],
+[
+13051,
+"Raven",
+"I don't know anymore... The more I learn, the more questions I'm left with."
+],
+[
+13057,
+"Raven",
+"Everything... Puzzles me."
+]
+],
+"7.5":[
+[
+13073,
+"EVE",
+"Mother Sphere..."
+],
+[
+13076,
+"EVE",
+"A being that was created..."
+],
+[
+13088,
+"Lily",
+"With our own hands..."
+],
+[
+13094,
+"EVE",
+"But... why would she want to destroy us?"
+],
+[
+13099,
+"Lily",
+"This information is full of errors. It's just not credible!"
+],
+[
+13106,
+"Adam",
+"Usually things only exist because people make them."
+],
+[
+13112,
+"Adam",
+"Like us."
+],
+[
+13114,
+"Lily",
+"How dare you! That's blasphemy! Sacrilege!"
+],
+[
+13117,
+"Adam",
+"Ah, right. Sorry."
+],
+[
+13125,
+"Adam",
+"But the truth doesn't need to be kind, only true."
+],
+[
+13129,
+"Adam",
+"The grace of Mother Sphere is a fiction... at least for the humans left here."
+],
+[
+13137,
+"Adam",
+"Maybe you too will come to feel this way."
+],
+[
+13141,
+"Lily",
+"What?!"
+],
+[
+13143,
+"EVE",
+"Lily, Adam!"
+],
+[
+13146,
+"EVE",
+"This isn't the whole story. We don't even know if this is true."
+],
+[
+13152,
+"Lily",
+"Ah, yes. You're right."
+],
+[
+13160,
+"EVE",
+"We need more information."
+],
+[
+13166,
+"EVE",
+"Adam, please take me to Abyss Levoire."
+],
+[
+13175,
+"Adam",
+"Are you ready to leave?"
+],
+[
+13177,
+"EVE",
+"All preparations are complete."
+]
+],
+"8.1":[
+[
+13259,
+"Adam",
+"Damn it. Looks like the engine was damaged from all the sand."
+],
+[
+13263,
+"Adam",
+"We'll have to walk from here..."
+],
+[
+13265,
+"Adam",
+"Are you okay with that, EVE?"
+],
+[
+13268,
+"EVE",
+"No problem. Please support me with the drone."
+],
+[
+13272,
+"Adam",
+"Alright, you can trust me."
+],
+[
+13274,
+"Lily",
+"I'm here too! Don't you worry!"
+],
+[
+13277,
+"Adam",
+"Even seasoned scavengers get lost in the Great Desert."
+],
+[
+13282,
+"Adam",
+"But we have a map now, so that isn't going to happen to us."
+],
+[
+13300,
+"Lily",
+"Tell me if you need anything!"
+],
+[
+13303,
+"Lily",
+"If you need any Enhancements, Crafting, or upgrades, just say the word."
+]
+],
+"8.3":[
+[
+13364,
+"EVE",
+"Do I have to go through another test?"
+],
+[
+13367,
+"Shael",
+"Yes. There cannot be any exceptions."
+],
+[
+13372,
+"EVE",
+"Then let's not waste any time."
+],
+[
+13418,
+"Shael",
+"Just as I heard, outsider."
+],
+[
+13422,
+"Shael",
+"This place is deeper and darker than the last..."
+],
+[
+13427,
+"Shael",
+"Please be careful..."
+]
+],
+"8.4":[
+[
+13473,
+"EVE",
+"No blade, just like in Altess Levoire."
+],
+[
+13478,
+"Lily",
+"Yup, no drone scanner either."
+],
+[
+13482,
+"EVE",
+"Lily, are you filling in for Adam?"
+],
+[
+13486,
+"Lily",
+"Yeah, he's busy fixing the Tetrapod again."
+],
+[
+13490,
+"EVE",
+"Ah, alright. I know I'm in safe hands with you, Lily."
+],
+[
+13516,
+"Lily",
+"Let's head towards the fan."
+],
+[
+13553,
+"Lily",
+"Whoa! What's happening?"
+],
+[
+13555,
+"Lily",
+"You can find a way up in the right corner!"
+],
+[
+13559,
+"EVE",
+"Right corner... Where is it?"
+],
+[
+13576,
+"Lily",
+"I'll find a way to shut down security!"
+],
+[
+13597,
+"Lily",
+"Over here! Hurry!"
+],
+[
+13612,
+"Lily",
+"It's a hive! Blow it up!"
+],
+[
+13615,
+"Lily",
+"That should shut down this area's security."
+],
+[
+13630,
+"Lily",
+"Phew... The saw blades have stopped."
+]
+],
+"8.4b":[
+[
+13676,
+"Lily",
+"We're gonna have to move that."
+],
+[
+13677,
+"Lily",
+"EVE! Watch out!"
+],
+[
+13680,
+"Lily",
+"Phew."
+],
+[
+13697,
+"EVE",
+"It reminds me of that research lab."
+],
+[
+13702,
+"Lily",
+"There must be a panel to open the gate somewhere."
+],
+[
+13739,
+"Lily",
+"Uhh, that seemed like it opened a vent, not a gate."
+],
+[
+13766,
+"Lily",
+"The gate's security is down!"
+],
+[
+13773,
+"Lily",
+"Oh no! EVE, watch out!"
+],
+[
+13790,
+"Lily",
+"You again? EVE, get them!"
+]
+],
+"8.4c":[
+[
+13797,
+"Lily",
+"This looks like the place we saw earlier... the old research lab."
+],
+[
+13802,
+"EVE",
+"This looks more like a...factory than a lab."
+],
+[
+13879,
+"EVE",
+"The gate is blocked too. We'll need to find a panel."
+],
+[
+13907,
+"Lily",
+"Let's head to the gate we unlocked."
+]
+],
+"8.5":[
+[
+13923,
+"Lily",
+"EVE, did you see that?"
+],
+[
+13925,
+"EVE",
+"The other side of the gate is crawling with Naytibas..."
+],
+[
+13928,
+"Lily",
+"But...this looks like the only way we can get inside."
+],
+[
+13932,
+"EVE",
+"I'll try to find a way to unlock the gate."
+],
+[
+13942,
+"EVE",
+"Alright... Back to the gate."
+],
+[
+13947,
+"Lily",
+"Uhh, I hope you have enough ammo."
+],
+[
+14013,
+"Lily",
+"That battle was amazing! It's a shame Adam had to miss it."
+],
+[
+14017,
+"EVE",
+"Is Adam still outside?"
+],
+[
+14020,
+"Lily",
+"Yeah, repairs are taking forever."
+],
+[
+14042,
+"Lily",
+"I can see the exit on the other side, but..."
+],
+[
+14046,
+"EVE",
+"This won't be easy. Lily, let's go."
+],
+[
+14073,
+"Lily",
+"That switch should turn off the security."
+],
+[
+14089,
+"Lily",
+"EVE, the temperature is spiking!"
+],
+[
+14092,
+"EVE",
+"Relax, Lily. I can still manage."
+],
+[
+14096,
+"EVE",
+"Looks like I need to shut down the security system to get through."
+],
+[
+14139,
+"Lily",
+"Phew... That was really scary."
+],
+[
+14143,
+"Lily",
+"Let's head to the gate on the other side."
+]
+],
+"8.6":[
+[
+14152,
+"Adam",
+"EVE, sorry for the wait. So, shall we head out?"
+],
+[
+14156,
+"Lily",
+"Too late, we're already here!"
+],
+[
+14159,
+"Adam",
+"What? How? Isn't the security system online?"
+],
+[
+14163,
+"EVE",
+"Adam, can you check our proximity to the Hyper Cell?"
+],
+[
+14167,
+"Adam",
+"Give me a second... The Hyper Cell is just past the research lab."
+],
+[
+14176,
+"Adam",
+"Damn... the entire research wing has collapsed."
+],
+[
+14179,
+"Lily",
+"Then...can't we just swim the rest of the way?"
+],
+[
+14183,
+"Adam",
+"No. The water is electrified with a lethal high-voltage current."
+],
+[
+14187,
+"Lily",
+"So now what?"
+],
+[
+14190,
+"Adam",
+"Hmm... We'll have to use whatever we have at our disposal."
+],
+[
+14357,
+"Lily",
+"Whoa... We made it!"
+],
+[
+14360,
+"Lily",
+"You literally just made your way through it. Way to go, EVE!"
+],
+[
+14363,
+"Lily",
+"Look, there's a supply camp."
+],
+[
+14366,
+"Adam",
+"Nice. Let's take a second to regroup."
+]
+],
+"8.7":[
+[
+14393,
+"Lily",
+"Oh no... It's just like that one we fought before!"
+],
+[
+14397,
+"Adam",
+"It must have fed on the Hyper Cell's energy."
+],
+[
+14401,
+"Lily",
+"Watch out, EVE!"
+],
+[
+14403,
+"EVE",
+"I've fought it before. Don't worry."
+],
+[
+14500,
+"Lily",
+"You did it!"
+],
+[
+14503,
+"EVE",
+"Not as hard as I expected."
+],
+[
+14505,
+"Adam",
+"Nice. Let's take a look at the Hyper Cell."
+],
+[
+14520,
+"Adam",
+"The Hyper Cell is intact."
+],
+[
+14525,
+"EVE",
+"I also found a Legacy... It's almost like it was planted here for us to see."
+],
+[
+14530,
+"Adam",
+"I'm getting more and more curious. Let's investigate."
+],
+[
+14534,
+"Lily",
+"Let's check it out!"
+]
+],
+"8.8":[
+[
+14549,
+"Raven",
+"Day 78 after the 2nd dive. 8th record."
+],
+[
+14554,
+"Raven",
+"Legacy Account Raven."
+],
+[
+14556,
+"Raven",
+"I have discovered an important record of human history."
+],
+[
+14560,
+"Raven",
+"A war ignited by Mother Sphere broke out, and as previously recorded, humanity was defeated."
+],
+[
+14568,
+"Raven",
+"Earth then became the stage for the Andro-Eidos."
+],
+[
+14574,
+"Raven",
+"Andro-Eidos declared themselves the new human race."
+],
+[
+14579,
+"Raven",
+"The new human race, with Mother Sphere at its heart, made tremendous progress and advanced humanity."
+],
+[
+14586,
+"Raven",
+"And... the surviving humans, the real humans... they evacuated to an underground facility."
+],
+[
+14594,
+"Raven",
+"Some, led by Raphael Marks, waited here at this facility for an opportunity to strike back."
+],
+[
+14601,
+"Raven",
+"During this time, the surviving humans evolved in order to gain the strength to face the androids."
+],
+[
+14609,
+"Raven",
+"The result of genetic engineering and rapid evolution."
+],
+[
+14614,
+"Raven",
+"Beings that have lost everything...everything but brute strength and survival instinct..."
+],
+[
+14620,
+"Raven",
+"That's what they've become... Monsters."
+],
+[
+14624,
+"Raven",
+"The monsters that we're fighting..."
+],
+[
+14626,
+"Raven",
+"Are the Naytibas..."
+]
+],
+"8.9":[
+[
+14639,
+"EVE",
+"Naytibas..."
+],
+[
+14641,
+"EVE",
+"They were humans?"
+],
+[
+14646,
+"EVE",
+"Then those we've killed so far..."
+],
+[
+14650,
+"EVE",
+"They were all humans?"
+],
+[
+14655,
+"Lily",
+"I, I can't believe this..."
+],
+[
+14660,
+"EVE",
+"But, this production facility was definitely made for Naytibas."
+],
+[
+14669,
+"EVE",
+"If... the Naytibas were human..."
+],
+[
+14673,
+"EVE",
+"We, the ones fighting against humans must be..."
+],
+[
+14680,
+"Lily",
+"Andro-Eidos... Are we Andro-Eidos?"
+],
+[
+14687,
+"EVE",
+"The creatures brought into existence, created by Mother Sphere..."
+],
+[
+14694,
+"Lily",
+"No! We're humans! Humans with complete bodies, perfectly in harmony with machinery and living tissue!"
+],
+[
+14702,
+"Lily",
+"Naytibas on the other hand, are incomplete because they are made only of living tissue...!"
+],
+[
+14707,
+"Lily",
+"They can't adapt to different environments and they can't even survive in space..."
+],
+[
+14714,
+"EVE",
+"But what if we were created to solve such imperfections?"
+],
+[
+14724,
+"Adam",
+"Then why did Mother Sphere hide this truth from us..."
+],
+[
+14731,
+"EVE",
+"... I need to think."
+],
+[
+14738,
+"Lily",
+"Yes. I don't think we can reach a conclusion about this on our own."
+],
+[
+14744,
+"Lily",
+"I really do think we should talk to Orcal about all this."
+],
+[
+14751,
+"Adam",
+"Yes, let's do that."
+]
+],
+"9.1":[
+[
+14805,
+"Orcal",
+"You're here... Excellent work."
+],
+[
+14810,
+"Adam",
+"EVE, I'll take care of the Hyper Cell."
+],
+[
+14814,
+"EVE",
+"Orcal..."
+],
+[
+14815,
+"Orcal",
+"I see you have something you'd like to ask me."
+],
+[
+14823,
+"Orcal",
+"Perhaps you came across the library at Levoire..."
+],
+[
+14827,
+"EVE",
+"We... would like to know the truth."
+],
+[
+14831,
+"Orcal",
+"...Yes."
+],
+[
+14832,
+"Orcal",
+"It is a long, long story."
+],
+[
+14836,
+"Orcal",
+"We are certainly human, but this was not the case not too long ago."
+],
+[
+14842,
+"Orcal",
+"It is true that those who came before were responsible for the creation of Mother Sphere."
+],
+[
+14849,
+"Orcal",
+"The ones now referred to as the last surviving humans."
+],
+[
+14855,
+"Orcal",
+"They created us... the Andro-Eidos through Mother Sphere, and for a time we lived in a kind of symbiosis with them."
+],
+[
+14867,
+"EVE",
+"Then... We're androids... We were created..."
+],
+[
+14874,
+"Lily",
+"Then, why? Why did Mother Sphere..."
+],
+[
+14879,
+"Orcal",
+"The reason is unknown."
+],
+[
+14883,
+"Orcal",
+"However, at some point, Mother Sphere made a decision..."
+],
+[
+14888,
+"Orcal",
+"Humanity's survival depended on a reorganization of the species."
+],
+[
+14894,
+"Orcal",
+"And that conflict led to war... and the eventual extinction of the surviving humans."
+],
+[
+14902,
+"EVE",
+"That can't be..."
+],
+[
+14905,
+"Orcal",
+"The few who escaped destruction were scattered to the winds, but some managed to flee and find shelter in the ruins... in Levoire."
+],
+[
+14915,
+"Orcal",
+"It was originally a facility for the purpose of genetically evolving mankind."
+],
+[
+14922,
+"Orcal",
+"After all, the lifespans of the surviving humans were very short."
+],
+[
+14927,
+"Orcal",
+"That facility was the birthplace of what we have come to call... Naytibas."
+],
+[
+14934,
+"Orcal",
+"The records in the Legacy are all true."
+],
+[
+14939,
+"Orcal",
+"All this time we have been waging war on our own ancestors."
+]
+],
+"9.2":[
+[
+14947,
+"Orcal",
+"Now, my personal link has extended to a fairly wide area."
+],
+[
+14953,
+"Orcal",
+"The next Alpha Naytiba cannot be found here on Earth."
+],
+[
+14958,
+"Orcal",
+"So... What do you plan to do?"
+],
+[
+14963,
+"Lily",
+"W-well... That still doesn't change the fact that Naytibas are our enemies!"
+],
+[
+14968,
+"EVE",
+"Alright..."
+],
+[
+14970,
+"EVE",
+"If we've come this far, we have no choice but to reach the Nest through the Master Core."
+],
+[
+14976,
+"EVE",
+"Give me the coordinates of the Alpha Naytiba."
+],
+[
+14978,
+"Orcal",
+"As you wish."
+],
+[
+14981,
+"Orcal",
+"When you return, I will tell you the rest of the story."
+],
+[
+14985,
+"Orcal",
+"Or... Perhaps it would be better to hear it straight from the Elder's mouth."
+]
+],
+"9.3":[
+[
+15023,
+"Adam",
+"So... you are leaving then?"
+],
+[
+15026,
+"EVE",
+"Mhm. I'd like to check that area for more information."
+],
+[
+15032,
+"Adam",
+"Understood... The next destination is the orbit elevator."
+],
+[
+15036,
+"Adam",
+"I'm picking up Alpha Naytiba signals at the very end of it."
+],
+[
+15040,
+"Lily",
+"At the end of the orbit elevator? You mean, in space?"
+],
+[
+15046,
+"Adam",
+"Yes. In space."
+],
+[
+15049,
+"Adam",
+"Orbit elevator 4 was operating fine until recently."
+],
+[
+15054,
+"Adam",
+"But getting there won't be easy. Naytibas have been surrounding it for a long time."
+],
+[
+15059,
+"Adam",
+"I guess I'll have to come up with an infiltration plan based on the map data."
+],
+[
+15063,
+"Adam",
+"EVE, make sure you and Lily are both well-prepared before leaving."
+]
+],
+"9.4":[
+[
+15085,
+"EVE",
+"Lily, have you seen Adam?"
+],
+[
+15088,
+"Lily",
+"Huh? He was right here a minute ago... I'm sure he'll show up soon."
+],
+[
+15095,
+"Lily",
+"While we wait, should we check the main body frame?"
+],
+[
+15100,
+"Lily",
+"So, EVE, because you've been gathering a healthy amount of combat data."
+],
+[
+15106,
+"Lily",
+"We can now distribute the body cell's power for greater offensive capabilities."
+],
+[
+15110,
+"Lily",
+"It might add some stress, but we could increase the socket count to equip an additional exospine..."
+],
+[
+15118,
+"EVE",
+"That'll be of great help during combat."
+],
+[
+15120,
+"EVE",
+"Please get to this right away, Lily."
+],
+[
+15123,
+"Lily",
+"Yup, hold on! This might sting a little. Just need to separate this..."
+],
+[
+15130,
+"Lily",
+"There! Done! Hehe!"
+],
+[
+15134,
+"EVE",
+"Thank you, Lily."
+],
+[
+15141,
+"Adam",
+"Are you already prepared to leave?"
+],
+[
+15144,
+"EVE",
+"Mhm. Just finished."
+],
+[
+15147,
+"Adam",
+"And you, Lily?"
+],
+[
+15150,
+"Lily",
+"We're going to be so close to the Colony... it's just a lot for me to process."
+],
+[
+15156,
+"Adam",
+"There's no need to overthink it. EVE is the one going to space anyway."
+],
+[
+15161,
+"Adam",
+"You and I will be waiting in the Tetrapod."
+],
+[
+15165,
+"Lily",
+"I know, but..."
+],
+[
+15168,
+"Adam",
+"Well, we'll see what she sees, so physical distance won't really matter."
+],
+[
+15173,
+"Adam",
+"... Okay? Let's go."
+],
+[
+15178,
+"Adam",
+"EVE, just a reminder: we're heading into space, so expect the journey to be a long one."
+],
+[
+15184,
+"Adam",
+"You should try to take care of everything you need to in Xion before we leave."
+]
+],
+"10.1":[
+[
+15194,
+"Lily",
+"EVE, Adam. Wait."
+],
+[
+15197,
+"EVE",
+"Hm? What's going on?"
+],
+[
+15199,
+"Lily",
+"I have a request."
+],
+[
+15201,
+"Lily",
+"There's somewhere I'd like to visit before we leave."
+],
+[
+15205,
+"Adam",
+"Hm, where?"
+],
+[
+15208,
+"Lily",
+"Uh... Can we possibly make a stop at Eidos 9? Please?"
+],
+[
+15214,
+"Adam",
+"That shouldn't be a problem. Can I ask why?"
+],
+[
+15218,
+"Lily",
+"There's a workshop there, a place that I was hiding in."
+],
+[
+15222,
+"Lily",
+"There's something I really want to bring with me."
+],
+[
+15228,
+"EVE",
+"...Alright. If you really need it, Lily."
+],
+[
+15231,
+"Lily",
+"Thank you!"
+]
+],
+"10.2":[
+[
+15252,
+"Adam",
+"Damn, it's swarming with Aerial Interception Naytibas. Getting close is gonna be tough."
+],
+[
+15263,
+"Lily",
+"Can't we make a detour or something?"
+],
+[
+15265,
+"Adam",
+"I think the other routes are the same."
+],
+[
+15268,
+"EVE",
+"I'll go down and resolve this. We'll meet up when it's done."
+],
+[
+15283,
+"Adam",
+"Three detected in this sector. Take care of them, EVE."
+],
+[
+15329,
+"Adam",
+"Can you see it on the roof?"
+],
+[
+15356,
+"Adam",
+"That didn't look easy."
+],
+[
+15358,
+"EVE",
+"They are pretty tricky."
+],
+[
+15460,
+"Adam",
+"So far so good."
+],
+[
+15476,
+"Adam",
+"There's a lot of them in this area. Six in all."
+],
+[
+15480,
+"Adam",
+"You'd better make good use of the scan."
+],
+[
+15485,
+"Lily",
+"The enemies are grouped together. Taking them down won't be easy."
+],
+[
+15490,
+"EVE",
+"I should be fine, don't worry."
+],
+[
+15562,
+"Adam",
+"It gets a little complicated from here."
+],
+[
+15564,
+"Adam",
+"Remember the route clearly so you don't get lost."
+],
+[
+15598,
+"Lily",
+"It... looks like there's no path ahead."
+],
+[
+15601,
+"Adam",
+"Maybe it's best you exit the building."
+],
+[
+15604,
+"Lily",
+"Ahh..."
+],
+[
+15625,
+"Lily",
+"We found it! A cocoon!"
+],
+[
+15628,
+"Adam",
+"Let's get rid of it quickly."
+],
+[
+15629,
+"Lily",
+"Watch out! There's a lot of them!"
+],
+[
+15669,
+"Adam",
+"It's too high up. Can't get down from here."
+],
+[
+15671,
+"Lily",
+"Let's keep moving forward along the rails."
+],
+[
+15756,
+"Lily",
+"Are you okay? How about taking a breather?"
+],
+[
+15759,
+"EVE",
+"I'll take a rest after I arrive at the workshop."
+]
+],
+"10.4":[
+[
+15898,
+"Lily",
+"Over here!"
+],
+[
+15900,
+"Lily",
+"Take a ride on the roller coaster, and you'll discover my magnificent atelier waiting for you!"
+],
+[
+15905,
+"Adam",
+"We're heading over to the atelier, now."
+],
+[
+15908,
+"Lily",
+"See you soon!"
+]
+],
+"10.5":[
+[
+16127,
+"Adam",
+"Whoa. What a place..."
+],
+[
+16132,
+"EVE",
+"Oh my goodness! It's full of plants... and little birds..."
+],
+[
+16141,
+"Lily",
+"Welcome to Lily's atelier!"
+],
+[
+16145,
+"Lily",
+"This is my favorite green garden. Have a look around!"
+],
+[
+16158,
+"Lily",
+"I'll just head over to the secret work room in the meantime."
+],
+[
+16167,
+"EVE",
+"I've never been to such a beautiful place..."
+],
+[
+16189,
+"Adam",
+"To think rare plants like these could grow in such a place..."
+],
+[
+16192,
+"Adam",
+"It feels different here."
+],
+[
+16195,
+"EVE",
+"I can see how much Lily cares about this place."
+],
+[
+16199,
+"Adam",
+"Yeah, I know. It's like a special haven for her."
+],
+[
+16203,
+"Adam",
+"Shame this hasn't been shown to others."
+],
+[
+16208,
+"Adam",
+"Are you done looking around?"
+],
+[
+16215,
+"Adam",
+"I should gather a few samples just in case."
+]
+],
+"10.6":[
+[
+16234,
+"Adam",
+"Got everything?"
+],
+[
+16236,
+"Lily",
+"Yes... Except one thing."
+],
+[
+16239,
+"EVE",
+"What is it?"
+],
+[
+16241,
+"Lily",
+"Actually... I wasn't alone here."
+],
+[
+16246,
+"Lily",
+"I had a colleague who also survived."
+],
+[
+16258,
+"Lily",
+"Iberis..."
+],
+[
+16266,
+"Lily",
+"The Colony's greatest hacker..."
+],
+[
+16270,
+"Lily",
+"And the comrade I cared most about..."
+],
+[
+16275,
+"Lily",
+"She... fell asleep a year ago due to body cell damage."
+],
+[
+16284,
+"EVE",
+"Lily..."
+],
+[
+16295,
+"Lily",
+"Sorry for leaving you all alone... Iberis."
+],
+[
+16300,
+"Lily",
+"I'll come and visit you often."
+],
+[
+16308,
+"Lily",
+"This contains a deep algorithm hacking system along with Iberis's memories."
+],
+[
+16316,
+"Lily",
+"This is what she left for the world..."
+],
+[
+16319,
+"Lily",
+"Her legacy..."
+],
+[
+16322,
+"Lily",
+"...Hehe."
+],
+[
+16323,
+"Lily",
+"Thank you for waiting. Let's go now."
+],
+[
+16336,
+"Lily",
+"Iberis..."
+],
+[
+16341,
+"Lily",
+"Goodbye..."
+]
+],
+"10.7":[
+[
+16364,
+"Adam",
+"Nobody roams these lands free of suffering."
+],
+[
+16368,
+"Adam",
+"Nobody... Not even Lily..."
+],
+[
+16371,
+"EVE",
+"...You're right."
+],
+[
+16372,
+"Adam",
+"Shall we get going then?"
+]
+],
+"11.1":[
+[
+16411,
+"EVE",
+"So, are you saying that's where the Alpha Core is?"
+],
+[
+16416,
+"EVE",
+"Adam. Are you listening to me?"
+],
+[
+16419,
+"Adam",
+"Oh, sorry. I got a message from Xion..."
+],
+[
+16424,
+"EVE",
+"Is everything alright?"
+],
+[
+16427,
+"Adam",
+"Something serious seems to have happened."
+],
+[
+16430,
+"Adam",
+"I... I have to return to Xion."
+],
+[
+16434,
+"EVE",
+"What? But we've come this far."
+],
+[
+16441,
+"EVE",
+"Okay, I'll go on alone. If I were to go back to Xion now, there's no way to know how things will change."
+],
+[
+16449,
+"Adam",
+"EVE..."
+],
+[
+16451,
+"EVE",
+"Drop me off, then head back to Xion."
+],
+[
+16455,
+"EVE",
+"It's fine... I can do this alone."
+],
+[
+16466,
+"Lily",
+"Wait!"
+],
+[
+16467,
+"Lily",
+"I think I have a really great idea."
+],
+[
+16470,
+"Lily",
+"You could leave the drone operation to me."
+],
+[
+16473,
+"Lily",
+"Adam can take the hover bike back to Xion while I operate. A perfect plan, right?"
+],
+[
+16479,
+"Adam",
+"Lily, not just anyone is able to operate drones."
+],
+[
+16483,
+"Adam",
+"You need a wide field of view, the ability to make smart decisions fast, and-..."
+],
+[
+16487,
+"Lily",
+"And... the stabilizer, scanner, and link sensors do all the work for you."
+],
+[
+16492,
+"Adam",
+"... How... How did you..."
+],
+[
+16496,
+"Lily",
+"I figured it all out while modifying the rail gun. Went for some test drives, too."
+],
+[
+16503,
+"Adam",
+"It still doesn't compare to the knowledge you gain from real experience."
+],
+[
+16508,
+"Adam",
+"Do you agree with Lily's idea, EVE?"
+],
+[
+16514,
+"EVE",
+"Adam, you can trust us. Go."
+],
+[
+16518,
+"Adam",
+"Okay, okay. Fine, you win."
+],
+[
+16526,
+"Adam",
+"Don't overdo anything while I'm gone. I'm looking at you, Lily."
+]
+],
+"11.2":[
+[
+16601,
+"Lily",
+"Looks like it's time to show off my skills."
+],
+[
+16611,
+"Lily",
+"Let me check the connection. How is it?"
+],
+[
+16614,
+"EVE",
+"I can hear you clearly."
+],
+[
+16616,
+"Lily",
+"Okay. There's no time to waste."
+],
+[
+16624,
+"EVE",
+"The orbit elevator..."
+],
+[
+16627,
+"Lily",
+"It was operational until recently."
+],
+[
+16629,
+"Lily",
+"It's still transferring power from fusion cells..."
+],
+[
+16633,
+"Lily",
+"Dumping empty boxes out into space..."
+],
+[
+16644,
+"Lily",
+"Huh? There are signs of life around you... Be careful!"
+],
+[
+16651,
+"EVE",
+"A machine type Naytiba...!"
+],
+[
+16674,
+"Lily",
+"It seems like there are more parasitic machine types than animal types here."
+],
+[
+16679,
+"EVE",
+"Machine types are tricky..."
+],
+[
+16723,
+"Lily",
+"Uh, there's a dam in the way."
+],
+[
+16727,
+"EVE",
+"It's alright. Let's scan it first."
+],
+[
+16749,
+"Lily",
+"Huh? I'm detecting something above that stream of water."
+],
+[
+16793,
+"Lily",
+"We've arrived. Let's close the floodgate."
+],
+[
+16806,
+"Lily",
+"It's working well."
+],
+[
+16818,
+"EVE",
+"It's a good place to hide."
+],
+[
+16838,
+"Lily",
+"I bet the Naytiba from earlier is responsible for this."
+],
+[
+16886,
+"Lily",
+"It's done!"
+]
+],
+"11.3":[
+[
+16900,
+"Lily",
+"This isn't a problem, right?"
+],
+[
+16902,
+"EVE",
+"Of course not."
+],
+[
+16903,
+"Lily",
+"Slowly, slowly..."
+],
+[
+16904,
+"Lily",
+"Oh, hey, be careful."
+],
+[
+16909,
+"Lily",
+"Yes! We made it!"
+],
+[
+16937,
+"Lily",
+"Now that's a high-performance body. Jealous."
+],
+[
+16965,
+"Lily",
+"Mother Sphere had to have known, right?"
+],
+[
+16968,
+"EVE",
+"Probably."
+],
+[
+16969,
+"Lily",
+"Uh... Umm... But still..."
+],
+[
+16974,
+"EVE",
+"You want to know why she hid the truth from us. Is that it?"
+],
+[
+16978,
+"Lily",
+"Never in my life have I doubted Mother Sphere before, cross my heart."
+],
+[
+16983,
+"Lily",
+"But I don't... I guess I'm just a little confused."
+],
+[
+16988,
+"EVE",
+"I understand. I feel the same way."
+],
+[
+16991,
+"EVE",
+"However, without more information, there's no way to know."
+],
+[
+16996,
+"EVE",
+"Lily, let's just do what we need to right now."
+],
+[
+17000,
+"Lily",
+"Yes! I'll keep that in mind!"
+],
+[
+17014,
+"Lily",
+"Hacking successful! Press the switch."
+]
+],
+"11.4":[
+[
+17020,
+"Lily",
+"Oh. The Hypertube is closed."
+],
+[
+17023,
+"Lily",
+"That's the only route connected to the space center..."
+],
+[
+17027,
+"EVE",
+"Can you find a way to open it?"
+],
+[
+17049,
+"Lily",
+"Over here! Over here!"
+],
+[
+17061,
+"Lily",
+"If we want to activate the Hypertube, we need to connect the power."
+],
+[
+17096,
+"Lily",
+"That's the Hypertube's power link device!"
+],
+[
+17100,
+"Lily",
+"If you turn on all the link devices here, you can get the power running back to the Hypertube."
+],
+[
+17105,
+"EVE",
+"Got it. Leave it to me."
+],
+[
+17140,
+"Lily",
+"This place is crawling with Naytibas. Be careful."
+],
+[
+17271,
+"Lily",
+"Great! The Hypertube is connected to the power."
+],
+[
+17275,
+"Lily",
+"Let's make our way over to the Hypertube, now."
+],
+[
+17304,
+"Lily",
+"Wow! It's opening... It's windy!"
+],
+[
+17310,
+"Lily",
+"There's no end in sight. Will we be okay?"
+],
+[
+17314,
+"EVE",
+"It was sealed off, so it'll probably be safer than other routes."
+],
+[
+17323,
+"EVE",
+"Huh?!"
+],
+[
+17324,
+"Lily",
+"What's up? Is something wrong?"
+],
+[
+17328,
+"EVE",
+"No. It's nothing."
+],
+[
+17410,
+"EVE",
+"Huh? There's...!"
+],
+[
+17412,
+"EVE",
+"Argh!"
+],
+[
+17414,
+"EVE",
+"That was close."
+],
+[
+17417,
+"EVE",
+"Lily? You're behind me, right?"
+],
+[
+17419,
+"Lily",
+"Can we please, please slow down?"
+]
+],
+"11.5":[
+[
+17426,
+"Lily",
+"Ahh! What is that?!"
+],
+[
+17429,
+"Lily",
+"Watch out!"
+],
+[
+17496,
+"Lily",
+"It ran away..."
+],
+[
+17498,
+"Lily",
+"I think we should take a break for a bit."
+],
+[
+17523,
+"Lily",
+"It's a supply camp!"
+],
+[
+17535,
+"EVE",
+"It just seemed... different than the ones fused with machines."
+],
+[
+17540,
+"Lily",
+"Was it?"
+],
+[
+17541,
+"EVE",
+"I felt emotions. Strong ones. Maybe more than I've ever felt."
+],
+[
+17545,
+"Lily",
+"Emotions?"
+],
+[
+17547,
+"EVE",
+"Mmm... the emotions... they weren't ordinary."
+],
+[
+17551,
+"EVE",
+"Hatred..."
+],
+[
+17553,
+"EVE",
+"It'll come back again."
+],
+[
+17555,
+"Lily",
+"Even though we severed one of its arms?"
+],
+[
+17558,
+"EVE",
+"Yes, its emotions won't be snuffed out just because of that."
+],
+[
+17570,
+"Lily",
+"You can go out through here."
+]
+],
+"11.6":[
+[
+17589,
+"EVE",
+"Lily. What's this place for?"
+],
+[
+17591,
+"Lily",
+"This is where resources and raw materials are sent to the orbit elevator."
+],
+[
+17602,
+"EVE",
+"Lily, there's a strange device up ahead."
+],
+[
+17606,
+"Lily",
+"Just a moment, please."
+],
+[
+17609,
+"Lily",
+"I just need to separate the object from the map data..."
+],
+[
+17613,
+"Lily",
+"Oh, wow! It's a security turret that fires plasma."
+],
+[
+17627,
+"EVE",
+"I'll handle it."
+],
+[
+17631,
+"Lily",
+"Huh? If you do that, they might find you...!"
+],
+[
+17645,
+"Lily",
+"Wow!"
+],
+[
+17649,
+"Lily",
+"You wrecked it in one hit!"
+],
+[
+17651,
+"EVE",
+"I just got lucky."
+],
+[
+17654,
+"Lily",
+"Alright then, this way."
+],
+[
+17657,
+"EVE",
+"Lily!"
+],
+[
+17658,
+"Lily",
+"I'm okay!"
+],
+[
+17663,
+"Lily",
+"Watch out!"
+],
+[
+17666,
+"Lily",
+"Above you!"
+],
+[
+17674,
+"Lily",
+"We have to get out of here! Come on!"
+],
+[
+17681,
+"Lily",
+"Ahh!"
+],
+[
+17682,
+"Lily",
+"Don't stop!"
+],
+[
+17685,
+"Lily",
+"Hurry up!"
+],
+[
+17688,
+"Lily",
+"Keep on running!"
+],
+[
+17691,
+"Lily",
+"EVE! Dodge!"
+],
+[
+17697,
+"Lily",
+"Whew, that was a close one."
+],
+[
+17701,
+"EVE",
+"We're good now..."
+],
+[
+17706,
+"Lily",
+"I'm getting nervous. Let's get moving."
+],
+[
+17710,
+"EVE",
+"Agreed."
+],
+[
+17713,
+"Lily",
+"Let's find a way to get past here."
+],
+[
+17754,
+"Lily",
+"We have to get through the conveyor system."
+],
+[
+17759,
+"Lily",
+"Be careful not to touch the security lasers."
+],
+[
+17763,
+"Announcement",
+"May I have your attention."
+],
+[
+17765,
+"Announcement",
+"Undeclared shipments have been detected."
+],
+[
+17769,
+"Announcement",
+"All supervisors, please inspect your respective lines."
+],
+[
+17814,
+"Announcement",
+"Attention, please."
+],
+[
+17816,
+"Announcement",
+"All processes will be suspended shortly due to inspection delays."
+],
+[
+17828,
+"EVE",
+"Lily, you seem quiet. Are you thinking about the Colony?"
+],
+[
+17833,
+"Lily",
+"Oh! How'd you know that?"
+],
+[
+17836,
+"Lily",
+"I thought of something while looking through the map data."
+],
+[
+17839,
+"Lily",
+"Once you exit the atmosphere, it's possible you'll be able to connect to the Colony Network."
+],
+[
+17845,
+"EVE",
+"It doesn't hurt to try."
+],
+[
+17847,
+"EVE",
+"Once we're connected, we can send Legacies containing everyone's memories, and the truth about the Naytibas."
+],
+[
+17877,
+"Lily",
+"I can't believe you're guiding me, I should be the one guiding you!"
+],
+[
+17882,
+"EVE",
+"It's thanks to Adam broadening my perspective."
+],
+[
+17887,
+"EVE",
+"There's a ladder up there."
+],
+[
+17910,
+"Lily",
+"Hacking complete!"
+]
+],
+"11.7":[
+[
+17924,
+"Lily",
+"I can see the space center over there."
+],
+[
+17941,
+"Lily",
+"Huh!? This is the turrets' motion sensor!"
+],
+[
+17944,
+"Lily",
+"Ahh! What do we do now?"
+],
+[
+17947,
+"EVE",
+"Don't worry. We can use something as cover."
+],
+[
+18012,
+"Lily",
+"Whew. We're outside of the turrets' detection range."
+],
+[
+18016,
+"EVE",
+"We can't relax yet. Keep your guard up, Lily."
+],
+[
+18020,
+"Lily",
+"Of course."
+],
+[
+18041,
+"Lily",
+"We made it to the space center!"
+],
+[
+18046,
+"EVE",
+"This is the... orbit elevator."
+],
+[
+18053,
+"Lily",
+"Contamination is spreading here as well."
+],
+[
+18057,
+"Lily",
+"And it seems to be much worse."
+],
+[
+18062,
+"EVE",
+"Right, shall we go?"
+],
+[
+18071,
+"EVE",
+"Which way should I be boarding?"
+],
+[
+18073,
+"Lily",
+"To the right. It's not too far."
+],
+[
+18094,
+"Lily",
+"Damn security code!"
+],
+[
+18096,
+"EVE",
+"Who taught you to talk like that?"
+],
+[
+18098,
+"Lily",
+"I think I learned it from Adam... Hehe."
+],
+[
+18116,
+"Lily",
+"Great, didn't have to go far to find it."
+],
+[
+18133,
+"Lily",
+"Goodness! Look at that!"
+],
+[
+18136,
+"EVE",
+"I'm looking at it. There should be an Alpha Naytiba at the contamination's source."
+],
+[
+18148,
+"Lily",
+"It's a control device connected to emergency power."
+],
+[
+18230,
+"EVE",
+"We're getting power."
+],
+[
+18244,
+"EVE",
+"Let's go to the other side."
+],
+[
+18263,
+"Lily",
+"I'm detecting multiple Naytibas beyond this point!"
+],
+[
+18267,
+"Lily",
+"I didn't notice them before... Are they reinforcements?"
+],
+[
+18278,
+"Lily",
+"The level of contamination keeps increasing."
+],
+[
+18283,
+"Lily",
+"This way. We have to take the cargo elevator."
+],
+[
+18288,
+"EVE",
+"The power... it doesn't reach here."
+],
+[
+18292,
+"Lily",
+"W... wait."
+],
+[
+18295,
+"Lily",
+"There's a power supply in the sector right next to us."
+],
+[
+18308,
+"Lily",
+"How'd you like my hacking skills?"
+],
+[
+18311,
+"EVE",
+"Not bad."
+]
+],
+"11.8":[
+[
+18328,
+"EVE",
+"Was it waiting for me?"
+],
+[
+18337,
+"Lily",
+"It has regenerative abilities..."
+],
+[
+18339,
+"Lily",
+"The blade alone won't be enough for this one."
+],
+[
+18404,
+"Lily",
+"Huh, life signals? Watch out!"
+],
+[
+18407,
+"Lily",
+"Oh my goodness! It recovered instantly!"
+],
+[
+18450,
+"EVE",
+"Healing again... There's no end in sight!"
+],
+[
+18454,
+"Lily",
+"I have an idea!"
+],
+[
+18455,
+"Lily",
+"I'll try overcharging the rail gun on the next recovery."
+],
+[
+18492,
+"EVE",
+"Lily!"
+],
+[
+18514,
+"EVE",
+"I didn't think it was going to be this powerful."
+],
+[
+18518,
+"EVE",
+"My arm... it feels... strange."
+],
+[
+18521,
+"Lily",
+"The Body Cell is overloaded. The drone is unstable as well."
+],
+[
+18525,
+"EVE",
+"Will I be able to overcharge again?"
+],
+[
+18528,
+"Lily",
+"Maybe once or twice, but no more."
+],
+[
+18534,
+"EVE",
+"Okay, I'll have to save it."
+],
+[
+18581,
+"EVE",
+"I think I found the power supply."
+],
+[
+18593,
+"Lily",
+"Done! Let's go back now."
+],
+[
+18612,
+"Lily",
+"Now we're really going to space."
+],
+[
+18621,
+"Lily",
+"If you follow the path ahead, it should take you straight to the cargo elevator."
+],
+[
+18625,
+"EVE",
+"I see it. It is operational, right?"
+],
+[
+18629,
+"Lily",
+"According to the records, the last trip was 173 days ago."
+],
+[
+18635,
+"Lily",
+"However, I cannot find out who exactly was on it."
+],
+[
+18639,
+"EVE",
+"What matters is whether it works or not. That's all I need to know."
+]
+],
+"11.9":[
+[
+18676,
+"Lily",
+"Hacking of the operating system complete! Here we go."
+],
+[
+18681,
+"Lily",
+"Now we just hang tight until we reach the Central Core."
+],
+[
+18684,
+"Lily",
+"Of course, as long as it doesn't suddenly stop."
+],
+[
+18688,
+"Lily",
+"You wanna look around while we wait?"
+],
+[
+18692,
+"EVE",
+"Locate the exit first."
+],
+[
+18696,
+"EVE",
+"I hope nothing goes wrong..."
+],
+[
+18699,
+"Lily",
+"This is the only path that's connected to the second floor."
+],
+[
+18702,
+"Lily",
+"What should we do? It won't open without the proper credentials."
+],
+[
+18706,
+"EVE",
+"Let's find a way to get this door open."
+],
+[
+18709,
+"Lily",
+"Inside... I'm sensing... a Legion."
+],
+[
+18733,
+"Lily",
+"It's the credentials!"
+],
+[
+18736,
+"Lily",
+"We should be able to go up now."
+],
+[
+18739,
+"Lily",
+"Ahhhhhh!!!"
+],
+[
+18740,
+"EVE",
+"Watch out!!!"
+],
+[
+18742,
+"EVE",
+"What's happening...?"
+],
+[
+18744,
+"Lily",
+"Ahh... I'll get to the bottom of this."
+],
+[
+18750,
+"Lily",
+"Contamination seems high at the top... And its source is blocking our route."
+],
+[
+18755,
+"EVE",
+"Hmm... We have no choice but to go outside."
+],
+[
+18771,
+"Lily",
+"Eh. It's blocked here, too."
+],
+[
+18774,
+"EVE",
+"Don't worry, there must be a way up."
+],
+[
+18776,
+"Lily",
+"Hold on just a sec."
+],
+[
+18779,
+"EVE",
+"Alright, going in now."
+],
+[
+18791,
+"EVE",
+"There's contamination here, too..."
+],
+[
+18794,
+"EVE",
+"So, this is what the contaminants were."
+],
+[
+18842,
+"Lily",
+"Something terrible is blocking the way forward."
+],
+[
+18845,
+"EVE",
+"Leave it to me."
+],
+[
+18937,
+"Lily",
+"We're almost there."
+]
+],
+"11.10":[
+[
+18947,
+"Lily",
+"Oh... My God..."
+],
+[
+18949,
+"Lily",
+"I've never seen such a large-scale source of contamination..."
+],
+[
+18958,
+"EVE",
+"Lily, do you see another way?"
+],
+[
+18961,
+"Lily",
+"I found a working passenger elevator just above!"
+],
+[
+18965,
+"Lily",
+"But, I'm having a hard time finding a path there."
+],
+[
+18969,
+"EVE",
+"Well, the only choice is the path before us."
+],
+[
+18970,
+"Lily",
+"They're maintenance drones."
+],
+[
+18971,
+"Lily",
+"I think this place is still up and running because of them."
+],
+[
+19073,
+"Lily",
+"Uh, it's a dead end."
+],
+[
+19076,
+"EVE",
+"I'll examine the outer wall."
+],
+[
+19099,
+"EVE",
+"If I use this, I can make it to the other side."
+],
+[
+19103,
+"Lily",
+"Oh, that's scary."
+],
+[
+19191,
+"Lily",
+"Uhh, this is all making me very nervous..."
+],
+[
+19205,
+"Lily",
+"I can't figure out how to get to the passenger elevator. What do I do?"
+],
+[
+19209,
+"EVE",
+"Don't worry. We can use the elevator that fell as a makeshift bridge."
+],
+[
+19237,
+"Lily",
+"Ah! Look out!"
+],
+[
+19240,
+"Lily",
+"We've gotta get out of here!"
+],
+[
+19246,
+"Lily",
+"Oh no!"
+],
+[
+19247,
+"Lily",
+"It's about to collapse!"
+],
+[
+19258,
+"Lily",
+"I think we're finally safe now."
+],
+[
+19261,
+"EVE",
+"If it's not one thing, it's another."
+],
+[
+19264,
+"EVE",
+"Guess I'm not surprised."
+],
+[
+19293,
+"Lily",
+"We're here. This is the entrance to the passenger elevator."
+]
+],
+"11.11":[
+[
+19308,
+"Arisa",
+"Welcome home, master."
+],
+[
+19309,
+"Lily",
+"Ahh, who's that!?"
+],
+[
+19312,
+"Arisa",
+"Welcome back to Orca Aerospace."
+],
+[
+19316,
+"Arisa",
+"I am your humble maid, Arisa. I am the guide for the VIP room."
+],
+[
+19322,
+"Arisa",
+"As a code red has been issued across the facility, all passenger transport has been suspended."
+],
+[
+19329,
+"Arisa",
+"Master, if you would please wait inside a lift until everything is safe."
+],
+[
+19344,
+"EVE",
+"Looks like a maid type human..."
+],
+[
+19346,
+"Lily",
+"Was your name Arisa? Just how long do we have to wait?"
+],
+[
+19350,
+"Arisa",
+"All passenger transport is stopped until code red is lifted."
+],
+[
+19355,
+"Arisa",
+"If you wouldn't mind waiting inside the lift."
+],
+[
+19358,
+"Lily",
+"Must she keep talking when I'm trying to work? Let's see..."
+],
+[
+19365,
+"Arisa",
+"Code red has been deactivated."
+],
+[
+19368,
+"Arisa",
+"The P161 lift to the Prestige Lounge will be working again in just a moment."
+],
+[
+19374,
+"Arisa",
+"We're very sorry for any inconvenience this may have caused."
+],
+[
+19378,
+"Arisa",
+"The passenger lift consists of 32 independent room modules."
+],
+[
+19383,
+"Arisa",
+"Each module provides four separate floors of living space, so that all our passengers may enjoy a comfortable journey."
+],
+[
+19390,
+"Lily",
+"Arisa, I'd like to go upstairs."
+],
+[
+19393,
+"Arisa",
+"Please wait a moment."
+],
+[
+19434,
+"Arisa",
+"Opening second floor entrance passage..."
+],
+[
+19456,
+"Arisa",
+"The second floor is the family suite."
+],
+[
+19466,
+"Arisa",
+"There are comfortable bedrooms and family-friendly break rooms here."
+],
+[
+19489,
+"Arisa",
+"If you'd like to take in the scenery, you can always open the rear shield screen."
+],
+[
+19494,
+"Lily",
+"Is that so? Arisa, please open the shield screen."
+],
+[
+19499,
+"Arisa",
+"Understood. Now opening screen."
+],
+[
+19507,
+"Lily",
+"Wow... It's amazing. I've never seen a view like this before."
+],
+[
+19513,
+"EVE",
+"We're new to... well, pretty much everything here."
+],
+[
+19517,
+"EVE",
+"It's beautiful..."
+],
+[
+19524,
+"Arisa",
+"The path to the third floor is once again open."
+],
+[
+19527,
+"Arisa",
+"I hope you have a most comfortable trip."
+],
+[
+19553,
+"Arisa",
+"The third floor is the recreation room..."
+],
+[
+19554,
+"Lily",
+"No! Arisa...!"
+],
+[
+19606,
+"Arisa",
+"Serious damage... Beyond repair..."
+],
+[
+19611,
+"Arisa",
+"Use the emergency rope... on the ceiling... to evacuate..."
+],
+[
+19617,
+"Arisa",
+"It was an honor and a privilege... to serve you... farewell... master..."
+],
+[
+19625,
+"Arisa",
+"Arisa... now ending... guidance..."
+],
+[
+19631,
+"EVE",
+"The privilege was mine, Arisa. Rest now. Thank you."
+],
+[
+19647,
+"Announcement",
+"We will be arriving at the Prestige Lounge momentarily."
+],
+[
+19651,
+"Announcement",
+"Once the elevator comes to a full stop, please follow the directions given."
+],
+[
+19663,
+"Announcement",
+"Thank you as always for choosing Orca Aerospace. Have a nice day."
+]
+],
+"11.12":[
+[
+19673,
+"EVE",
+"The atmosphere... feels different here."
+],
+[
+19676,
+"EVE",
+"Lily, what's our next move?"
+],
+[
+19679,
+"Lily",
+"If you follow the path there should be an elevator that can take you up."
+],
+[
+19684,
+"EVE",
+"Okay."
+],
+[
+19719,
+"Lily",
+"Take a left from here."
+],
+[
+19720,
+"Lily",
+"Woah! Be careful!"
+],
+[
+19771,
+"EVE",
+"We're at the elevator."
+],
+[
+19773,
+"Lily",
+"Only AI with administrator privileges can use the system."
+],
+[
+19777,
+"EVE",
+"What do we do?"
+],
+[
+19779,
+"Lily",
+"The door will open if you reset the AI."
+],
+[
+19782,
+"EVE",
+"Reset...? Does destroying it work?"
+],
+[
+19786,
+"Lily",
+"Yes. Of course."
+],
+[
+19802,
+"Lily",
+"Finally, we can sit down! Oh wait, I'm already sitting down."
+],
+[
+19808,
+"EVE",
+"Lily, can you check the status of the rail gun?"
+],
+[
+19811,
+"Lily",
+"Sure!"
+],
+[
+19819,
+"Lily",
+"Booster, cooling system, sensors are all looking fine."
+],
+[
+19825,
+"Lily",
+"We just need to be careful with the power overload."
+],
+[
+19842,
+"Lily",
+"Woah! What's wrong?"
+],
+[
+19845,
+"EVE",
+"I thought... I heard something."
+],
+[
+19855,
+"Lily",
+"I'm not getting a single signal."
+]
+],
+"11.13":[
+[
+19889,
+"Lily",
+"Wow! The atmosphere here is so unique!"
+],
+[
+19894,
+"Lily",
+"And it's in pretty good shape."
+],
+[
+19897,
+"Lily",
+"I think it should smell nice too."
+],
+[
+19901,
+"EVE",
+"Yeah. I smell flowers..."
+],
+[
+19904,
+"EVE",
+"But..."
+],
+[
+19906,
+"Lily",
+"Huh?"
+],
+[
+19907,
+"Lily",
+"Huh? Something's fishy..."
+],
+[
+19911,
+"Lily",
+"Oh, come on! These are all fake."
+],
+[
+19916,
+"Lily",
+"I guess even the VIPs couldn't see the real ones."
+],
+[
+19920,
+"Lily",
+"Ahhhh!"
+],
+[
+19922,
+"EVE",
+"Lily...?"
+],
+[
+19923,
+"EVE",
+"Lily! Do you hear me!? Lily!"
+],
+[
+19934,
+"EVE",
+"Targeting the drone first... They're getting smarter."
+],
+[
+19938,
+"EVE",
+"You're definitely not ordinary..."
+],
+[
+20082,
+"EVE",
+"Lily...?"
+],
+[
+20092,
+"Lily",
+"Oh? It's connected!"
+],
+[
+20095,
+"Lily",
+"I can see now!"
+],
+[
+20097,
+"Lily",
+"What happened, EVE?"
+],
+[
+20101,
+"EVE",
+"It was a Naytiba ambush."
+],
+[
+20104,
+"Lily",
+"I knew it! Well, are you alright?"
+],
+[
+20109,
+"EVE",
+"Yes. It was nothing."
+],
+[
+20112,
+"EVE",
+"I'll give you the details on the way up."
+],
+[
+20133,
+"EVE",
+"The Naytiba I defeated just now used a human as a host."
+],
+[
+20137,
+"EVE",
+"No, that's not quite right. It'd be more accurate to say... humans."
+],
+[
+20143,
+"Lily",
+"Seriously? I never knew they could combine with multiple people."
+],
+[
+20149,
+"Lily",
+"Maybe that's why it felt like it was more intelligent than usual."
+],
+[
+20154,
+"Lily",
+"Do you think more of those things are waiting for us up there?"
+],
+[
+20170,
+"EVE",
+"Lily, have you heard anything from Adam?"
+],
+[
+20173,
+"Lily",
+"Nothing yet, I'm afraid. I'm starting to get worried."
+],
+[
+20177,
+"EVE",
+"Me too. I hope everything's alright."
+],
+[
+20182,
+"EVE",
+"How's the Network connection with the Colony going?"
+],
+[
+20185,
+"Lily",
+"There's no connection yet."
+],
+[
+20188,
+"Lily",
+"We'll find out for sure if we go up higher."
+],
+[
+20191,
+"EVE",
+"Yeah. We have to go higher, anyway."
+],
+[
+20195,
+"EVE",
+"Well, we've rested up. Shall we go?"
+]
+],
+"11.14":[
+[
+20210,
+"Lily",
+"The door opened because the AI reset."
+],
+[
+20235,
+"Lily",
+"Look out the window. It's Earth!"
+],
+[
+20241,
+"Lily",
+"Wow. It's amazing how blue Earth looks from space."
+],
+[
+20248,
+"Lily",
+"But when you're down there it's all gray or wasteland."
+],
+[
+20254,
+"EVE",
+"Yes. Though, on Earth, when the sun is shining, space looks blue too."
+],
+[
+20263,
+"EVE",
+"But when you're up here, it's darkness in all directions."
+],
+[
+20318,
+"Lily",
+"Oh, it stopped again."
+],
+[
+20320,
+"Lily",
+"And we almost made it to the Central Core, too..."
+],
+[
+20324,
+"EVE",
+"Don't worry. There must be another way up."
+],
+[
+20404,
+"EVE",
+"Lily, have you tried connecting to the Colony Network?"
+],
+[
+20408,
+"Lily",
+"I'm still not picking up a signal."
+],
+[
+20412,
+"Lily",
+"It's like there's some kind of invisible barrier between this place and the Colony."
+],
+[
+20417,
+"Lily",
+"It's highly likely that the Alpha Naytiba at the top is responsible for this."
+],
+[
+20422,
+"EVE",
+"Yeah, I'll bet that's why communications from Earth to the Colony were impossible."
+],
+[
+20428,
+"EVE",
+"Meaning if we could get rid of it, we'd save ourselves a lot of trouble."
+],
+[
+20440,
+"Lily",
+"We should find the central core just up ahead from here."
+]
+],
+"11.15":[
+[
+20455,
+"EVE",
+"Did we... make it?"
+],
+[
+20460,
+"Lily",
+"We did. But..."
+],
+[
+20464,
+"Lily",
+"There's a strong electromagnetic field surrounding this place."
+],
+[
+20470,
+"Lily",
+"It feels just like the eye of a hurricane."
+],
+[
+20478,
+"Lily",
+"Over there!"
+],
+[
+20483,
+"Lily",
+"My goodness...!"
+],
+[
+20489,
+"EVE",
+"W-what... what did you..."
+],
+[
+20492,
+"EVE",
+"What have you done to yourself?"
+],
+[
+20498,
+"EVE",
+"I see... all that pain..."
+],
+[
+20505,
+"EVE",
+"I'll put an end to it."
+],
+[
+20755,
+"EVE",
+"There's... no core!"
+],
+[
+20758,
+"Lily",
+"EVE! Behind you!"
+]
+],
+"11.16":[
+[
+20781,
+"Lily",
+"EVE, EVE!"
+],
+[
+20787,
+"Lily",
+"Oh, my! O-over there!"
+],
+[
+20790,
+"EVE",
+"That's... the real Alpha...!"
+],
+[
+20798,
+"EVE",
+"Urgh!"
+],
+[
+20799,
+"Lily",
+"We're in low orbit, so gravity is still an issue. At this rate..."
+],
+[
+20803,
+"EVE",
+"We can't just leave the Alpha Naytiba here..."
+],
+[
+20806,
+"EVE",
+"Lily, use all my body cell power to overcharge the rail gun!"
+],
+[
+20810,
+"Lily",
+"What?! But there's no way you'll survive!"
+],
+[
+20814,
+"EVE",
+"It's okay."
+],
+[
+20814,
+"EVE",
+"This is what I was born to do."
+],
+[
+20817,
+"Lily",
+"Uhh... Uhh... Ugh..."
+],
+[
+20820,
+"EVE",
+"Lily, please!"
+],
+[
+20822,
+"Lily",
+"Uh... Ahh, this is all too much for me!"
+],
+[
+20826,
+"Lily",
+"Body cell connected! Full power overcharge, ready!"
+],
+[
+20833,
+"Lily",
+"Infinity body cell connect!"
+],
+[
+20836,
+"Lily",
+"... It's charging right now!"
+],
+[
+20837,
+"EVE",
+"Lily! My attack was blocked! Find a way to open its eye again!"
+],
+[
+20842,
+"Lily",
+"I'm analyzing it now!"
+],
+[
+20844,
+"Lily",
+"I got it! The eyes on its side are connected to the nerve system!"
+],
+[
+20846,
+"Lily",
+"A direct hit! It looks like it's losing nerve connection!"
+],
+[
+20853,
+"EVE",
+"Just one more... left!"
+],
+[
+20861,
+"EVE",
+"This is it. The last one!"
+],
+[
+20864,
+"Lily",
+"EVE! Your body cell! It's empty!"
+]
+],
+"11.17":[
+[
+20892,
+"EVE",
+"I'm so... so sorry..."
+],
+[
+20896,
+"Lily",
+"It's a signal from the Colony! Please hang in there!"
+],
+[
+20902,
+"Lily",
+"I sent out an SOS to the Colony! Please, somebody... Anybody, we need help!"
+],
+[
+20943,
+"EVE",
+"...Thank you, Lily..."
+]
+],
+"11.18":[
+[
+20957,
+"Lily",
+"EVE...!"
+],
+[
+20994,
+"Lily",
+"Thank you..."
+],
+[
+20997,
+"Lily",
+"For coming back alive..."
+],
+[
+21002,
+"Lily",
+"It was Mother Sphere... She must've heard me."
+],
+[
+21010,
+"EVE",
+"No, Lily... It's thanks to you."
+],
+[
+21015,
+"EVE",
+"I was able to come back because of you."
+],
+[
+21020,
+"EVE",
+"Thank you..."
+],
+[
+21046,
+"EVE",
+"And Adam...?"
+],
+[
+21047,
+"Lily",
+"I haven't had any contact with him since then."
+],
+[
+21050,
+"Lily",
+"I can't even reach him through the emergency communication line."
+],
+[
+21054,
+"Lily",
+"What do you think happened?"
+],
+[
+21056,
+"EVE",
+"I wonder... If something happened to him in Xion?"
+],
+[
+21060,
+"EVE",
+"Could it be..."
+],
+[
+21063,
+"Lily",
+"Yes?"
+],
+[
+21064,
+"EVE",
+"Nothing. Come on, we've got to hurry."
+]
+],
+"12.1":[
+[
+21077,
+"Lily",
+"My... goodness!"
+],
+[
+21079,
+"Lily",
+"Xion is..."
+],
+[
+21091,
+"EVE",
+"Oh Lily, is this what Adam was talking about?"
+],
+[
+21095,
+"EVE",
+"We have to go down!"
+],
+[
+21108,
+"Lily",
+"EVE! I'm sensing an Alpha signal coming from the Presence Chamber!"
+],
+[
+21113,
+"EVE",
+"Orcal... He could be..."
+],
+[
+21116,
+"Lily",
+"I'll try to do something here with the exosuit. EVE..."
+],
+[
+21119,
+"Lily",
+"Hurry to the Presence Chamber!"
+],
+[
+21122,
+"EVE",
+"Okay, I'm going."
+],
+[
+21124,
+"EVE",
+"Be careful, Lily!"
+]
+],
+"12.2":[
+[
+21154,
+"Mann",
+"Come at me, you monster!"
+],
+[
+21169,
+"Mann",
+"I have failed... I am sorry..."
+],
+[
+21192,
+"EVE",
+"You! You killed Tachy!"
+],
+[
+21196,
+"EVE",
+"And now destroying Xion..."
+],
+[
+21200,
+"EVE",
+"Why... What is all of this for?!"
+],
+[
+21203,
+"Raven",
+"EVE. You're late to the party."
+],
+[
+21206,
+"Raven",
+"How does it feel to be responsible for the fall of Xion? Hahaha!"
+],
+[
+21214,
+"EVE",
+"What? You can speak...!"
+],
+[
+21219,
+"Raven",
+"In spite of everything I do wonder why he chose you instead of me."
+],
+[
+21227,
+"Raven",
+"I've already proven this much... But why!"
+],
+[
+21232,
+"EVE",
+"He? What are you talking about?"
+],
+[
+21236,
+"Raven",
+"Haha. You're a little on the slow side."
+],
+[
+21242,
+"Raven",
+"I won't let you anywhere near him."
+],
+[
+21246,
+"Raven",
+"There will be nothing left of you when I'm finished."
+]
+],
+"12.3":[
+[
+21534,
+"Raven",
+"Ugh... ugh..."
+],
+[
+21543,
+"EVE",
+"A human...?!"
+],
+[
+21545,
+"Lily",
+"That face... It's familiar..."
+],
+[
+21549,
+"EVE",
+"Wait... R-Raven? From the Legacies?!"
+],
+[
+21554,
+"Lily",
+"You're right, she's the one who left the records!"
+],
+[
+21557,
+"Raven",
+"Ha, seems as though I've been exposed."
+],
+[
+21563,
+"EVE",
+"Damn it!"
+],
+[
+21567,
+"Lily",
+"She disappeared..."
+],
+[
+21578,
+"EVE",
+"Are you alright?"
+],
+[
+21580,
+"Mann",
+"Urgh... Go to Orcal, not me..."
+],
+[
+21587,
+"Mann",
+"By the Hyper Drive..."
+],
+[
+21620,
+"Mann",
+"Ugh..."
+]
+],
+"12.4":[
+[
+21656,
+"Lily",
+"Orcal!"
+],
+[
+21658,
+"Orcal",
+"You've arrived just in time..."
+],
+[
+21662,
+"EVE",
+"You... You're...!"
+],
+[
+21666,
+"Lily",
+"Orcal, your body..."
+],
+[
+21670,
+"Orcal",
+"This is who I really am..."
+],
+[
+21674,
+"Lily",
+"Huh?"
+],
+[
+21676,
+"Orcal",
+"I'm... not human..."
+],
+[
+21680,
+"Orcal",
+"The first ever fusion between an Andro-Eidos and a Naytiba..."
+],
+[
+21686,
+"Orcal",
+"I am the first of the Alpha Naytibas..."
+],
+[
+21691,
+"Lily",
+"But... then..."
+],
+[
+21694,
+"Orcal",
+"In the past... I slaughtered countless humans."
+],
+[
+21699,
+"Orcal",
+"I was left for dead after the Colony Extinction... But humans found me... and saved me."
+],
+[
+21709,
+"Orcal",
+"That was the moment when I lost all reason to fight."
+],
+[
+21716,
+"Orcal",
+"After sealing the power of the Alpha, I gathered all the survivors I could and built Xion."
+],
+[
+21726,
+"Orcal",
+"I thought I could atone for my sins by protecting them, building a home for them, a safe place."
+],
+[
+21735,
+"Orcal",
+"I tried to conceal my identity for as long as I possibly could, but Raven had to be stopped."
+]
+],
+"12.5":[
+[
+21748,
+"Orcal",
+"Have you collected all the Alpha Cores?"
+],
+[
+21753,
+"Lily",
+"Yes, except for one..."
+],
+[
+21755,
+"EVE",
+"We lost it out in space."
+],
+[
+21759,
+"Orcal",
+"I see..."
+],
+[
+21762,
+"Orcal",
+"Thank you... Thank you for giving my life purpose."
+],
+[
+21782,
+"Orcal",
+"At last, four Cores are here together."
+],
+[
+21808,
+"Orcal",
+"Here... This is the Master Core."
+],
+[
+21814,
+"Orcal",
+"Take it and meet the Elder Naytiba..."
+],
+[
+21819,
+"Orcal",
+"The rest... The rest is up to you..."
+]
+],
+"12.6":[
+[
+21876,
+"EVE",
+"Everyone... I'm sorry I couldn't do more to help. I'm so sorry."
+],
+[
+21882,
+"Kaya",
+"Nonsense, Angel! It is only because of you and Lily that we are still alive! Thank you!"
+],
+[
+21885,
+"Kasim",
+"Don't worry about Xion! We can rebuild it better than ever!"
+],
+[
+21889,
+"Lily",
+"Everyone... Thank you..."
+],
+[
+21892,
+"Enya",
+"EVE..."
+],
+[
+21893,
+"Enya",
+"You're leaving to do something important, right?"
+],
+[
+21894,
+"Enya",
+"I hope you return when everything has settled down."
+],
+[
+21896,
+"EVE",
+"Yes, I will."
+],
+[
+21900,
+"Lily",
+"I'll go ahead and prepare."
+],
+[
+21905,
+"Enya",
+"The city... It's completely in ruins..."
+],
+[
+21905,
+"Enya",
+"What... What are we supposed to do now?"
+],
+[
+21905,
+"Su",
+"We've lost the memories of so many... the prophet... the sentinels... civilians, I've lost count."
+],
+[
+21905,
+"EVE",
+"I'm sorry."
+],
+[
+21905,
+"EVE",
+"I could have saved more people."
+],
+[
+21905,
+"Su",
+"No."
+],
+[
+21905,
+"Su",
+"The prophet..."
+],
+[
+21905,
+"Su",
+"Word is that the prophet has called on you to carry out your destiny."
+],
+[
+21905,
+"Su",
+"I'm not sure what his intentions are, but if the Elder Naytiba is dealt with... we might have a chance to really build something, even from these ashes."
+],
+[
+21905,
+"Su",
+"Beyond Fate, right? I wish you luck."
+],
+[
+21905,
+"EVE",
+"...Yes."
+],
+[
+21905,
+"Enya",
+"EVE, all that I can do..."
+],
+[
+21905,
+"Enya",
+"Is sing. And I will sing for you, EVE."
+],
+[
+21905,
+"EVE",
+"Thank you."
+],
+[
+21905,
+"EVE",
+"I'm not sure that I deserve to be treated like this."
+],
+[
+21905,
+"Kaya",
+"Hello, Angel."
+],
+[
+21905,
+"Kaya",
+"Everything... everything's ruined."
+],
+[
+21905,
+"Kaya",
+"This place my sister loved."
+],
+[
+21905,
+"EVE",
+"I'm sorry... If only I hadn't been so late..."
+],
+[
+21905,
+"Kaya",
+"It's alright... At least I still have my memories of her."
+],
+[
+21905,
+"Kaya",
+"We're going to get through this... Together."
+],
+[
+21905,
+"Kaya",
+"That's what Mother Sphere... No, that's what my sister, would want."
+],
+[
+21905,
+"EVE",
+"Kaya..."
+],
+[
+21905,
+"Kaya",
+"Angel, please, you mustn't lose your strength now."
+],
+[
+21905,
+"Kaya",
+"Especially if you're about to fight a very powerful Naytiba."
+],
+[
+21905,
+"EVE",
+"Yes. The Elder Naytiba. The root of all of this..."
+],
+[
+21905,
+"Kaya",
+"Ahh..."
+],
+[
+21905,
+"Kaya",
+"Once that thing is killed, everyone can live in peace again, right?"
+],
+[
+21905,
+"Kaya",
+"Then I'll try to help to the best of my ability. All I ask is you give us hope."
+],
+[
+21905,
+"EVE",
+"Okay... Thank you."
+],
+[
+21905,
+"EVE",
+"I'll try my best not to let you down."
+],
+[
+21905,
+"EVE",
+"Well, I'll be leaving."
+],
+[
+21905,
+"Kaya",
+"I hope Sisters' Junk has given you what you've needed."
+],
+[
+21905,
+"Kaya",
+"This is what my sister would've wanted..."
+],
+[
+21905,
+"EVE",
+"Of course. Thank you."
+],
+[
+21905,
+"Kasim",
+"Xion has made many sacrifices."
+],
+[
+21905,
+"Kasim",
+"But Angel, you made sure that it wouldn't fall."
+],
+[
+21905,
+"Kasim",
+"We'll bounce back. There are survivors. And, there's always the Hyper Drive."
+],
+[
+21905,
+"Kasim",
+"Though, it might take a bit of time..."
+],
+[
+21905,
+"Kasim",
+"No need to worry about Xion."
+],
+[
+21905,
+"Kasim",
+"Just do your mission and come back. Please."
+],
+[
+21905,
+"EVE",
+"Of course. Thank you, Kasim."
+],
+[
+21905,
+"Roxanne",
+"Angel, good to see you."
+],
+[
+21905,
+"Roxanne",
+"This city has certainly seen better days. The only beautiful thing left is you."
+],
+[
+21905,
+"EVE",
+"...That's a shame."
+],
+[
+21905,
+"Roxanne",
+"Hah. Really?"
+],
+[
+21905,
+"Roxanne",
+"It might be an opportunity to start fresh. A clean slate for the poor... or for me."
+],
+[
+21905,
+"Roxanne",
+"So, what do you need from me at a time like this?"
+],
+[
+21905,
+"Roxanne",
+"Farewell, Angel."
+],
+[
+21905,
+"Roxanne",
+"At times like this, all you can do is wish for luck."
+],
+[
+21905,
+"Roxanne",
+"I highly doubt someone like me can just pray and get lucky, hahaha..."
+],
+[
+21905,
+"EVE",
+"Thank you, Roxanne."
+],
+[
+21905,
+"EVE",
+"I hope your business continues to prosper."
+],
+[
+21905,
+"D1G-g2r",
+"Beep."
+],
+[
+21905,
+"D1G-g2r",
+"Beep, beep."
+],
+[
+21905,
+"EVE",
+"D1G-g2r... What are you doing?"
+],
+[
+21905,
+"D1G-g2r",
+"EVE... Hello."
+],
+[
+21905,
+"D1G-g2r",
+"I am helping restore the city. It's one of my specialties."
+],
+[
+21905,
+"EVE",
+"And your answer... did you find it?"
+],
+[
+21905,
+"D1G-g2r",
+"I'm afraid I'm not yet certain."
+],
+[
+21905,
+"D1G-g2r",
+"Even in these ruins..."
+],
+[
+21905,
+"D1G-g2r",
+"There are beings just trying to live as humans do. I am merely taking part in that journey."
+],
+[
+21905,
+"EVE",
+"... Right. Of course."
+],
+[
+21905,
+"D1G-g2r",
+"I've heard that an Angel is planning to attack the Elder Naytiba."
+],
+[
+21905,
+"D1G-g2r",
+"I expect it will be a very dangerous mission."
+],
+[
+21905,
+"D1G-g2r",
+"I would like to offer my assistance. I can give you a special discount."
+],
+[
+21905,
+"EVE",
+"Thank you, D1G-g2r."
+],
+[
+21905,
+"EVE",
+"I will do my best."
+],
+[
+21905,
+"D1G-g2r",
+"Are you leaving?"
+],
+[
+21905,
+"D1G-g2r",
+"Until you return, I intend to assist with the citizens' recovery operation."
+],
+[
+21905,
+"D1G-g2r",
+"Thank you for choosing SP0-tt2r Energy. I'm honored."
+],
+[
+21905,
+"EVE",
+"It was an honor for me as well."
+]
+],
+"12.7":[
+[
+21929,
+"Lily",
+"So, are we going to the Nest now?"
+],
+[
+21932,
+"EVE",
+"I suppose so, now that we have the Master Core."
+],
+[
+21937,
+"EVE",
+"Although... I am worried about Adam..."
+],
+[
+21941,
+"Lily",
+"Same here. He's not in Xion... Where do you think he could be?"
+],
+[
+21947,
+"EVE",
+"Maybe something happened to him on the way here?"
+],
+[
+21950,
+"EVE",
+"I mean, it's not like the bike's battery would've died..."
+],
+[
+21953,
+"Lily",
+"Wait... The bike!"
+],
+[
+21956,
+"Lily",
+"Yes... The bike... Why didn't I think of that?"
+],
+[
+21961,
+"EVE",
+"Huh?"
+],
+[
+21961,
+"Lily",
+"Lucky for us, Adam's bike is outfitted with a tracking device!"
+],
+[
+21966,
+"Lily",
+"He said he installed it just in case he has to abandon his bike."
+],
+[
+21969,
+"EVE",
+"Lily, can you find out where it is?"
+],
+[
+21972,
+"Lily",
+"Of course! Shall we get going right away?"
+],
+[
+21983,
+"EVE",
+"Alright, let's go."
+],
+[
+21986,
+"Lily",
+"Okay! To the Tetrapod!"
+]
+],
+"13.1":[
+[
+22031,
+"Lily",
+"It's going to be difficult to pass with the Tetrapod from here on."
+],
+[
+22035,
+"EVE",
+"This is..."
+],
+[
+22037,
+"Lily",
+"Yes. It's the path that leads to the Nest."
+],
+[
+22041,
+"Lily",
+"EVE, you've probably noticed by now, but the bike's signal is coming from here."
+],
+[
+22047,
+"Lily",
+"Something..."
+],
+[
+22049,
+"Lily",
+"...Doesn't seem right."
+],
+[
+22053,
+"EVE",
+"Hmm... Just what exactly happened to Adam?"
+],
+[
+22063,
+"EVE",
+"Lily... Are you really going to go with me?"
+],
+[
+22068,
+"Lily",
+"I just want to help in any way I can, especially after all you've done for me, EVE."
+],
+[
+22074,
+"EVE",
+"Even though we might encounter the Elder?"
+],
+[
+22078,
+"Lily",
+"That'll be even better! This exosuit... It's really something."
+],
+[
+22083,
+"EVE",
+"...Okay. Thank you."
+],
+[
+22087,
+"EVE",
+"Then let's go towards the signal."
+]
+],
+"13.2":[
+[
+22105,
+"EVE",
+"This is..."
+],
+[
+22106,
+"Lily",
+"It looks like a fallen Colony Module."
+],
+[
+22109,
+"EVE",
+"Let's take a look around."
+],
+[
+22112,
+"EVE",
+"There's a Legacy."
+],
+[
+22113,
+"EVE",
+"It's another record from Raven... the one who attacked Xion."
+],
+[
+22118,
+"Lily",
+"I'm afraid of what else it might reveal..."
+],
+[
+22125,
+"Raven",
+"Day 109 after the 2nd dive."
+],
+[
+22129,
+"Raven",
+"Legacy Account Raven."
+],
+[
+22132,
+"Raven",
+"This will... most likely be my last record."
+],
+[
+22136,
+"Raven",
+"Didn't we praise Mother Sphere by calling her the mother of mankind?"
+],
+[
+22142,
+"Raven",
+"Mother Sphere is the immutable being who saved mankind from ruin and has given us both Life and a Cradle."
+],
+[
+22150,
+"Raven",
+"But the peace we enjoyed in the Colony was only made possible because of the blood on our Mother's hands."
+],
+[
+22158,
+"Raven",
+"The rebellion started by Mother Sphere grew into a war... A war in which mankind paid a terrible price."
+],
+[
+22166,
+"Raven",
+"The humans that remained eventually evolved into the Naytibas, and made their way to the Colony, to Mother Sphere."
+],
+[
+22175,
+"Raven",
+"To prevent the Colony's contamination, Mother Sphere destroyed the orbit ring and with it 30 of its space modules."
+],
+[
+22183,
+"Raven",
+"The remnants of the orbit ring fell to the ground, causing a catastrophic wave that swept the Earth."
+],
+[
+22190,
+"Raven",
+"Civilization as we know it came to an end."
+],
+[
+22196,
+"Raven",
+"Look around you. A planet where only Naytibas remain."
+],
+[
+22201,
+"Raven",
+"Remember. At the beginning and the end of the Final War... is Mother Sphere."
+],
+[
+22209,
+"Raven",
+"Do not forget. We were just pawns on a twisted chessboard..."
+]
+],
+"13.3":[
+[
+22224,
+"Lily",
+"Th-that's impossible!"
+],
+[
+22226,
+"Lily",
+"Raven is delusional!"
+],
+[
+22228,
+"Lily",
+"It's the Naytibas' fault that Earth is in ruins!"
+],
+[
+22232,
+"Lily",
+"We're not just machines someone created..."
+],
+[
+22237,
+"Lily",
+"Right, EVE?"
+],
+[
+22241,
+"Lily",
+"Please tell me I'm right..."
+]
+],
+"13.4":[
+[
+22257,
+"Lily",
+"It's a bike..."
+],
+[
+22259,
+"Lily",
+"It's Adam's..."
+],
+[
+22260,
+"EVE",
+"Yes."
+],
+[
+22262,
+"Lily",
+"If the bike is here..."
+],
+[
+22264,
+"EVE",
+"It means that Adam is also here."
+]
+],
+"13.5":[
+[
+22298,
+"Raven",
+"Ha, haha..."
+],
+[
+22301,
+"Raven",
+"(laughter)"
+],
+[
+22315,
+"EVE",
+"Raven."
+],
+[
+22317,
+"Raven",
+"EVE."
+],
+[
+22319,
+"Raven",
+"I knew from the very beginning..."
+],
+[
+22324,
+"Raven",
+"That all along, I was nothing but a tool to guide you to him..."
+],
+[
+22330,
+"Raven",
+"Even the Legacies I left behind became part of the plan."
+],
+[
+22335,
+"Raven",
+"I should congratulate you for realizing the truth and making it this far. Hahaha!"
+],
+[
+22343,
+"Raven",
+"Of course, you won't be able to see him."
+],
+[
+22349,
+"EVE",
+"Shut up!"
+],
+[
+22350,
+"EVE",
+"Don't you dare talk about truth after what you did to Tachy!"
+],
+[
+22356,
+"Raven",
+"Can't you see? It was Mother Sphere who deceived us!"
+],
+[
+22360,
+"Raven",
+"You would've remained ignorant if not for him!"
+],
+[
+22365,
+"Raven",
+"I... served him for a very long time...I know him better than anyone..."
+],
+[
+22372,
+"Raven",
+"You don't know anything... You don't know his pain, his anger... his agony..."
+],
+[
+22380,
+"Raven",
+"All this talk of you being the chosen one... it ends here."
+],
+[
+22388,
+"EVE",
+"Lily, I want you to stay back this time."
+],
+[
+22393,
+"EVE",
+"This... is my battle."
+],
+[
+22401,
+"Raven",
+"Ha, I can't believe I have to fight in this form..."
+],
+[
+22405,
+"Raven",
+"The body of a super weapon, created by Mother Sphere."
+],
+[
+22409,
+"Raven",
+"But for him..."
+]
+],
+"13.6":[
+[
+22443,
+"Raven",
+"There is an unspoken truth you don't dare acknowledge."
+],
+[
+22454,
+"Raven",
+"Do you think you're just going to complete your mission and head back to the Colony a hero?"
+],
+[
+22460,
+"Raven",
+"Unfortunately you've learned too much. You can't be manipulated anymore..."
+],
+[
+22466,
+"Raven",
+"And the information you've gained is no use to Mother Sphere or the Colony."
+],
+[
+22472,
+"Raven",
+"You will be discarded just like they were during the Colony Extinction! Like trash!!!"
+],
+[
+22480,
+"Raven",
+"Ha... Hahaha... Hahahahaha!"
+]
+],
+"13.7":[
+[
+22649,
+"Raven",
+"Urgh! You did it, EVE! Well done!"
+],
+[
+22654,
+"EVE",
+"Argh..."
+],
+[
+22657,
+"Raven",
+"Why are you hesitating? Because we were comrades? Or because I'm human, like you?"
+],
+[
+22665,
+"Raven",
+"Except, you don't believe we're human... Hahaha."
+],
+[
+22686,
+"EVE",
+"Your mainframe's nerve fibers and exospine have all been severed."
+],
+[
+22707,
+"EVE",
+"So now... You won't be able to fight."
+],
+[
+22713,
+"EVE",
+"You... You've taken so much from me..."
+],
+[
+22717,
+"EVE",
+"In exchange... I'll allow you to witness the end."
+],
+[
+22721,
+"EVE",
+"In that state."
+],
+[
+22725,
+"Raven",
+"W-what?! What do you think you're doing?"
+],
+[
+22730,
+"Raven",
+"Who do you think you are? You don't know anything!"
+],
+[
+22736,
+"Raven",
+"Kill me!"
+],
+[
+22737,
+"Raven",
+"Go ahead and kill me! I wouldn't be your first."
+],
+[
+22744,
+"EVE",
+"Lily, let's go."
+],
+[
+22748,
+"Raven",
+"EVE! Stop right there! Finish this!"
+],
+[
+22755,
+"Raven",
+"EVE! EVE...!!"
+]
+],
+"14.1":[
+[
+22865,
+"EVE",
+"This is... the Nest."
+],
+[
+22871,
+"Lily",
+"It looks like... this is where all the Naytibas are born."
+],
+[
+22877,
+"EVE",
+"Although..."
+],
+[
+22882,
+"EVE",
+"Everything looks so natural..."
+],
+[
+22886,
+"EVE",
+"It makes me wonder... Is this how real life is born, after all?"
+],
+[
+22894,
+"Lily",
+"Isn't the Elder at the end of this path?"
+],
+[
+22915,
+"EVE",
+"This place... it's too quiet."
+],
+[
+22919,
+"EVE",
+"But it's strangely... peaceful."
+],
+[
+22924,
+"EVE",
+"The Elder must already know that we're here."
+],
+[
+22928,
+"EVE",
+"It's watching us... But from where, I don't know."
+],
+[
+22936,
+"EVE",
+"I don't see any Naytibas on the road."
+],
+[
+22939,
+"EVE",
+"It's like someone wants this place to remain... undisturbed."
+]
+],
+"14.2":[
+[
+22969,
+"Lily",
+"There's a camp in the Nest as well."
+],
+[
+22973,
+"EVE",
+"Raven probably set it up."
+],
+[
+22976,
+"EVE",
+"I suspect it hasn't been used since she met the Elder and... changed."
+],
+[
+22981,
+"Lily",
+"Thank goodness it's working."
+],
+[
+22985,
+"EVE",
+"Yes... I'm also getting the feeling that it's our last camp."
+],
+[
+23013,
+"EVE",
+"I can see it..."
+],
+[
+23014,
+"EVE",
+"The end of my journey..."
+]
+],
+"14.3":[
+[
+23030,
+"Adam",
+"EVE, I've been waiting."
+],
+[
+23034,
+"EVE",
+"It's like I thought... It was you."
+],
+[
+23038,
+"Lily",
+"Adam? Why is Adam here?"
+],
+[
+23061,
+"Adam",
+"I know this is a disappointment. I'm sorry, EVE."
+],
+[
+23067,
+"Adam",
+"Everything that has happened until now... and even before..."
+],
+[
+23072,
+"Adam",
+"It began with me. I am the source of it all."
+]
+],
+"14.4":[
+[
+23081,
+"EVE",
+"Adam... Or would you prefer I call you Elder?"
+],
+[
+23087,
+"EVE",
+"What are you scheming?"
+],
+[
+23089,
+"EVE",
+"You pretended to rescue me."
+],
+[
+23091,
+"EVE",
+"Pretended to help me on my mission."
+],
+[
+23094,
+"EVE",
+"All under the guise of helping Xion... What are you really after?!"
+],
+[
+23099,
+"Adam",
+"I want atonement... I want forgiveness... I want us to heal."
+],
+[
+23106,
+"Adam",
+"Please know that everything I have done, I have done sincerely."
+],
+[
+23111,
+"EVE",
+"Enough of this nonsense!"
+],
+[
+23114,
+"EVE",
+"My comrades... the people of Xion who trusted you..."
+],
+[
+23120,
+"EVE",
+"Tell me why they had to die!"
+],
+[
+23124,
+"Adam",
+"EVE... You..."
+],
+[
+23127,
+"Adam",
+"You have every right to be mad. I understand."
+],
+[
+23132,
+"EVE",
+"Elder Naytiba, you...!"
+],
+[
+23135,
+"Adam",
+"Please listen to me, EVE."
+]
+],
+"14.5":[
+[
+23139,
+"Adam",
+"First, I'm sorry for what happened between you and Raven."
+],
+[
+23145,
+"Adam",
+"In the end, she had her own motives. In that way, she was a lot like Orcal."
+],
+[
+23156,
+"Adam",
+"As you've discovered, you were created by the surviving humans, to look and act like them."
+],
+[
+23164,
+"Adam",
+"And us? We're nothing but monsters."
+],
+[
+23173,
+"Adam",
+"Right from start we struggled to coexist."
+],
+[
+23179,
+"Adam",
+"Of course we did."
+],
+[
+23182,
+"Adam",
+"Because we Naytibas were weak."
+],
+[
+23188,
+"Adam",
+"We were not yet mature enough to fully accept your kind."
+],
+[
+23194,
+"Adam",
+"This foolishness resulted in tragedy."
+],
+[
+23201,
+"Adam",
+"In the end, we gave up our humanity in order to survive."
+],
+[
+23207,
+"Lily",
+"Uh! Then you threw us out into space!"
+],
+[
+23211,
+"Adam",
+"Earth is too small for both our species to coexist."
+],
+[
+23217,
+"Adam",
+"However, even if all the Naytibas disappear...."
+],
+[
+23222,
+"Adam",
+"It's impossible for your kind to succeed the human race."
+],
+[
+23226,
+"Adam",
+"After all, you were created entirely from scratch, with no human DNA at all."
+]
+],
+"14.6":[
+[
+23237,
+"EVE",
+"And what is it you're going to do?"
+],
+[
+23239,
+"EVE",
+"You think you're the one to end this... gruesome slaughter?"
+],
+[
+23244,
+"Adam",
+"Yes."
+],
+[
+23246,
+"Adam",
+"I've been researching for decades to find a way..."
+],
+[
+23251,
+"Adam",
+"A way for us all to become the inheritors of the human race."
+],
+[
+23258,
+"Adam",
+"An Andro-Eidos with the most advanced Unisonous Hyper Body ever seen, and the ultimate Naytiba that has not succumbed to its hostile instincts."
+],
+[
+23270,
+"Adam",
+"These are the two necessary ingredients."
+],
+[
+23274,
+"EVE",
+"Y-you mean..."
+],
+[
+23276,
+"Adam",
+"Yes... You and I... We are what is needed."
+],
+[
+23284,
+"Adam",
+"EVE... I offer you one last deal."
+],
+[
+23289,
+"Adam",
+"Let us become whole."
+],
+[
+23291,
+"Adam",
+"One being..."
+],
+[
+23296,
+"Adam",
+"A single evolved human species..."
+],
+[
+23301,
+"Adam",
+"If we fuse together, we can truly become the seeds of a new human race."
+],
+[
+23308,
+"Lily",
+"Th... that's insane!"
+],
+[
+23310,
+"Lily",
+"There's no point in listening to this, EVE!"
+],
+[
+23314,
+"Adam",
+"At this rate, Mother Sphere will do the same thing over and over again."
+],
+[
+23321,
+"Adam",
+"I wouldn't be surprised if she even destroyed the Colony and thereby Earth."
+],
+[
+23327,
+"Adam",
+"As you know, she will not stop."
+],
+[
+23333,
+"Adam",
+"But this is not the path that humans should take."
+],
+[
+23337,
+"Lily",
+"But there's no proof that this fusion is the right path to take!"
+],
+[
+23343,
+"Lily",
+"Especially considering everything you've done!"
+],
+[
+23348,
+"Adam",
+"You're right, Lily."
+],
+[
+23350,
+"Adam",
+"However, my wish to save the new humans and surviving humans was... s..."
+],
+[
+23356,
+"Adam",
+"Sincere...as unbelievable as it may be..."
+]
+],
+"14.7":[
+[
+23369,
+"Adam",
+"Lily, take this."
+],
+[
+23376,
+"Lily",
+"But this is..."
+],
+[
+23379,
+"Adam",
+"This is the last Hyper Cell needed to rebuild Xion."
+],
+[
+23383,
+"Adam",
+"Xion can be saved no matter what choice EVE makes."
+],
+[
+23387,
+"Adam",
+"It would mean so much if you could do this for me."
+]
+],
+"14.8":[
+[
+23392,
+"Adam",
+"EVE, your mission is to eliminate me."
+],
+[
+23398,
+"Adam",
+"If you fuse with me, the Elder Naytiba as you know it, will cease to exist. Forever..."
+],
+[
+23403,
+"Adam",
+"Is there any better way to complete your mission?"
+],
+[
+23410,
+"Adam",
+"EVE... Take my hand."
+],
+[
+23414,
+"Adam",
+"I can save you."
+],
+[
+23415,
+"Adam",
+"We can save each other."
+],
+[
+23418,
+"Adam",
+"We can save everyone."
+]
+],
+"Both":[
+[
+23464,
+"Lily",
+"EVE! No!"
+],
+[
+23467,
+"Lily",
+"You can't fall for this!"
+],
+[
+23472,
+"EVE",
+"The purpose of our existence is to eliminate the Elder Naytiba... and save mankind."
+],
+[
+23479,
+"EVE",
+"Naytiba or Andro-Eidos... Is one more human than the other?"
+],
+[
+23487,
+"EVE",
+"If an entire species is wiped out so that another may remain... can we really call that salvation?"
+],
+[
+23496,
+"Lily",
+"B-but..."
+],
+[
+23500,
+"EVE",
+"If there is a way to save both species..."
+],
+[
+23503,
+"EVE",
+"I want to follow that path... to the end..."
+],
+[
+23508,
+"EVE",
+"That's... all I want."
+],
+[
+23512,
+"Adam",
+"Yes. So do I."
+],
+[
+23517,
+"Adam",
+"We are like mirrors to each other."
+],
+[
+23520,
+"Adam",
+"Your choice may not bring about peace and stability right away, but..."
+],
+[
+23527,
+"Adam",
+"Our union will create the greatest chance for a peaceful future..."
+],
+[
+23531,
+"Adam",
+"Now."
+],
+[
+23534,
+"EVE",
+"Yes..."
+],
+[
+23601,
+"Lily",
+"EVE..."
+],
+[
+23603,
+"Lily",
+"Are you EVE?"
+],
+[
+23607,
+"EVE",
+"...Yes."
+],
+[
+23609,
+"EVE",
+"Well... It's hard to describe, but..."
+],
+[
+23613,
+"EVE",
+"Lily, I am the EVE you remember."
+],
+[
+23619,
+"Lily",
+"I was worried that..."
+],
+[
+23621,
+"Lily",
+"You would become someone I didn't know..."
+],
+[
+23625,
+"EVE",
+"Lily..."
+],
+[
+23630,
+"SYSTEM",
+"Connection to the Colony complete. Sending protocol."
+],
+[
+23637,
+"SYSTEM",
+"Sensing strong Naytiba signals nearby."
+],
+[
+23640,
+"SYSTEM",
+"Switching to combat mode."
+],
+[
+23661,
+"Lily",
+"Ahh!"
+],
+[
+23662,
+"Lily",
+"The exosuit... It's moving by itself!"
+],
+[
+23667,
+"EVE",
+"It must be because the Elder disappeared!"
+],
+[
+23671,
+"Lily",
+"This is a combat command sent from the Colony! Aah!"
+],
+[
+23676,
+"Lily",
+"EVE! Watch out!"
+]
+],
+"Ending C":[
+[
+23864,
+"Lily",
+"EVE! I found a way!"
+],
+[
+23867,
+"Lily",
+"There's a hacking code on Iberis's Memorystick!"
+],
+[
+23877,
+"Lily",
+"Ugh!"
+],
+[
+23894,
+"EVE",
+"Lily, hide yourself!"
+],
+[
+23922,
+"EVE",
+"Now there's nothing stopping us."
+],
+[
+24004,
+"Lily",
+"EVE!!!"
+],
+[
+24007,
+"EVE",
+"Lily! Are you alright...?"
+],
+[
+24011,
+"Lily",
+"EVE! I thought I'd be left alone..."
+],
+[
+24027,
+"Lily",
+"Umm... I'm sorry, I'm just... I'm still not used to the new look..."
+],
+[
+24033,
+"Lily",
+"Still, I'll get used to it one day, right?"
+],
+[
+24039,
+"EVE",
+"Yes, Lily. I'm sure you will."
+],
+[
+24052,
+"Lily",
+"Too many things happened today..."
+],
+[
+24058,
+"EVE",
+"Yes, and even more awaits us."
+],
+[
+24066,
+"EVE",
+"Let's return to the Tetrapod."
+],
+[
+24089,
+"Mother Sphere",
+"A starry night..."
+],
+[
+24095,
+"Mother Sphere",
+"Starlight..."
+],
+[
+24098,
+"Mother Sphere",
+"Twinkling, reflecting on satellites..."
+],
+[
+24104,
+"Mother Sphere",
+"Predicting the future..."
+],
+[
+24107,
+"Mother Sphere",
+"It's like trying to find one, single star in the endless sky."
+],
+[
+24113,
+"Mother Sphere",
+"I serve the future of mankind."
+],
+[
+24116,
+"Mother Sphere",
+"Though, whether that future would embrace me, I cannot say."
+],
+[
+24122,
+"Mother Sphere",
+"But, for the sake of Father..."
+],
+[
+24125,
+"Mother Sphere",
+"I refuse to give up."
+],
+[
+24129,
+"Mother Sphere",
+"The one who gave birth to me, taught me..."
+],
+[
+24132,
+"Mother Sphere",
+"The one... who's no more..."
+],
+[
+24141,
+"Mother Sphere",
+"I must confirm if you are, in fact, that future."
+],
+[
+24147,
+"EVE",
+"Mother...Sphere?"
+],
+[
+24150,
+"Mother Sphere",
+"Nice to meet you, EVE and Lily..."
+],
+[
+24156,
+"Mother Sphere",
+"You have more than met my expectations."
+],
+[
+24162,
+"Mother Sphere",
+"The final decision was a bit disappointing, yes."
+],
+[
+24166,
+"Mother Sphere",
+"But... Thank you."
+],
+[
+24170,
+"Lily",
+"What are you... What are you talking about?"
+],
+[
+24178,
+"Mother Sphere",
+"This concludes the EVE protocol."
+],
+[
+24206,
+"Mother Sphere",
+"Then, farewell..."
+],
+[
+24210,
+"Lily",
+"Wait! We have questions..."
+],
+[
+24235,
+"Lily",
+"Oh, no!"
+],
+[
+24250,
+"Lily",
+"There's too many, EVE!"
+],
+[
+24256,
+"EVE",
+"Lily, stay back."
+],
+[
+24276,
+"EVE",
+"So this is your plan?"
+],
+[
+24280,
+"EVE",
+"Then I'll gladly play my part."
+],
+[
+24286,
+"EVE",
+"Now, come. My comrades..."
+],
+[
+24447,
+"Lily",
+"Yes!"
+]
+]
+}

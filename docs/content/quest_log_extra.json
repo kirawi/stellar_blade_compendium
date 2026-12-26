@@ -1,0 +1,1098 @@
+{
+ "the-scavengers-story": [
+  [
+   "o",
+   "Kaya requested help with locating her lost bike in the Scrap Plains of the Wasteland. First, travel to the Scrap Plains."
+  ],
+  [
+   "o",
+   "Arrived at the location Kaya provided. Find Kaya’s motorcycle."
+  ],
+  [
+   "o",
+   "It seems recovering the motorcycle will be unlikely. Check the trunk."
+  ],
+  [
+   "o",
+   "Couldn’t salvage the motorcycle, but retrieved the trunk. Deliver it to Kaya."
+  ],
+  [
+   "t",
+   "While investigating the markets in Xion, EVE gets a chance to talk with Kaya, a Scavenger who runs Sisters’ Junk. Xion is always lacking in resources, and so most merchants aren’t very cooperative with EVE, but Kaya is an exception—mostly because she wants something from her."
+  ],
+  [
+   "t",
+   "Kaya asks EVE to find her lost motorcycle and trunk, and in exchange promises full cooperation. EVE accepts the offer and sets out for the Wasteland."
+  ],
+  [
+   "t",
+   "EVE locates the motorcycle in the Scrap Plains, but discovers that it is badly damaged and can’t be salvaged. However, she manages to find the trunk that was left nearby."
+  ],
+  [
+   "t",
+   "Kaya is surprised and grateful that EVE took the offer so readily, and so begins the partnership between Sisters’ Junk and the Angel."
+  ]
+ ],
+ "looking-at-you": [
+  [
+   "o",
+   "Enya’s injury is beyond what Xion’s technology and equipment can handle. Talk to Lily at the Safehouse and find a way to help Enya."
+  ],
+  [
+   "o",
+   "Lily was opposed at first, but finally agreed to help Enya. Collect the necessary parts from the list."
+  ],
+  [
+   "o",
+   "Collected all of the parts. Take the items to Lily."
+  ],
+  [
+   "t",
+   "The sound of a song with an unknown source. EVE was drawn to the melody and moved toward a closed, unlit pub. There she met Enya, the one who was singing the song. Even at first glance, Enya looked to be in poor condition. The only thing she was able to do was hum a song, as she had been doing."
+  ],
+  [
+   "t",
+   "Then, a Sentinel appeared from behind. His name was Su, and he was the one in charge of guarding the Memory Tower and the plaza. After a brief commotion, Su revealed why he had no choice but to react in such a way. There was nothing that could be done for Enya in Xion."
+  ],
+  [
+   "t",
+   "EVE mentioned she might be able to help. EVE asked Lily for advice and successfully collected the parts needed for the restoration from Xion’s market and the Wasteland."
+  ],
+  [
+   "t",
+   "With Lily’s help, Enya recovered, albeit incompletely. Although Enya wasn’t able to repay EVE directly, she offered all she had left: The song that she was singing beforehand. Enya thanked EVE and told her that she would sing for her."
+  ]
+ ],
+ "keeping-secrets": [
+  [
+   "o",
+   "Enya became depressed after hearing that Su is cheating on her. Meet with Sentinel Bo in Xion, and interrogate him about what he told Enya."
+  ],
+  [
+   "o",
+   "Su is missing, and a woman is linked to his disappearance. Discover the identity of the woman who met with Su."
+  ],
+  [
+   "o",
+   "Retrieved information that said Su left for the area near the Solar Tower in the Wasteland. First, go to the Solar Tower to learn more about his whereabouts."
+  ],
+  [
+   "o",
+   "Looks like Su did a lot of things in this region. Investigate the traces that he left behind and find clues about where he went."
+  ],
+  [
+   "o",
+   "It seems that Su escaped from a surprise ambush while he was searching the target area. Track and locate him."
+  ],
+  [
+   "o",
+   "Found Su’s hideout. Talk to him and find out what happened."
+  ],
+  [
+   "o",
+   "Su is safe. Tell Enya everything that’s happened so far."
+  ],
+  [
+   "t",
+   "Suddenly, Enya’s singing stopped. EVE went to look for Enya at The Last Gulp and asked her what was going on. Enya, depressed, began to tell her what happened. Enya said that Su had stopped coming to The Last Gulp… She heard that he was supposedly dating another woman. EVE said she would investigate whether the rumor is true."
+  ],
+  [
+   "t",
+   "Sentinel Bo, the source of the rumor, was surprised by EVE’s visit, but claimed there were more pressing matters, as Su had disappeared and missed work for several days. EVE tried to find out about the woman Su had met, believing that the two incidents were related."
+  ],
+  [
+   "t",
+   "After investigating, EVE found out that the woman who Su met was Kaya, the merchant from the market, and that he wasn’t cheating. He was just looking for information."
+  ],
+  [
+   "t",
+   "Kaya told EVE that Su had gone to the Wasteland’s Solar Tower to find a lower-body exoskeleton part. EVE went there to investigate and found traces of Su. Following his traces, EVE found an injured Su, who had found the parts, but was stuck in a hideout due to his heavy injuries."
+  ],
+  [
+   "t",
+   "Thanks to EVE, Su was rescued. After he returned to Enya with EVE, Su told her everything about what he had done. Enya slapped him on the cheek, hugged him, and started crying. It was a huge ordeal, but at least it had a happy ending."
+  ]
+ ],
+ "plan-to-clean-the-earth": [
+  [
+   "o",
+   "Received a strange distress signal. It seems like Adam knows something about it, and he has provided the location of the signal. Travel to the Scrap Yard in the Wasteland to check the signal’s source."
+  ],
+  [
+   "o",
+   "Due to an accident, D1G-g2r is stuck under a claw crane. Give \"humanitarian aid\" to the poor drone by controlling the Ticker, Buzzer, and Clunker at the Scrap Yard in the Wasteland."
+  ],
+  [
+   "o",
+   "Succeeded in resetting the claw crane. Check on D1G-g2r."
+  ],
+  [
+   "t",
+   "EVE, while passing through the Wasteland, receives an unidentified distress signal. Although EVE is nervous for a moment due to the signal intruding on the Airborne Squad’s communication channel, Adam realizes the source of the signal. He says it might be something “fun,” so it wouldn’t be a bad idea to follow the signal."
+  ],
+  [
+   "t",
+   "EVE enters a bizarre Scrap Yard in the Wasteland, where pieces of junk are piled up at a massive scale. At the heart of the pile, EVE finds D1G-g2r."
+  ],
+  [
+   "t",
+   "D1G-g2r very politely asks for help, as there is a problem with the claw crane and now it is stuck under heaps of trash. EVE succeeds in resetting the crane at the landfill, as per its request."
+  ],
+  [
+   "t",
+   "D1G-g2r, now free, profusely thanks EVE and says it hopes to build a constructive relationship moving forward."
+  ]
+ ],
+ "angel-of-death": [
+  [
+   "o",
+   "Some Scavenger said that looters kidnapped his sister and is asking for help. Pursue those disgusting criminals!"
+  ],
+  [
+   "t",
+   "EVE discovered a person who was distraught, saying that his younger sister had been kidnapped by looters. However, he was actually with the looters and tried to kill EVE."
+  ],
+  [
+   "t",
+   "These looters, angry at their miserable lives, were jealous of the Angels’, whose existence seemed so special. EVE escaped with Adam’s help, but it didn’t change the fact that not everyone who lived in Xion believed the same thing."
+  ]
+ ],
+ "the-words-of-mother-sphere": [
+  [
+   "o",
+   "Francis asked you to retrieve his brother’s precious Book of Faith. Head to Eidos 7’s Silent Street first."
+  ],
+  [
+   "o",
+   "Arrived at the Silent Street. Enter the library in the area nearby."
+  ],
+  [
+   "o",
+   "Discovered a collapsed and ruined library. Look for the Book of Faith here. It’s an item with a golden circle engraved on the cover."
+  ],
+  [
+   "o",
+   "Found the Book of Faith with the golden circle. Deliver the brother’s belongings to Francis."
+  ],
+  [
+   "t",
+   "Francis is a very devout person who prayed for the Mother’s blessing and asked EVE to help with a special request. He wanted to retrieve the Book of Faith, a memento of his brother who wasn’t able to leave Eidos 7."
+  ],
+  [
+   "t",
+   "Francis’s older brother worked as a librarian in Eidos 7, and Francis told EVE that the Book of Faith could be found in the library. It would be easy to find, as it is a unique book with a golden circle engraved on the cover. EVE returned to Eidos 7 and found the book in the library."
+  ],
+  [
+   "t",
+   "However, the verses praising Mother Sphere had been erased and replaced with verses about being deceived. EVE was suspicious, as Francis said his brother was an honest follower. When Francis got the Book of Faith, he said his brother would never be so distrustful and asked EVE to forget about it… Only Mother Sphere would know the truth."
+  ]
+ ],
+ "oblivion": [
+  [
+   "o",
+   "Some child delivered an anonymous letter. We have no idea what’s going on, but we should look into it. Head to Eidos 7’s Flooded Commercial Sector first."
+  ],
+  [
+   "o",
+   "This place is submerged, so we can’t search properly. Use the information from the letter to drain the water in the Flooded Commercial Sector."
+  ],
+  [
+   "o",
+   "The water level in the plaza has dropped substantially. Look for Warehouse 77."
+  ],
+  [
+   "o",
+   "Some traces indicate there was a cover-up to hide the dead bodies. There’s nothing more to do here. Head back to Xion."
+  ],
+  [
+   "t",
+   "EVE met a young child in Xion, who handed her a letter and told her it was from some man. The letter told her how to control the drainage device in Eidos 7’s Flooded Commercial Sector, and the truth that was hidden underwater."
+  ],
+  [
+   "t",
+   "EVE visited Eidos 7 again, drained the water in the Flooded Commercial Sector, and found a place called “Warehouse 77.” The foreboding place was full of dead bodies. Based on their wounds, EVE realized they’d been killed by humans, or rather professional combat forces."
+  ],
+  [
+   "t",
+   "The situation was suspicious, but as there was nothing left to be found, EVE returned to Xion. The polite child returned and handed her an item, saying once more that it was a gift from some man. EVE didn’t know who the man was, but it was clear that he told her this information for a specific reason."
+  ]
+ ],
+ "taboo": [
+  [
+   "o",
+   "Luther wants the forbidden information in order to investigate the existence of organic humanity. Head to the Eidos 7 Hall of Records first."
+  ],
+  [
+   "o",
+   "Only simple tasks, such as connecting to the Information Terminal, are possible from the system at the entrance. Try connecting at the entrance of the Hall of Records."
+  ],
+  [
+   "o",
+   "Access was denied with an ominous warning. Report this finding to Luther."
+  ],
+  [
+   "t",
+   "Luther is a historical researcher, particularly interested in the existence of organic civilizations. Information on these organic humans, however, is hard to come by. It was as if they were purposefully erased."
+  ],
+  [
+   "t",
+   "Luther knew that EVE had previously entered the Hall of Records in Eidos 7. It was possible that relevant data remained there, so Luther asked her to retrieve information on this fascinating subject."
+  ],
+  [
+   "t",
+   "After EVE accessed the Information Terminal at the entrance of Eidos 7, she received a warning about attempting to access forbidden records. Upon hearing this, Luther was ecstatic. He claims the truth will be revealed and that history cannot be buried in darkness. We’ll have to see if he’s right about that."
+  ]
+ ],
+ "reboot": [
+  [
+   "o",
+   "The Wasteland’s power supply is unstable. Go to the Solar Tower in the Wasteland to fix it."
+  ],
+  [
+   "o",
+   "According to Adam, there’s a high probability that there is a problem with the Solar Tower’s Energy Link. Find a clue to help fix it."
+  ],
+  [
+   "o",
+   "S2RV1C2-001 said that there is a problem with the Solar Tower’s cover and that an administrator needs to check it. Investigate the Solar Tower and check to see if anything can be done about the problem."
+  ],
+  [
+   "o",
+   "S2RV1C2-017, who was stuck under a pile of materials, has been extracted. Restart the Solar Tower now that the problem has been resolved."
+  ],
+  [
+   "o",
+   "Operated the control panel. Speak with S2RV1C2-001 to see if the problem has been fixed."
+  ],
+  [
+   "t",
+   "The Wasteland’s power supply was unstable and the camp was not functioning properly. Adam said the cause of the problem was the Solar Tower, and so they began to investigate the facility."
+  ],
+  [
+   "t",
+   "A Service Drone, S2RV1C2-001, was found at the Solar Tower. The drone, which lacked language skills, told them about the problems around the Solar Tower and requested their help to solve them. Though it was difficult to understand the drone, it was clear that the cause of the problem was the Solar Tower cover."
+  ],
+  [
+   "t",
+   "EVE investigated the Solar Tower and saved S2RV1C2-017, a drone tasked with the repair of the cover. The facility was then reactivated, resulting in a stable power supply. Now, the Service Drones at the tower can resume their jobs in silence, with no one to tell them otherwise."
+  ]
+ ],
+ "reboot-2": [
+  [
+   "o",
+   "The Great Desert’s power supply is unstable. Locate a Sentinel stationed in the Great Desert and ask for help."
+  ],
+  [
+   "o",
+   "Heard about Mu and his comrades’ failed mission. Find the lost Service Drones in the vicinity of the Solar Tower in the Great Desert and see if they can be restarted."
+  ],
+  [
+   "o",
+   "Restored all Service Drones and sent them to the Solar Tower. Use the control panel to restart the Solar Tower."
+  ],
+  [
+   "o",
+   "The Solar Tower is functioning, and the sandstorm cleared up. Head back to Mu and discuss the situation."
+  ],
+  [
+   "t",
+   "EVE discovers Mu, a Sentinel, who was leading his squad through the Great Desert. He, along with his squadmates, was tasked with dealing with the Sand Storm of the Great Desert, but had failed."
+  ],
+  [
+   "t",
+   "His squad had discovered that restarting the Solar Tower would reboot the terraforming system back to normal. However, in the process of transporting the Service Drones, his subordinates all died, leaving him as the only survivor. As such, he asked EVE to complete his mission."
+  ],
+  [
+   "t",
+   "EVE then found and restarted all the Service Drones, successfully restoring the Solar Tower. The sandstorm ceased immediately. She went back to Mu to tell him the good news, but discovered that he had passed away. With his wish fulfilled, Mu would surely be smiling down from above."
+  ]
+ ],
+ "first-customer": [
+  [
+   "o",
+   "Retrieve the items that Kasim needs at the Junkyard in the Wasteland."
+  ],
+  [
+   "o",
+   "Return to Xion and deliver the items to Kasim."
+  ],
+  [
+   "t",
+   "While walking through Xion, EVE bumps into a large man standing in the middle of the street, who mumbles something about her looking “dull” and stumbles off into a shop called Gwen Hair Salon."
+  ],
+  [
+   "t",
+   "Eve follows him in and gets him to talk, and he apologizes. His name is Kasim, and he runs a hair salon in Xion. He explains that he only said it because he thought her potential was being wasted. After listening to Kasim’s explanation, EVE is interested in getting her hair done, which he says can make her feel better and more confident."
+  ],
+  [
+   "t",
+   "However, he can’t do it at the moment because his tools have been stolen. EVE retrieves the salon supplies for him and becomes the first customer of the reopened salon."
+  ]
+ ],
+ "stolen-treasure": [
+  [
+   "o",
+   "Find someone who knows Arin’s whereabouts at the Scrap Market in Xion."
+  ],
+  [
+   "o",
+   "Arin has gone to the Villa in the Wasteland. Follow her trail."
+  ],
+  [
+   "o",
+   "The target is not here. Search both the inside and outside of the Villa to find traces of the target."
+  ],
+  [
+   "o",
+   "Arin headed to the Container Yard to bury the Gilt-bronze Standing Buddha. Find her."
+  ],
+  [
+   "o",
+   "Tell Lyle about everything that happened."
+  ],
+  [
+   "t",
+   "Lyle runs a store in Xion, and he is heartbroken by the fact that the Gilt-bronze Standing Buddha, which he considers to be the guardian angel of the store, is missing. He is convinced that his daughter Arin stole it and means to sell it, and suggests that EVE ask the other Scavengers at the marketplace about the Buddha."
+  ],
+  [
+   "t",
+   "Kaya provides information on Arin’s whereabouts, but the story is a little different from Lyle’s version. Apparently, the two used to have a great relationship, but Lyle started acting strange recently, causing a rift between them. Arin suspected that the Gilt-bronze Standing Buddha was the reason behind the change in his personality, which was why she was looking for a place to get rid of it."
+  ],
+  [
+   "t",
+   "Kaya told Arin about a Villa located at the edge of the Scrap Plains in the Wasteland. However, neither Arin nor the Gilt-bronze Standing Buddha are in the building. EVE investigates the Villa and finds records left by Arin and gathers information from a service drone. It turns out that Arin went to the nearby Container Yard to bury it."
+  ],
+  [
+   "t",
+   "When EVE gets to the Container Yard, she hears Arin screaming for help at the cliff. EVE takes down the Naytibas and succeeds in saving the girl."
+  ],
+  [
+   "t",
+   "EVE returns to Lyle with Arin. After hearing that Arin almost died, Lyle is hit with a sense of deep regret, and he decides to listen to his daughter and recover his relationship with the neighboring merchants. He hands over the Gilt-bronze Standing Buddha to EVE and asks her to dispose of it for him."
+  ]
+ ],
+ "urgent-information": [
+  [
+   "o",
+   "The Sentinels tasked with surveilling a mutant Naytiba have gone missing. Head to the Oil Storage Facility, the location of their last mission."
+  ],
+  [
+   "o",
+   "The Sentinels are nowhere to be seen. Start searching for their whereabouts."
+  ],
+  [
+   "o",
+   "An enormous Naytiba has launched an ambush during the investigation. Defeat Gigas."
+  ],
+  [
+   "o",
+   "The whole story has been revealed. Return the Comrades’ Memorysticks to Sentinel Hugh and tell him what happened."
+  ],
+  [
+   "t",
+   "Hugh, a Sentinel, wants a favor from EVE."
+  ],
+  [
+   "t",
+   "Sentinels aren’t phased by seeing new Naytibas or mutated Naytibas; it’s just part of everyday life for them. However, when a new type that seems especially dangerous emerges, they form a surveillance team to observe it. The recently spotted type with weaponized neck and shoulders is one of such Naytibas."
+  ],
+  [
+   "t",
+   "Hugh says he has lost contact with the surveillance team that formed to observe the anomalous Naytiba. He wants EVE to locate them to ensure their safety, since the Sentinels can’t afford to dispatch an investigation squad at the moment."
+  ],
+  [
+   "t",
+   "EVE follows the directions provided by Hugh to the surrounding areas of the Oil Storage Facility in the Wasteland, where she finds Sentinel corpses. It seems they all died in an instant."
+  ],
+  [
+   "t",
+   "Just then, Gigas appears to attack EVE, which takes her by surprise. Though imperfect, this Gigas had no trouble wiping out multiple Sentinels at once."
+  ],
+  [
+   "t",
+   "EVE takes down Gigas and retrieves the Memorysticks for Hugh. Hugh is upset, but in the end accepts that the Sentinels will never come back, and goes to report the incident to his boss. Sentinels, after all, are no strangers to death."
+  ]
+ ],
+ "life-of-the-scavengers": [
+  [
+   "o",
+   "It seems Tommy headed to a place called the Forbidden Area in the Wasteland and never came back. Go there and try to find him."
+  ],
+  [
+   "o",
+   "Brute has emerged from the darkness of the Forbidden Area. Defeat him."
+  ],
+  [
+   "o",
+   "The battle has ended. Retrieve Scavenger Tommy’s Memorystick."
+  ],
+  [
+   "o",
+   "Return to Xion and deliver the Memorystick to Cyrus."
+  ],
+  [
+   "t",
+   "Cyrus is standing near the entrance of The Last Gulp, where the melodies of the songs help him relax."
+  ],
+  [
+   "t",
+   "When asked, he tells a story about his partner who went to the Forbidden Area for a job and never returned. It is a treacherous place where a Naytiba’s roar can be heard echoing from the depths."
+  ],
+  [
+   "t",
+   "EVE descends into the underground hollow of the Wasteland and fights a fierce battle with the Naytiba lurking in the shadows."
+  ],
+  [
+   "t",
+   "EVE defeats the Naytiba and retrieves Tommy’s Memorystick, as well as his will recorded in his memory before his death. She gives it to Cyrus, who cries and wonders if money can have any value when Tommy is dead. Then, he says he will return to the market and carry out his friend’s will."
+  ],
+  [
+   "t",
+   "Many Scavengers go on journeys from which they never return. The extreme dangers that come with great rewards are nothing but an accepted part of their daily lives."
+  ]
+ ],
+ "incarceration": [
+  [
+   "o",
+   "Jonny says he was attacked by a Naytiba when he went out to the Wasteland on Orcal’s mission for him. Go was accompanying Jonny, but his whereabouts are still unknown. Go find him."
+  ],
+  [
+   "o",
+   "The Sentinel is dead. Go break the news to Jonny."
+  ],
+  [
+   "t",
+   "Near the cliffs leading to Altess Levoire, EVE defeats a group of Naytibas and hears strange noises nearby, then opens the locked container."
+  ],
+  [
+   "t",
+   "Inside is an engineer named Jonny. He says he came to repair the facility on the Prophet’s order. Although he is safe now, Sentinel Go, who came with him, is nowhere to be found. Jonny asks EVE to look for him."
+  ],
+  [
+   "t",
+   "EVE finds Go in the water of the Plant, the giant facility nearby. She retrieves his memory and returns to Jonny."
+  ],
+  [
+   "t",
+   "Although he had to suffer a heavy sacrifice, Jonny accomplished his mission. He says he will return to Xion and honor the memory of the Sentinel who saved his life."
+  ]
+ ],
+ "an-unknown-present": [
+  [
+   "o",
+   "A Sentinel called Inn asked you to follow him. He might be a bit strange, but follow along for now."
+  ],
+  [
+   "o",
+   "Inn is waiting in the corner of the Scrap Market. Ask him what he’s thinking."
+  ],
+  [
+   "t",
+   "Inn calls out to EVE in a Xion alley."
+  ],
+  [
+   "t",
+   "He tells EVE to follow him without asking any questions, and then conceals himself. He waits at the entrance of the Scrap Market for EVE and urges her again to follow him."
+  ],
+  [
+   "t",
+   "EVE encounters Inn waiting for her at the closed path in a corner of the Scrap Market. He hands over a device and says someone asked him to give it to EVE—he is casual, contrary to his behavior until then. The device is locked with a passcode, so it’s impossible to see what’s inside at the time."
+  ],
+  [
+   "t",
+   "Inn says he’s only a messenger and wishes EVE luck before leaving."
+  ]
+ ],
+ "missing-wife": [
+  [
+   "t",
+   "My wife Donna is missing. Someone saw her heading out to the Wasteland, but that only makes me nervous."
+  ],
+  [
+   "t",
+   "My wife always hated leaving Xion."
+  ],
+  [
+   "t",
+   "Why would she think to leave now? It just feels…so ominous."
+  ],
+  [
+   "t",
+   "Please help me find my wife. She can’t have gone very far."
+  ],
+  [
+   "t",
+   "The client’s wife, found at the border of the Wasteland, was nothing more than a cold corpse."
+  ],
+  [
+   "t",
+   "Next to her body was the body of another woman. The client seems to be responsible for the death of both of these women."
+  ]
+ ],
+ "valuable-cargo": [
+  [
+   "t",
+   "I left my cargo behind in the middle of the Scrap Plains in the Wasteland, because of a damn Naytiba."
+  ],
+  [
+   "t",
+   "I still can’t move my left leg, so I’m putting out a request for someone to get it back for me."
+  ],
+  [
+   "t",
+   "The cargo contains parts that are needed to maintain and repair the Cradle."
+  ],
+  [
+   "t",
+   "It can be found in the Oil Storage Facility in the Scrap Plains."
+  ],
+  [
+   "t",
+   "I successfully retrieved the cargo the client left behind in the Wasteland, but the cargo was empty."
+  ],
+  [
+   "t",
+   "Someone must have stolen it."
+  ]
+ ],
+ "source-of-the-nightmare": [
+  [
+   "t",
+   "Roxanne told me that sometimes Angels come to fulfill requests. I hope an Angel comes to help me."
+  ],
+  [
+   "t",
+   "I’ve been having nightmares every night since the operation in Matrix 11. Whenever I close my eyes, I can see the Skulls crushing Jerome’s head and tearing Natasha to pieces."
+  ],
+  [
+   "t",
+   "The only way to get rid of a nightmare is to get rid of the source."
+  ],
+  [
+   "t",
+   "Dear Angel, can you deal with the Skulls roaming around Matrix 11?"
+  ],
+  [
+   "t",
+   "I think 10 should be enough to end my nightmares."
+  ],
+  [
+   "t",
+   "The client said they suffer from nightmares every night."
+  ],
+  [
+   "t",
+   "I wiped out Skulls roaming around Matrix 11 to remove the source of the nightmares."
+  ]
+ ],
+ "the-diarys-revenge": [
+  [
+   "t",
+   "No way! They seriously peeked into someone's private diary?!"
+  ],
+  [
+   "t",
+   "I'll never forgive those a*$%#les for reading MY secret thoughts!"
+  ],
+  [
+   "t",
+   "Stupid, boorish troglodytes! Find whoever did it and kill them!"
+  ],
+  [
+   "t",
+   "Burn their Memorystick to cinders!"
+  ],
+  [
+   "s",
+   "Refused"
+  ]
+ ],
+ "secret-request": [
+  [
+   "t",
+   "Look, you know the good stuff, right? Those little drops that twinkle all green. Shhh. Those Orcal jerks can't find out about this."
+  ],
+  [
+   "t",
+   "I know it's forbidden. But so what if, you know, while I'm overclocking my brain, it, uhh...fizzles? Or goes totally kaput? Or—oh, whatever. Anyway, why do they have to get in our way like this? We need a little bit of happiness to survive in this godforsaken wasteland, don't we?"
+  ],
+  [
+   "t",
+   "If you bring me some drops, I'll give you a crazy reward. But don't get caught. Got it?"
+  ],
+  [
+   "s",
+   "Refused"
+  ]
+ ],
+ "wheres-the-item": [
+  [
+   "t",
+   "It’s past the date that Frank promised."
+  ],
+  [
+   "t",
+   "There’s only one reason why a Scavenger who left for the Great Desert would be late: a Naytiba probably got him."
+  ],
+  [
+   "t",
+   "I need a Scavenger who can retrieve the items I asked Frank to get. I’ll give double the reward that I promised Frank."
+  ],
+  [
+   "t",
+   "Find Frank’s body in the Great Desert. His bag will probably be nearby. I don’t know if it’ll help, but Frank used a route close to the overpass that has a lot of boxes filled with explosives."
+  ],
+  [
+   "t",
+   "He said bombs were safer than Naytibas. Anyway, you should take a look around there."
+  ],
+  [
+   "t",
+   "Frank’s items that the client requested were discovered in the vicinity of an overpass in the Great Desert."
+  ],
+  [
+   "t",
+   "Frank’s Memorystick had been caught in an explosion and was badly damaged."
+  ],
+  [
+   "t",
+   "I could only retrieve the bag and deliver it to the client."
+  ]
+ ],
+ "sleeping-beauty": [
+  [
+   "t",
+   "Hello. I’ve been told that someone might pick up my request if I posted it here."
+  ],
+  [
+   "t",
+   "It’s been over three years since my beloved wife went into the Cradle. Is she still sleeping peacefully?"
+  ],
+  [
+   "t",
+   "I would like to check it out for myself, but I can’t get close to the Cradle for…reasons. You don’t need to know to do this job, right?"
+  ],
+  [
+   "t",
+   "Would you check on my wife’s condition for me? I’ll send you her name. I hope she’s doing okay…"
+  ],
+  [
+   "t",
+   "It has been three years since the client’s wife fell asleep in the Cradle."
+  ],
+  [
+   "t",
+   "The client wanted me to check if she is doing okay."
+  ],
+  [
+   "t",
+   "It was a simple request, which could be done very easily, but… Why did the client’s wife leave a message saying to run away and not look for her?"
+  ]
+ ],
+ "find-the-cat": [
+  [
+   "t",
+   "Isn’t it interesting that cats still exist in this wreckage of a world?"
+  ],
+  [
+   "t",
+   "Everyone thinks I’m lying, but I’m not! A cute cat as black as the night was wandering around Barry’s shop"
+  ],
+  [
+   "t",
+   "But it looked tired, sick, and scared."
+  ],
+  [
+   "t",
+   "I want to find that black cat and take care of it. Please help me find out where it is."
+  ],
+  [
+   "t",
+   "EVE has seen data on cats."
+  ],
+  [
+   "t",
+   "Over 300 million of them were bred on Earth in the distant past."
+  ],
+  [
+   "t",
+   "They were all thought to be extinct, which made it exciting news to hear there’s one in Xion. Near Barry’s shop, there was the black cat that the client mentioned, but it only lay there helplessly, cold to the touch."
+  ]
+ ],
+ "simple-puzzle": [
+  [
+   "t",
+   "Oh, I’m so bored! Won’t someone please play with me?"
+  ],
+  [
+   "t",
+   "What shall we play?"
+  ],
+  [
+   "t",
+   "How about this? I’ll give you an easy puzzle, and you try to solve it!"
+  ],
+  [
+   "t",
+   "If you enter the correct answer into the input device installed at the elevator leading to the Presence Chamber, I’ll give you a prize!"
+  ],
+  [
+   "t",
+   "No wild guesses, okay?"
+  ],
+  [
+   "t",
+   "4@7@8 = 285684"
+  ],
+  [
+   "t",
+   "9@3@5 = 271542"
+  ],
+  [
+   "t",
+   "6@2@7 = 121426"
+  ],
+  [
+   "t",
+   "5@6@7 = ?"
+  ],
+  [
+   "t",
+   "A client posted a puzzle out of boredom."
+  ],
+  [
+   "t",
+   "There was a hidden pattern within the puzzle, which consisted of numbers and symbols."
+  ]
+ ],
+ "missing-husband": [
+  [
+   "t",
+   "My husband is an engineer who did maintenance on the Cradle. He suddenly quit his job without saying anything."
+  ],
+  [
+   "t",
+   "There’s not much time left in his Body Cell, so I tried to be understanding, but he refused to enter the Cradle until the very end. He never told me why."
+  ],
+  [
+   "t",
+   "My husband hasn’t come home for several days. I looked everywhere but couldn’t find him. I need to find him before his Body Cell runs out."
+  ],
+  [
+   "t",
+   "He can’t have left Xion. If you know anything about my husband Matthew’s whereabouts, please leave me a message."
+  ],
+  [
+   "t",
+   "There are many missing people in Xion."
+  ],
+  [
+   "t",
+   "Many of them are found dead."
+  ],
+  [
+   "t",
+   "Just like the client’s husband, Matthew."
+  ]
+ ],
+ "wifes-medicine": [
+  [
+   "t",
+   "Yesterday my wife developed a fever, and it’s hard for her to even breathe."
+  ],
+  [
+   "t",
+   "I think she caught the sand disease from all of the contaminated sand from the Great Desert accumulating in her body. It’s an awful disease that hardens the organs if you wait too long to get treatment."
+  ],
+  [
+   "t",
+   "I need medicine to cure my wife. There’s a high chance that there’s some sand disease medicine in Matrix 11’s Survivor Sector."
+  ],
+  [
+   "t",
+   "I don’t have much, but I’ll give you what I have if you can bring me the medicine."
+  ],
+  [
+   "o",
+   "Find the sand disease medicine in Matrix 11"
+  ],
+  [
+   "t",
+   "The client’s wife caught the sand disease."
+  ],
+  [
+   "t",
+   "It is a terrible disease that hardens the organs if you don’t treat it quickly enough."
+  ],
+  [
+   "t",
+   "Luckily, I was able to find the necessary medicine in Matrix 11."
+  ]
+ ],
+ "lost-device": [
+  [
+   "t",
+   "Hello! Not too long ago, I lost a device with my precious journal in the caves on the way to the Wasteland."
+  ],
+  [
+   "t",
+   "It’s very precious to me, so I need to find it!"
+  ],
+  [
+   "t",
+   "Since it’s my diary, you can’t read it. Ever! Never ever!!!"
+  ],
+  [
+   "t",
+   "I was able to recover the client’s device, which fell into the water."
+  ],
+  [
+   "t",
+   "While I was checking the device, I got a peek into the client’s…peculiar tastes."
+  ]
+ ],
+ "looking-for-my-brother": [
+  [
+   "t",
+   "My name is Melina."
+  ],
+  [
+   "t",
+   "I’m looking for my younger brother Aaron. I have a reward for anyone who finds him."
+  ],
+  [
+   "t",
+   "He’s of average height, kinda plain-looking."
+  ],
+  [
+   "t",
+   "He’s really nice. He used to live in a small warehouse in upper Xion, hauling junk around the Scrap Plains."
+  ],
+  [
+   "t",
+   "The Sentinels say that Aaron is “under investigation,” and refuse to help find him."
+  ],
+  [
+   "t",
+   "I don’t think the Sentinels are even capable of finding him…"
+  ],
+  [
+   "t",
+   "But I’m out of options, so here I am, putting this up on the bulletin board."
+  ],
+  [
+   "t",
+   "If you see this, please help."
+  ],
+  [
+   "o",
+   "Find Aaron, who went missing in the Wasteland"
+  ],
+  [
+   "t",
+   "A man named Aaron was being chased by the Sentinels. He fled to the Wasteland and went missing."
+  ],
+  [
+   "t",
+   "His sister says he’s been framed, but the truth will never be revealed now that he is dead."
+  ]
+ ],
+ "scarlet-and-volts-situation": [
+  [
+   "t",
+   "I was certain I got on the elevator, but when I opened my eyes, I found myself stuck upside down in what looked like a junkyard. Can you imagine how I felt, my mademoiselle? It’s the first time I’ve been upside down like that since… Hmm? My memory’s a bit fuzzy. Has that really happened before? Never mind, forget I said anything—I was merely thinking out loud."
+  ],
+  [
+   "t",
+   "Anyway, as I lay there, a loud barking snapped me out of it. It was Volt, causing a scene after being caught by some box-shaped robot. I dealt with the thing in one swift strike and rescued Volt."
+  ],
+  [
+   "t",
+   "From there, things just took a weird turn. Volt and I somehow made it back to the elevator, and only then did I realize we had escaped with nothing but our lives, having lost all our important belongings."
+  ],
+  [
+   "t",
+   "I won’t bore you with the details, so I’ll cut to the chase. I’ve concluded that the box robots are suspicious. I’m sure they’re the ones who took everything we lost."
+  ],
+  [
+   "t",
+   "That said, I can’t just go around slashing every robot I see. So, I had Volt sniff out a few suspicious ones for us."
+  ],
+  [
+   "t",
+   "The first one is supposedly down in the chaotic canyon north of the Wasteland. Seek out the place, and if you find something like a hat, do bring it back. Volt will be with you to lend a hand."
+  ],
+  [
+   "o",
+   "Retrieve Rapi's hat from the drone"
+  ],
+  [
+   "t",
+   "At Scarlet’s request, I tracked down the drone that had stolen the item and, after a bit of commotion, managed to retrieve the military cap."
+  ],
+  [
+   "t",
+   "It didn’t seem particularly special, but the emblem embedded on it carried a faint sense of nostalgia."
+  ],
+  [
+   "t",
+   "For a moment, I glanced down, wondering what someone else might think if they saw the symbol of the 7th Airborne Squad engraved on my nano suit."
+  ]
+ ],
+ "scarlet-and-volts-predicament": [
+  [
+   "t",
+   "I’ve been trying to figure out how I ended up here, but I’m at a loss."
+  ],
+  [
+   "t",
+   "Truth is, I had just finished chasing and capturing Volt, and then took the elevator back to the outpost. Nothing out of the ordinary up until that point…"
+  ],
+  [
+   "t",
+   "Now I’m just hoping the elevator will take me back to the outpost again."
+  ],
+  [
+   "t",
+   "At a time like this, a drink would be just the thing I need—though this really isn’t the best time for it. If it were a better time, I’d offer my mademoiselle one as well, but alas."
+  ],
+  [
+   "t",
+   "Forgive me for rambling. The second box robot seems to be located near a cliff overlooking some strange ruins in the Wasteland. Seek out the place, and if you find a can or any other items, bring them back. Volt here will help you."
+  ],
+  [
+   "o",
+   "Retrieve the Sparkling Water Can from the drone"
+  ],
+  [
+   "t",
+   "After an unexpected confrontation with the drone that had stolen the item, I recovered the can of sparkling water."
+  ],
+  [
+   "t",
+   "It was hard to make sense of the claim that it would help you lose weight. The concept doesn’t seem to hold water, given that no one has ever seen it work."
+  ],
+  [
+   "t",
+   "What also bothered me was that the can was very similar to the electrolyte solution cans scattered across the Wasteland. It’s probably just a coincidence, but who knows?"
+  ]
+ ],
+ "scarlet-and-volts-plight": [
+  [
+   "t",
+   "Although I’ve asked you to retrieve various lost items, none of them belong to me—and therein lies the problem."
+  ],
+  [
+   "t",
+   "This story goes back to when I was chasing after Volt."
+  ],
+  [
+   "t",
+   "The rascal was running around causing trouble and, in his mischief, bit into a package that My Lord had carefully hidden to gift the mademoiselles. He did it on impulse, and once he realized someone was chasing him, he instinctively started running and causing a ruckus."
+  ],
+  [
+   "t",
+   "He ended up bolting straight to the surface, and, in trying to catch him, I got caught up in the mess."
+  ],
+  [
+   "t",
+   "I managed to grab Volt and snatch the package back, thinking it was all over, but…no such luck."
+  ],
+  [
+   "t",
+   "So, about that third robot, my mademoiselle. Volt caught a scent of something near the ruins past the remnants of a tunnel north of the desert. If you find something that looks like a parasol, be sure to carefully bring it back to me. I’m counting on you."
+  ],
+  [
+   "o",
+   "Retrieve Dorothy's Parasol from the drone"
+  ],
+  [
+   "t",
+   "At Scarlet’s request, I tracked down the drone that had stolen the item. There were some issues, but I successfully recovered Dorothy’s Parasol."
+  ],
+  [
+   "t",
+   "The color and quality of the product gave the impression it was a luxury item. I figured it was meant to make the user feel as if they were somehow more valuable."
+  ],
+  [
+   "t",
+   "However, the explanation that it was a sun-protection device didn’t make sense to me. It made me realize that someone might look at my Bloodedge, gear, or exospine, hear their purpose explained, and still not fully understand what they do."
+  ]
+ ],
+ "scarlet-and-volts-circumstance": [
+  [
+   "t",
+   "I’m not exactly sure what happened when I got here."
+  ],
+  [
+   "t",
+   "All I know is that I was on the elevator, heading back to the outpost with Volt and a gift bundle in hand."
+  ],
+  [
+   "t",
+   "As soon as the doors closed, there was a loud crash, and the elevator started shaking and swaying in all directions. At first, I thought we were under attack by Raptures, but that wasn’t it. Then I thought maybe the elevator had broken down, but I’m not even sure about that."
+  ],
+  [
+   "t",
+   "Ah, I even wondered if I was drunk and all of this—Volt, the bundle, the elevator—was just a dream. Honestly, that wouldn’t be so bad."
+  ],
+  [
+   "t",
+   "But anyway, what’s done is done. So, about the fourth bucket of bolts, my mademoiselle. Volt says it’s near the Collapsed Overpass in the center of the Great Desert. Take a look, and if you find a rabbit doll, bring it back. I’m counting on you, my mademoiselle."
+  ],
+  [
+   "o",
+   "Retrieve the Rabbit Doll from the drone"
+  ],
+  [
+   "t",
+   "I tracked down the drone that stole the item at Scarlet’s request. There were some complications, but I successfully recovered the rabbit doll."
+  ],
+  [
+   "t",
+   "I admit, I don’t fully understand the significance of these items, but I came to terms with the fact that it’s something precious to its owner."
+  ],
+  [
+   "t",
+   "And for some reason, I’m starting to think that it would suit Lily well. After all, Lily has a habit of attaching her name to everything, whether it’s “Lily” or “Artemis,” as a way of showing some sort of affection."
+  ]
+ ],
+ "scarlet-and-volts-quagmire": [
+  [
+   "t",
+   "I found myself in an unexpected bind, but it doesn’t seem all that bad. After all, I met a friend."
+  ],
+  [
+   "t",
+   "Oh, was I being too forward? I thought we had a thing going on, my mademoiselle…"
+  ],
+  [
+   "t",
+   "In truth, I never imagined I’d run into another swordfighter in such a strange place. But I believe that good blades can recognize each other. Wouldn’t you agree?"
+  ],
+  [
+   "t",
+   "Ah, I’m not even drunk, but there I go again, blabbering away. Anyway, my mademoiselle, I’ll tell you my last request."
+  ],
+  [
+   "t",
+   "The final box robot seems to be emitting a scent near the intersection in the southern area of the Great Desert. Go take a look, and if you find the Commander Doll, I’d appreciate it if you could recover it for me. I’m counting on you."
+  ],
+  [
+   "o",
+   "Retrieve the Commander Doll from the drone"
+  ],
+  [
+   "t",
+   "I tracked down the drone that stole the item at Scarlet’s request, and successfully recovered the commander doll with no major issues."
+  ],
+  [
+   "t",
+   "I understood that they have a culture of creating items based on their commander and showing respect for them. The idea is interesting, but I couldn’t help but think it would make more sense to show respect directly to the source."
+  ],
+  [
+   "t",
+   "If Tachy were made into a soft item like this…a logical error might arise from this line of thinking, so I think I’ll stop fantasizing about that for now."
+  ]
+ ]
+}

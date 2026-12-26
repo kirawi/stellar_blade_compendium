@@ -1,0 +1,2281 @@
+[
+ {
+  "id": "a-gift-for-a-fishing-maniac",
+  "name": "A Gift for a Fishing Maniac",
+  "kind": "Request",
+  "log": [
+   [
+    "t",
+    "My father was the best Scavenger and a fishing maniac. I'm sharing some interesting information I found in his diary."
+   ],
+   [
+    "t",
+    "There is a hidden cave nearby the Solar Tower in the Wasteland. It used to be a fishing spot only my father knew. On his last fishing day, he dropped by the cove and left a gift for fellow fishing maniacs. If you're a fishing maniac like him, you can become the owner of this gift."
+   ],
+   [
+    "t",
+    "The passcode for the chest is 0508. Good luck finding it."
+   ],
+   [
+    "s",
+    "Undiscovered"
+   ],
+   [
+    "t",
+    "Head back to the Bulletin Board in Xion and report the results."
+   ],
+   [
+    "o",
+    "Return to the Bulletin Board and report the results"
+   ],
+   [
+    "t",
+    "There's a hidden cave near the Solar Tower in the Wasteland."
+   ],
+   [
+    "t",
+    "I was able to gather Fishing Data from the pool of clean water inside. Now I can fish better, thanks to the data."
+   ],
+   [
+    "t",
+    "I look forward to catching more fish in the future."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": "Gold x5000"
+ },
+ {
+  "id": "a-treasure-with-a-name",
+  "name": "A Treasure with a Name",
+  "kind": "Side",
+  "log": [
+   [
+    "t",
+    "June keeps talking nonsense. Find the ruins in the sandstorm that she mentioned."
+   ],
+   [
+    "o",
+    "Go to the location in the Great Desert June mentioned"
+   ],
+   [
+    "t",
+    "Many people have died here. Investigate the surroundings first."
+   ],
+   [
+    "o",
+    "Investigate the surroundings"
+   ],
+   [
+    "t",
+    "The Naytibas have been taken care of. Retrieve the \"treasure\" June mentioned: the Memorysticks."
+   ],
+   [
+    "o",
+    "Retrieve the Memorysticks (0/3)"
+   ],
+   [
+    "t",
+    "The Memorysticks of the victims have been retrieved. Deliver them to June."
+   ],
+   [
+    "o",
+    "Talk to June"
+   ],
+   [
+    "t",
+    "June is a woman living in Xion, who has lost her mind and believes everyone is out to get her, including EVE. She holds on tightly to what she calls her \"treasure.\""
+   ],
+   [
+    "t",
+    "EVE is curious about this treasure, and finds out that they're actually Memorysticks."
+   ],
+   [
+    "t",
+    "June says that there are lots of Memorysticks where she came from, but she couldn't bring them all back and wishes she had them with her. Choosing to believe in her half-insane mutterings, EVE heads to the place that June mentioned."
+   ],
+   [
+    "t",
+    "The Memorysticks are located in the ominous ruins in the sandstorm, where many have lost their lives. Naytibas that had been hiding in the sand start to appear in droves once EVE steps foot inside the place. EVE takes down all of the Naytibas and retrieves all the Memorysticks she finds."
+   ],
+   [
+    "t",
+    "June starts to cry when EVE gives her the Memorysticks. EVE feels sympathy for her and decides to let June keep them as treasure."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": ""
+ },
+ {
+  "id": "a-united-people-cannot-be-defeated",
+  "name": "A United People Cannot Be Defeated",
+  "kind": "Side",
+  "log": [
+   [
+    "t",
+    "It seems that the Xion Freedom Liberation Alliance tried to send information out into the Great Desert in secret. Go to the indicated location: the western end of the Great Desert."
+   ],
+   [
+    "o",
+    "Go the the location mentioned in the record"
+   ],
+   [
+    "t",
+    "Investigate the dead body found at the Freedom Liberation Alliance’s meeting location in the Great Desert."
+   ],
+   [
+    "o",
+    "Investigate the murdered victim"
+   ],
+   [
+    "t",
+    "Someone named Echo placed the data on drones and released them into the air as he was dying. Find the drones and take them down to check the data."
+   ],
+   [
+    "o",
+    "Shoot down the drones and get information {0/2)"
+   ],
+   [
+    "t",
+    "The information was acquired successfully, but the case is still far from being solved. Go back to Xion and see if you can find additional clues af the restaurant that serves as the hideout of the Freedom Liberation Alliance."
+   ],
+   [
+    "o",
+    "Return to Xion and investigate the restaurant"
+   ],
+   [
+    "t",
+    "A restaurant in Xion. It looks like any other restaurant, but it’s real purpose isn’t to serve food. There, EVE finds a device belonging to the Freedom Liberation Alliance, which contains information from the group."
+   ],
+   [
+    "t",
+    "It shows that the Alliance decided to lie in wait in the Great Desert until the right moment, beyond the reach of the Royal Guards, so the can fight back more than ever. EVE heads to the location mentioned, where she finds a corpse whose cause of death is unknown."
+   ],
+   [
+    "t",
+    "When EVE investigates the dead man’s Memorystick, EVE learns that he placed important data on drones and set them to fly high up in the area."
+   ],
+   [
+    "t",
+    "EVE takes down the drones flying high in the sky, she succeeds in retrieving the data chips that has information left behind by the Freedom Liberation Alliance, which alleges that Orcal is a false prophet and has done terrible things through Naytibas. The credibility of the evidence is still uncertain, though."
+   ],
+   [
+    "t",
+    "The case is left unsolved and EVE returns to the restaurant, where she meets Liam. Liam seems to know what happened and is wary of EVE. He says that the citizens gave chosen order instead of truth and murmurs to EVE that she could be next."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": ""
+ },
+ {
+  "id": "an-eye-for-an-eye-a-tooth-for-a-tooth",
+  "name": "An Eye for an Eye, a Tooth for a Tooth",
+  "kind": "Side",
+  "log": [
+   [
+    "t",
+    "According to Min, his fellow Sentinels were slain in the Buried Ruins of the Great Desert. Go there and uncover the truth."
+   ],
+   [
+    "o",
+    "Investigate the Buried Ruins"
+   ],
+   [
+    "t",
+    "Encountered Abaddon by surprise. Do what must be done."
+   ],
+   [
+    "o",
+    "Defeat Abaddon"
+   ],
+   [
+    "t",
+    "Abaddon has been carrying Memorysticks as if they were battle trophies. Retrieve them all."
+   ],
+   [
+    "o",
+    "Retrieve the Scattered Memorysticks"
+   ],
+   [
+    "t",
+    "The Memorysticks that the Naytiba carried around like trophies have now been retrieved. Go back to Min and tell him that his revenge is now complete."
+   ],
+   [
+    "o",
+    "Talk to Min"
+   ],
+   [
+    "t",
+    "Sentinel Min works as a guard in Xion, and he has survived an expedition where all of his team members were killed. At the Buried Ruins surrounded by sandstorms in the Great Desert, the expedition team was killed one-by-one with bizarre lightning strikes."
+   ],
+   [
+    "t",
+    "Min discovered that this was not a natural phenomenon, but the doings of a Naytiba with the power to control electricity. Min escaped with wounds all over his body, and was the sole survivor of the expedition. His only purpose in life now is to get revenge on a monster."
+   ],
+   [
+    "t",
+    "EVE heads to the ruins that Min mentioned, and sure enough she is greeted by lightning. At the highest point of the ruins, EVE faces off against the electricity wielding Abaddon."
+   ],
+   [
+    "t",
+    "With Abaddon defeated, the Memorysticks that it carried like trophies start to spill out. They all seem to be from the murdered Sentinels. EVE delivers the Memorysticks to Min and tell him that his comrades have been avenged. The man seems relieved to hear that his old grudge has finally been resolved."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": ""
+ },
+ {
+  "id": "an-offer-you-cant-refuse",
+  "name": "An Offer You Can't Refuse",
+  "kind": "Side",
+  "log": [
+   [
+    "t",
+    "Roxanne has proposed a very dangerous trade. Go find the Guard Turret that has gone out of control in the Great Desert."
+   ],
+   [
+    "o",
+    "Investigate the Guard Turret"
+   ],
+   [
+    "t",
+    "The target has been found. Move quickly to suppress it."
+   ],
+   [
+    "o",
+    "Destroy the Guard Turret"
+   ],
+   [
+    "t",
+    "The Guard Turret has been neutralized. Find the Algorithm Chipset from its wreckage."
+   ],
+   [
+    "o",
+    "Obtain the Algorithm Chipset"
+   ],
+   [
+    "t",
+    "The data that Roxanne asked for was acquired successfully. Go find out what that so-called irresistible proposal is."
+   ],
+   [
+    "o",
+    "Talk to Roxanne"
+   ],
+   [
+    "t",
+    "Roxanne is an info dealer who acquired a very valuable \"item\" recently: information on the Guard Turret, which could be of great help to Xion’s defense if restored. It’ll also net her a good chunk of change from the Sentinels."
+   ],
+   [
+    "t",
+    "EVE tries to decline the strange proposal, but Roxanne presses on, insisting that this is a deal EVE can’t refuse. The items required to restore the turret cannot be so easily acquired, though: the Algorithm Chipset needed to restore the weapon must be retrieved from a rogue turret in the Great Desert. Roxanne demands that EVE sacrifice herself to secure the safety of Xion."
+   ],
+   [
+    "t",
+    "EVE is not happy about handing over weapon parts to a dangerous person like Roxanne, but the offer of a Body Core is too good to ignore."
+   ],
+   [
+    "t",
+    "EVE succeeds in destroying the turret and acquires the chipset to take back to Roxanne. Upon handing over the item, EVE tries to find out where Roxanne got the Body Core from, but the mysterious woman only laughs. Her secrets can’t be given out for free, it seems."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": ""
+ },
+ {
+  "id": "an-unforgettable-fish-dish",
+  "name": "An Unforgettable Fish Dish",
+  "kind": "Request",
+  "log": [
+   [
+    "t",
+    "My father, who was the best Scavenger, was also crazy about fishing. He used to fish at the brooks nearby the exit from Xion to the Wasteland."
+   ],
+   [
+    "t",
+    "Whenever he came back from fishing, he used to cook me some of the Channel Catfish he caught on his own. Though the fish looked ugly, its chewy, soft texture and sumptuous taste is unforgettable."
+   ],
+   [
+    "t",
+    "I'd like you to catch one for me. I want to cook Channel Catfish using what I learned from my father."
+   ],
+   [
+    "t",
+    "Using Wriggling Insects as bait is best for catching Channel Catfish."
+   ],
+   [
+    "o",
+    "Catch a Channel Catfish"
+   ],
+   [
+    "t",
+    "Return to the Bulletin Board in Xion and report the results."
+   ],
+   [
+    "o",
+    "Return to the Bulletin Board and report the results"
+   ],
+   [
+    "t",
+    "This mission made me realize why people of Xion cook, which I consider wasteful and inefficient."
+   ],
+   [
+    "t",
+    "It's because the resulting food releases substances that remind you of memories connected to that food."
+   ],
+   [
+    "t",
+    "I came to the conclusion that it won't affect me, since I never had cooked food back in the Colony."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": "Gold x3000"
+ },
+ {
+  "id": "an-unknown-present",
+  "name": "An Unknown Present",
+  "kind": "Side",
+  "log": [],
+  "reward": ""
+ },
+ {
+  "id": "angel-of-death",
+  "name": "Angel of Death",
+  "kind": "Side",
+  "log": [],
+  "reward": ""
+ },
+ {
+  "id": "barry-and-wine",
+  "name": "Barry and Wine",
+  "kind": "Side",
+  "log": [
+   [
+    "t",
+    "Barry is greatly distraught over the lack of wine for the memorial service. Travel to the Flooded Commercial Sector in Eidos 7 to find the items he requested."
+   ],
+   [
+    "o",
+    "Go to Eidos 7's Flooded Commercial Sector"
+   ],
+   [
+    "t",
+    "Arrived at the Flooded Commercial Sector. Find the wine cellar."
+   ],
+   [
+    "o",
+    "Search for the wine cellar"
+   ],
+   [
+    "t",
+    "The Plaza was destroyed and flooded, but surprisingly the wine cellar was still intact. Search inside and gather any undamaged wines."
+   ],
+   [
+    "o",
+    "Get 3 types of wine (0/3)"
+   ],
+   [
+    "t",
+    "Got Chateau Moulac, Jacques Tournel, and Napa Ronti from the Plaza's Wine Cellar. Deliver the items to Barry."
+   ],
+   [
+    "o",
+    "Deliver the acquired wine to Barry"
+   ],
+   [
+    "t",
+    "In the days leading up to the Sentinel's Memorial Service, Barry secretly drank the wine, then realized none of it was left for the service. Barry asks EVE, who stopped by his shop, to help him avoid causing a scene."
+   ],
+   [
+    "t",
+    "EVE finds a wine cellar in the Flooded Commercial Sector. Although she thought it would be ruined due to the condition of the Plaza, the wine cellar is in surprisingly good shape. EVE chooses some wine that catches her eye."
+   ],
+   [
+    "t",
+    "In the end, Barry will be fine. But of course, there’s no guarantee that the wine EVE brought will still be there for the memorial service."
+   ],
+   [
+    "s",
+    "Complete"
+   ],
+   [
+    "t",
+    "|title=Barry and Wine"
+   ]
+  ],
+  "reward": ""
+ },
+ {
+  "id": "barry-in-trouble",
+  "name": "Barry in Trouble",
+  "kind": "Side",
+  "log": [
+   [
+    "t",
+    "Barry has decided to make his own wine for the Memorial Service. Go to the cave near the Solar Tower at the Wasteland to find something called \"grapes\"."
+   ],
+   [
+    "o",
+    "Get grapes (0/3)"
+   ],
+   [
+    "t",
+    "The items that Barry wanted have been acquired. Go back to Xion to deliver them to him."
+   ],
+   [
+    "o",
+    "Talk to Barry"
+   ],
+   [
+    "t",
+    "Barry complains that the wine EVE brought him earlier tastes bad and cannot be served at the memorial service. He asks her to get some grapes so that he can make his own wine for the memorial service."
+   ],
+   [
+    "t",
+    "EVE goes to a cave in the Wasteland and harvests every grape available from an island in the middle of a small lake."
+   ],
+   [
+    "t",
+    "Barry is relieved and confesses that he drank all the wine that EVE brought him. His drinking almost ruins the memorial service, but EVE saves his skin yet again. Whether the service will actually proceed without any trouble, only the heavens know."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": ""
+ },
+ {
+  "id": "cat-photo-exhibition",
+  "name": "Cat Photo Exhibition",
+  "kind": "Request",
+  "log": [
+   [
+    "t",
+    "Announcement from Lucid Dream, Xion’s premier photography club:"
+   ],
+   [
+    "t",
+    "We’re hosting the ultimate photography event for our new members!"
+   ],
+   [
+    "t",
+    "Cats have been spotted all around Xion, and your task is to take photos of them!"
+   ],
+   [
+    "t",
+    "Do cats actually live in the cold city."
+   ],
+   [
+    "t",
+    "Check your Data Bank after accepting this request."
+   ],
+   [
+    "t",
+    "A special reward awaits the one who sends us the photographs of all the cats!"
+   ],
+   [
+    "t",
+    "[Note]"
+   ],
+   [
+    "t",
+    "Camera owners automatically become members of Lucid Dream!"
+   ],
+   [
+    "o",
+    "Take photos of hidden cats in Xion using Selfie Mode (0/10)"
+   ],
+   [
+    "t",
+    "Head back to the Bulletin Board and report the results."
+   ],
+   [
+    "o",
+    "Return to the Bulletin Board and report the results"
+   ],
+   [
+    "t",
+    "I joined the event hosted by Lucid Dream, the sole photography club in Xion. My mission was to photograph cats throughout the city, but I stumbled upon cat paintings instead of real cats."
+   ],
+   [
+    "t",
+    "Amidst the cold cityscape, these paintings felt like the last whispers of Hope remaining in Xion."
+   ],
+   [
+    "s",
+    "Complete"
+   ],
+   [
+    "t",
+    "|title=Cat Photo Exhibition"
+   ]
+  ],
+  "reward": "Neurolink Skin"
+ },
+ {
+  "id": "cnl-communicate-and-link",
+  "name": "CnL - Communicate and Link",
+  "kind": "Side",
+  "log": [
+   [
+    "t",
+    "D1G-g2r said it would proceed with its plan to verify its existence. It has requested for help in retrieving the NETWORK Access Code. That data are spread throughout Xion, the Wasteland, and the Great Desert."
+   ],
+   [
+    "o",
+    "Collect the NETWORK Access Code (0/3)"
+   ],
+   [
+    "t",
+    "Collected all the NETWORK Access Code data. Give the collection of data to D1G-g2r."
+   ],
+   [
+    "o",
+    "Deliver the collected items to D1G-g2r"
+   ],
+   [
+    "t",
+    "D1G-g2r requested you connect it to the NETWORK by using the Connection Device whims in standby mode. Operate the Connection Device and see how things play out."
+   ],
+   [
+    "o",
+    "Operate the Connection Device"
+   ],
+   [
+    "t",
+    "D1G-g2r is a drone that always thinks about its identity and what it means to be \"human.\" The drone revealed to EVE that it is ready to test its secret plan the \"Fantabulous Hypothesis.\""
+   ],
+   [
+    "t",
+    "The drone wanted Mother Sphere to diagnose it, and to achieve this, it formed a dangerous plan that involved launching a signal into the Orbit and momentarily breaking into the NETWORK. EVE tried to stop the drone by telling it that the plan is too dangerous, but she was unable to break through the drone’s stubbornness. Rather, she ended up helping prepare the connection…"
+   ],
+   [
+    "t",
+    "Having secured the data with EVE's help, D1G-g2r activated the device, and succeeded in accessing the NETWORK. However, the firewall attacked the device and caused an explosion, ultimately doing nothing for the drone's self-identity."
+   ],
+   [
+    "t",
+    "D1G-g2r looked severely disappointed. Adam pointed out that the drone is worrying about unimportant things, and EVE advised it to observe how the people live in Xion, rather than failing alone. Listening to this advice, the drone decided to relocate."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": ""
+ },
+ {
+  "id": "encounter",
+  "name": "Encounter",
+  "kind": "Side",
+  "log": [
+   [
+    "t",
+    "Kaya requested help finding her sister who hadn't returned from the Northern area of the Great Desert. Go to the Northern area of the Great Desert to look for Kara."
+   ],
+   [
+    "o",
+    "Go to the Northern Great Desert"
+   ],
+   [
+    "t",
+    "Arrived in the Northern Great Desert. Look for Kara. She's around here somewhere."
+   ],
+   [
+    "o",
+    "Search for Kara"
+   ],
+   [
+    "t",
+    "It's unfortunate, but Kara is dead. Deliver Kara's retrieved Memorystick to Kaya."
+   ],
+   [
+    "o",
+    "Deliver the recovered Memorystick to Kaya"
+   ],
+   [
+    "t",
+    "Kaya spoke carefully to EVE, who had become a regular."
+   ],
+   [
+    "t",
+    "When Kaya went out to the Great Desert's Northern Region with her older sister, they were attacked by a monster. At the time, the sisters had to split up to survive, and only Kaya was able to return to Xion. Kaya told EVE that she wasn’t able to find her sister because Exile's Passage was closed off later on…"
+   ],
+   [
+    "t",
+    "Kaya believed that her sister was still alive, so she asked EVE to rescue her. EVE couldn't refuse the request and, therefore, agreed to help her. In the desolate desert where the Behemoth lives, she found a corpse. After finding a Memorystick on the corpse, EVE learned that the corpse was actually Kaiya’s sister, Kara."
+   ],
+   [
+    "t",
+    "Kaya became discouraged after she received the Memorystick. However, she admitted that she was in denial. She knew it was unlikely that her older sister was alive. But now that the memories of Kara had been returned, Kaya said that the two of them could keep the Sisters' Junk alive."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": ""
+ },
+ {
+  "id": "end-of-the-nightmare",
+  "name": "End of the Nightmare",
+  "kind": "Side",
+  "log": [
+   [
+    "t",
+    "Arrived at the Flooded Commercial Sector. Find Baran’s comrades."
+   ],
+   [
+    "o",
+    "Search for Baran's comrades and explore their traces (0/3)"
+   ],
+   [
+    "t",
+    "Found Baran's comrades. However, the truth is too bleak. Decide whether to tell Baran the truth, or only deliver the Memorysticks so that he won't be too shocked."
+   ],
+   [
+    "o",
+    "Speak with Baran"
+   ],
+   [
+    "t",
+    "Scavengers risk their lives by collecting scraps. Three Scavengers, Baran and his comrades, decided to risk diving into the Flooded Plaza in Eidos 7 to look for resources. As a result, only Baran managed to escape, and the others got trapped."
+   ],
+   [
+    "t",
+    "Baran had nightmares every night about how he couldn't retrieve his comrades' memories. Baran begged EVE to search for his comrades, finish what he was supposed to, and put an end to his nightmare."
+   ],
+   [
+    "t",
+    "However, the comrades, who were found in a corner of the Flooded Commercial Sector, cursed Baran for saving his own skin. Should she be fair and tell Baran the truth? Or should she conceal the facts and rid Baran of his guilt? Only Mother Sphere knows the correct answer."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": ""
+ },
+ {
+  "id": "fallen-angel",
+  "name": "Fallen Angel",
+  "kind": "Side",
+  "log": [
+   [
+    "t",
+    "Got information about a surviving Airborne Squad Member from Griffin. Find the collapsed tunnel in the Great Desert and see if it's true."
+   ],
+   [
+    "o",
+    "Search the collapsed tunnel"
+   ],
+   [
+    "t",
+    "The surviving Airborne Squad Member is clinging to life and slowly losing her mind. Free her from her misery…"
+   ],
+   [
+    "o",
+    "Give peace to the Airborne Squad Member"
+   ],
+   [
+    "t",
+    "EVE saved Griffin, who nearly lost his life to Naytibas. She received information from him about an Angel in the collapsed tunnel who is alive and singing a melancholy song."
+   ],
+   [
+    "t",
+    "There was no time for hesitation, especially if it had to do with the survival of a fellow comrade. EVE searched the Great Desert, found the collapsed tunnel, and met an Airborne Squad Member. Her situation was dire. She was on the brink of death, only spouting error messages and longing for rest…"
+   ],
+   [
+    "t",
+    "EVE turned her power off and gave her the rest she wanted. May her memories live on."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": ""
+ },
+ {
+  "id": "find-the-cat",
+  "name": "Find the Cat",
+  "kind": "Request",
+  "log": [],
+  "reward": "Gold x1000"
+ },
+ {
+  "id": "first-customer",
+  "name": "First Customer",
+  "kind": "Side",
+  "log": [],
+  "reward": ""
+ },
+ {
+  "id": "fish-research",
+  "name": "Fish Research",
+  "kind": "Request",
+  "log": [
+   [
+    "t",
+    "On land, the only organic life forms are humans and Naytibas."
+   ],
+   [
+    "t",
+    "However, there are a variety of life forms underwater. I'm talking about fish. Aren't fish organic life forms? I'm researching how to turn organic life forms into energy."
+   ],
+   [
+    "t",
+    "If I succeed, I will be able to channel the energy I get from the fish to Body Cells. Though one fish may yield a very small amount of energy, it won't be a problem if I learn how to breed them."
+   ],
+   [
+    "t",
+    "This one Scavenger used to breed Halibuts near the clock tower in Eidos 7. I need some Halibut to use as samples. Can anyone catch some for me?"
+   ],
+   [
+    "t",
+    "To catch Halibut, you might want to purchase Fish Slice Bait and Fishing Data from Clyde at the Oasis."
+   ],
+   [
+    "o",
+    "Catch a Halibut"
+   ],
+   [
+    "t",
+    "Head back to the Bulletin Board in Xion and report the results."
+   ],
+   [
+    "o",
+    "Return to the Bulletin Board and report the results"
+   ],
+   [
+    "t",
+    "The client is researching about how to transfer an organic lifeform's energy into a Body Cell. To continue their research, they must be able to breed fish. Though the chance of success is low, I’d like to applaud their endeavors for the sake of Xion."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": "Gold x4000"
+ },
+ {
+  "id": "generous-drop-pod",
+  "name": "Generous Drop Pod",
+  "kind": "Request",
+  "log": [
+   [
+    "t",
+    "Scavengers, have you heard?"
+   ],
+   [
+    "t",
+    "An Angel visiting Xion has defeated the Alpha Naytiba Gigas of Eidos 7. Now that the Alpha Naytiba is gone, we can access the drop pod."
+   ],
+   [
+    "t",
+    "Of course, other Naytibas might interrupt. However, Scavengers are no strangers to that risk."
+   ],
+   [
+    "t",
+    "Whoever gets there first can claim the drop pod’s advanced parts. Alright, get going."
+   ],
+   [
+    "o",
+    "Investigate the drop pod in Eidos 7"
+   ],
+   [
+    "t",
+    "Head back to the Bulletin Board and report your results."
+   ],
+   [
+    "o",
+    "Return to the Bulletin Board and report your results"
+   ],
+   [
+    "t",
+    "Lily’s drop pod was targeted by Scavengers."
+   ],
+   [
+    "t",
+    "When I arrived, only the drop pod’s shell and a pair of earrings remained."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": "Gold x1000"
+ },
+ {
+  "id": "i-wont-forget-you",
+  "name": "I Won't Forget You",
+  "kind": "Side",
+  "log": [
+   [
+    "t",
+    "Beatrice couldn't retrieve the Memorystick of the person she loved and has regretted it ever since. She is requesting that you retrieve it. Go to the Oasis in the Great Desert first."
+   ],
+   [
+    "o",
+    "Go to the Great Desert Oasis"
+   ],
+   [
+    "t",
+    "Beatrice’s lover died at the hands of a Naytiba, and his body fell into the Oasis. Search for his body in the Oasis."
+   ],
+   [
+    "o",
+    "Search for the lover killed by the Naytiba"
+   ],
+   [
+    "t",
+    "You retrieved the Memorystick, but…something is wrong. Deliver it to Beatrice and find out what's wrong."
+   ],
+   [
+    "o",
+    "Deliver the acquired Memorystick to Beatrice"
+   ],
+   [
+    "t",
+    "EVE met a woman named Beatrice, who was on the verge of making an extreme choice. She said she lost her lover to a Naytiba – left him in the cold water and fled to save herself. The regret was eating her alive."
+   ],
+   [
+    "t",
+    "At her request, EVE headed to the Oasis in the Great Desert to look for the woman’s lover. However, he looked a bit strange. His wounds didn’t look like they were made by a Naytiba."
+   ],
+   [
+    "t",
+    "EVE retrieved the Memorystick and delivered it to Beatrice. The woman smiled hysterically and mumbled that they would never part again. What was the truth…?"
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": ""
+ },
+ {
+  "id": "incarceration",
+  "name": "Incarceration",
+  "kind": "Side",
+  "log": [],
+  "reward": ""
+ },
+ {
+  "id": "keeping-secrets",
+  "name": "Keeping Secrets",
+  "kind": "Side",
+  "log": [],
+  "reward": ""
+ },
+ {
+  "id": "legions-secret-stash",
+  "name": "Legion's Secret Stash",
+  "kind": "Request",
+  "log": [
+   [
+    "t",
+    "We are publishing the information on the Legion's secret stash extracted from the Eidos 7 map data."
+   ],
+   [
+    "t",
+    "Find and investigate BAR 99 on Silent Street."
+   ],
+   [
+    "t",
+    "The passcode for the secret stash is 1228."
+   ],
+   [
+    "o",
+    "Find the Legion's secret stash in Eidos 7"
+   ],
+   [
+    "t",
+    "Head back to the Bulletin Board in Xion and report the results."
+   ],
+   [
+    "o",
+    "Return to the Bulletin Board and report the results"
+   ],
+   [
+    "t",
+    "I was able to find the Legion's secret stash when I returned to Eidos 7."
+   ],
+   [
+    "t",
+    "Each item is a super valuable resource."
+   ],
+   [
+    "t",
+    "I feel like I owe the Legion for these."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": "Gold x1500"
+ },
+ {
+  "id": "let-there-be-light-again",
+  "name": "Let There Be Light Again",
+  "kind": "Side",
+  "log": [
+   [
+    "t",
+    "Francis wants to find out about his brother's destiny. Investigate the place known to be his hideout in the Great Desert."
+   ],
+   [
+    "o",
+    "Investigate Felix's hideout"
+   ],
+   [
+    "t",
+    "Following the voice of truth, Felix set off to find the Angel's Egg. Trace the steps of his journey."
+   ],
+   [
+    "o",
+    "Track Felix's records"
+   ],
+   [
+    "t",
+    "Felix was headed to Abyss Levoire. Find any traces he could have left behind."
+   ],
+   [
+    "o",
+    "Continue to track Felix's records"
+   ],
+   [
+    "o",
+    "Investigate the Legacy"
+   ],
+   [
+    "t",
+    "Felix is dead. Deliver his Memorystick to Francis."
+   ],
+   [
+    "o",
+    "Talk to Francis"
+   ],
+   [
+    "t",
+    "EVE meets the devoted believer Francis once again."
+   ],
+   [
+    "t",
+    "He says that he received news about his brother while buying items from Scavengers; apparently, evidence of him escaping Eidos 7 alive was found in the Great Desert."
+   ],
+   [
+    "t",
+    "EVE follows the information Francis gave her and investigates the ruins used by refugees in the Great Desert. Felix apparently heard the \"voice of truth,\" which led him to follow its source. EVE finds an abandoned drop pod while tracking him, and reaches a location near Abyss Levoire."
+   ],
+   [
+    "t",
+    "Before passing away, Felix, half-insane, repeated that he had found the true god with the voice of truth, and that he misses his brother Francis dearly. A legacy device is found near the body, but is too damaged for any meaningful data to be acquired from it."
+   ],
+   [
+    "t",
+    "The case remains unsolved. EVE returns to France to tell him of his brother's fate, and the news is met with despair. The words of someone who has lost their mind can't be considered blasphemous, according to Francis. Unsure why Mother Sphere let this happen to his brother, and why he has to suffer through this anguish, Francis is dejected."
+   ],
+   [
+    "t",
+    "All he can do is mutter to himself, hoping for light to shine on this world once again."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": ""
+ },
+ {
+  "id": "life-of-the-scavengers",
+  "name": "Life of the Scavengers",
+  "kind": "Side",
+  "log": [],
+  "reward": ""
+ },
+ {
+  "id": "like-butterflies",
+  "name": "Like Butterflies",
+  "kind": "Request",
+  "log": [
+   [
+    "t",
+    "Announcement from Lucid Dream, Xion’s premier photography club."
+   ],
+   [
+    "t",
+    "We’re hosting a photography event for our new members!"
+   ],
+   [
+    "t",
+    "Butterflies have been spotted in the Wasteland, and your task is to take photos of them!"
+   ],
+   [
+    "t",
+    "How do you find butterflies in the vast Wasteland?"
+   ],
+   [
+    "t",
+    "Check your Data Bank after accepting the request."
+   ],
+   [
+    "t",
+    "A special reward awaits the one who sends us the photographs of all the butterflies!"
+   ],
+   [
+    "t",
+    "[Note]"
+   ],
+   [
+    "t",
+    "Camera owners automatically become members of our club."
+   ],
+   [
+    "o",
+    "Take photos of hidden butterflies in the Wasteland using Selfie Mode (0/10)"
+   ],
+   [
+    "t",
+    "Head back to the Bulletin Board and report the results."
+   ],
+   [
+    "o",
+    "Return to the Bulletin Board and report the results"
+   ],
+   [
+    "t",
+    "I joined an event hosted by Lucid Dream, a photography club. The event aimed to find butterflies in the Wasteland and photograph them."
+   ],
+   [
+    "t",
+    "I participated in hopes of encountering real butterflies, which I had only seen in documents. However, all I found in the Wasteland were drawings of butterflies painted by the event organizer."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": "FourSeconds Black Denim"
+ },
+ {
+  "id": "looking-glass",
+  "name": "Looking Glass",
+  "kind": "Side",
+  "log": [
+   [
+    "t",
+    "Clyde refuses to have a proper conversation. Check out the nearby fishing rod as indicated by Clyde."
+   ],
+   [
+    "o",
+    "Get the Fishing Rod"
+   ],
+   [
+    "t",
+    "Unfamiliar with the equipment caked a \"fishing rod\", but it might be useful somehow. Try using the fishing rod and see what happens."
+   ],
+   [
+    "o",
+    "Go fishing"
+   ],
+   [
+    "t",
+    "Caught a living organism. Take it to Clyde and start a conversation about it."
+   ],
+   [
+    "o",
+    "Talk to Clyde"
+   ],
+   [
+    "t",
+    "The Great Desert is a barren stretch of land, covered in sand and dust that was created when the Colony Extinction occurred. However, there is an oasis that provides a stark contrast to the surrounding environment in the middle of this desert."
+   ],
+   [
+    "t",
+    "A shabby hut stands at the Oasis, belonging to a fisherman. EVE found it strange that there was someone in the middle of such a dangerous place and proceeded to investigate him. However, the man did nothing but silently give her a fishing rod. Clyde, the fisherman, only began to tell his story once EVE managed to catch a fish."
+   ],
+   [
+    "t",
+    "He was a man who wandered the world with a fishing rod, having fallen into despair after the Colony Extinction. This oasis was where his journey ended. In what seemed like the only beautiful place left in this ruined world, he has been continuously casting his fishing rod while contemplating about the true intentions of Mother Sphere."
+   ],
+   [
+    "t",
+    "Clyde, bidding EVE farewell, tells her to come back if she wants to try fishing again."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": ""
+ },
+ {
+  "id": "looking-at-you",
+  "name": "Looking at You",
+  "kind": "Side",
+  "log": [],
+  "reward": ""
+ },
+ {
+  "id": "lost-ark",
+  "name": "Lost Ark",
+  "kind": "Side",
+  "log": [
+   [
+    "t",
+    "Mann and the Sentinels are troubled over the recent disappearance of a rebel. Search the back alleys of Xion to help them quietly."
+   ],
+   [
+    "o",
+    "Search for the rebel in Xion’s Alley"
+   ],
+   [
+    "t",
+    "The rebel is dead. However, a strange document was discovered on the body. Investigate the mysterious \"Ark\" facility that was mentioned."
+   ],
+   [
+    "o",
+    "Investigate the Ark"
+   ],
+   [
+    "o",
+    "Look for another clue at the entrance of the Ark"
+   ],
+   [
+    "t",
+    "The Ark is locked with a passcode, but the puzzle-like system can be unlocked. Find the password to open the door and enter the Ark."
+   ],
+   [
+    "o",
+    "Track down the Ark's puzzle (0/6)"
+   ],
+   [
+    "o",
+    "Solve the Ark's puzzle"
+   ],
+   [
+    "t",
+    "The door to the Ark opened. Investigate what is inside and what happened there."
+   ],
+   [
+    "o",
+    "Investigate the interior of the Ark (0/4)"
+   ],
+   [
+    "t",
+    "The murdered people have been found. Find more clues inside the Ark."
+   ],
+   [
+    "o",
+    "Further investigate the interior of the Ark"
+   ],
+   [
+    "t",
+    "There's a problem with the facility. Find a way to escape."
+   ],
+   [
+    "o",
+    "Escape the Ark"
+   ],
+   [
+    "t",
+    "Discovered horrific stories about deceiving and murdering the citizens of Xion. Alert Mann about it."
+   ],
+   [
+    "o",
+    "Talk to Mann"
+   ],
+   [
+    "t",
+    "The Sentinels protected Xion. They not only dealt with Naytibas, the enemies from the outside, but also enemies from within that harmed the general populous. The recent disappearance of a rebel had caused a huge headache for the Sentinels. Fortunately, they could ask EVE to discreetly conduct an investigation. And so, Captain Mann asked her in private to investigate."
+   ],
+   [
+    "t",
+    "The missing Rebel was found dead in a back alley, and a sequence of strange records were discovered. EVE discovered a location called the \"Ark\" was at the center of everything. The Ark was locked with the passcode, but EVE succeeded and unlocking the door and getting inside."
+   ],
+   [
+    "t",
+    "The Ark was a truly gruesome place. A maniac, who believed the Prophet Orcal was deceiving the citizens, had tricked people into entering the Ark before imprisoning and killing them. EVE explained to Mann what she discovered, and he thanked her. So, what actually happened inside? All involved in the incident are dead, so the truth will never be revealed."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": ""
+ },
+ {
+  "id": "lost-device",
+  "name": "Lost Device",
+  "kind": "Request",
+  "log": [],
+  "reward": "Gold x1000"
+ },
+ {
+  "id": "lurker-hunt",
+  "name": "Lurker Hunt",
+  "kind": "Request",
+  "log": [
+   [
+    "t",
+    "Lately, Lurkers hiding in the sand have been frequently attacking Scavengers."
+   ],
+   [
+    "t",
+    "The Sentinel Captain Mann has been ignoring our requests for help, using the excuse that he doesn’t have enough manpower even though Scavengers go through the Great Desert, even when it's dangerous, to get supplies for the Sentinels."
+   ],
+   [
+    "t",
+    "We're on our own for this, so we're looking for a hunter who can take out the Lurkers. Five should be enough."
+   ],
+   [
+    "t",
+    "No evidence is required, as we'll be keeping a close eye on you."
+   ],
+   [
+    "t",
+    "We'll provide plenty of compensation if you can solve this problem."
+   ],
+   [
+    "o",
+    "Defeat Lurkers in the Great Desert (0/5)"
+   ],
+   [
+    "t",
+    "Head back to the Bulletin Board in Xion and report the results."
+   ],
+   [
+    "o",
+    "Return to the Bulletin Board and report the results"
+   ],
+   [
+    "t",
+    "Lurkers like to hide in the sand and attack people."
+   ],
+   [
+    "t",
+    "The hunt for Lurkers was a success, and the Scavenger's worries were resolved, as requested."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": "Gold x4600"
+ },
+ {
+  "id": "madama-machine",
+  "name": "Madama Machine",
+  "kind": "Side",
+  "log": [
+   [
+    "t",
+    "D1G-g2r seems to have reliable information on Enya's lost memories. Interrogate D1G-g2r in Xion to find out more."
+   ],
+   [
+    "o",
+    "Talk to D1G-g2r"
+   ],
+   [
+    "t",
+    "D1G-g2r said it obtained the data on Enya's song from the Buried Ruins in the Great Desert. Head to the Opera House to investigate."
+   ],
+   [
+    "o",
+    "Go to the Opera House"
+   ],
+   [
+    "t",
+    "There seems to be traces of the past left throughout the ruined Opera House. Investigate inside and collect information related to Enya,"
+   ],
+   [
+    "o",
+    "Investigate clues left in the Opera House (0/7)"
+   ],
+   [
+    "t",
+    "Found out that Enya was a famous opera singer who is known for her song \"Beyond Fate.\" Inform Enya of this."
+   ],
+   [
+    "o",
+    "Talk to Enya"
+   ],
+   [
+    "t",
+    "Su and Enya were waiting for EVE at the Safehouse. They had come to ask a favor."
+   ],
+   [
+    "t",
+    "When a drone called D1G-G2r came to Enya during its visit to Xion, she realized it had information about her. Strangely enough, the drone knew about Enya's song. They asked for Eve's help in finding out more details…"
+   ],
+   [
+    "t",
+    "So she visited D1G-g2r to learn more about the situation. Surprisingly, the story matched up, and EVE believed it was worth investigating."
+   ],
+   [
+    "t",
+    "In the ruins of the Great Desert, EVE found the Opera House. She investigated the interior of the Opera House and discovered what Enya had been doing before she lost her memory and learned more about the song she sang every day."
+   ],
+   [
+    "t",
+    "On hearing this, Enya felt relieved. It was ironic that the title of the song she sang every day since she lost her memory was called \"Beyond Fate.\" Enya said that it must have been a message sent by her past self to her present self. She said she would no longer limit her condition, but would appreciate the hand that fate had dealt her and start thinking about what kind of life to lead in the future. With her new resolution, Enya sang for EVE."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": ""
+ },
+ {
+  "id": "memories-in-the-doll",
+  "name": "Memories in the Doll",
+  "kind": "Side",
+  "log": [
+   [
+    "t",
+    "Decided to help Jett, who lost his sister and now lives in despair. First, go to the Matrix 11 Hideout."
+   ],
+   [
+    "o",
+    "Go to the Matrix 11 Hideout"
+   ],
+   [
+    "t",
+    "Retrieved the teddy bear. Hand it over to Jett and see how things go."
+   ],
+   [
+    "o",
+    "Deliver the acquired teddy bear to Jett"
+   ],
+   [
+    "t",
+    "Jett has gone out, and not in the right frame of mind. Try talking to him again."
+   ],
+   [
+    "o",
+    "Talk to Jett"
+   ],
+   [
+    "t",
+    "In Xion, there was a crazy man named Jett who stockpiled teddy bears. Curious, EVE asked him if he had a reason for doing so. Jett thought EVE had come to ridicule him, but he told her the truth regardless."
+   ],
+   [
+    "t",
+    "His only sister died during wartime, and Jett moved around the world with a teddy bear in which he kept his sister’s Memorystick. But he lost the teddy bear during a sandstorm."
+   ],
+   [
+    "t",
+    "Ever since then, he had gathered many teddy bears, in the hopes of finding the one that he had lost. Alas, his efforts were fruitless and the Memorystick remained lost. Wracked by guilt, he slowly lost his mind to despair and self-hatred. EVE had seen something that looked like one of Jett’s bears around the depths of Matrix 11 and so offered to bring it to him."
+   ],
+   [
+    "t",
+    "EVE cut open the teddy bear’s stomach and to her surprise found the Memorystick. Life was worth living once more for Jett."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": "Fluffy Bear   Pink Bear (NG+)"
+ },
+ {
+  "id": "missing-husband",
+  "name": "Missing Husband",
+  "kind": "Request",
+  "log": [],
+  "reward": "Gold x1000"
+ },
+ {
+  "id": "missing-wife",
+  "name": "Missing Wife",
+  "kind": "Request",
+  "log": [],
+  "reward": "Gold x1300"
+ },
+ {
+  "id": "oblivion",
+  "name": "Oblivion",
+  "kind": "Side",
+  "log": [],
+  "reward": ""
+ },
+ {
+  "id": "photography-club",
+  "name": "Photography Club",
+  "kind": "Request",
+  "log": [
+   [
+    "t",
+    "A camera is a device that immortalizes moments into everlasting images."
+   ],
+   [
+    "t",
+    "These images are known as photos."
+   ],
+   [
+    "t",
+    "They hold a much deeper significance than mere visuals, encapsulating the essence of people and landscapes."
+   ],
+   [
+    "t",
+    "I have a camera awaiting its rightful owner."
+   ],
+   [
+    "t",
+    "Do you want it?"
+   ],
+   [
+    "t",
+    "Accept the request and view the photo sent to your Data Bank."
+   ],
+   [
+    "t",
+    "Take a photo at the same spot, and then I’ll give you ownership of the camera."
+   ],
+   [
+    "o",
+    "Take a photo of Memory Square in Xion using Photo Mode"
+   ],
+   [
+    "t",
+    "Head back to the Bulletin Board and report the results."
+   ],
+   [
+    "o",
+    "Return to the Bulletin Board and report the results."
+   ],
+   [
+    "t",
+    "A camera is a device that captures moments in time and preserves them as images. These same scene can be depicted differently depending on the angle, lighting, and distance. It’s very easy to operate and portable."
+   ],
+   [
+    "t",
+    "I should capture as many photos of Earth as possible and bring them back to the Colony."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": "FourSeconds Everyday Wear"
+ },
+ {
+  "id": "pisces",
+  "name": "Pisces",
+  "kind": "Request",
+  "log": [
+   [
+    "t",
+    "Announcement from Lucid Dream, Xion's premier photography club:"
+   ],
+   [
+    "t",
+    "We're receiving an overwhelming number of membership requests, all thanks to your passionate participation!"
+   ],
+   [
+    "t",
+    "To show our gratitude, we're hosting another event to beat the heat!"
+   ],
+   [
+    "t",
+    "You'll be photographing fish swimming in the Great Desert."
+   ],
+   [
+    "t",
+    "Fish in a sandy desert?"
+   ],
+   [
+    "t",
+    "Well, surprise, surprise! The desert was once a vast sea before the Final War."
+   ],
+   [
+    "t",
+    "Accept the request and check your Data Bank."
+   ],
+   [
+    "t",
+    "Remember, a special reward, awaits the one who sends us the photographs of all the fish!"
+   ],
+   [
+    "o",
+    "Take photos of hidden fishes in the Great Desert using Selfie Mode (0/10)"
+   ],
+   [
+    "t",
+    "Head back to the Bulletin Board in Xion and report the results."
+   ],
+   [
+    "o",
+    "Return to the Bulletin Board and report the results"
+   ],
+   [
+    "t",
+    "In this event, I was tasked with finding fish paintings and photographing them in the Great Desert."
+   ],
+   [
+    "t",
+    "How could someone possibly paint fish while avoiding Naytibas in the Great Desert? The event organizer must be a trained specialist."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": "War Dress"
+ },
+ {
+  "id": "plan-to-clean-the-earth",
+  "name": "Plan to Clean the Earth",
+  "kind": "Side",
+  "log": [],
+  "reward": ""
+ },
+ {
+  "id": "precious-treasure",
+  "name": "Precious Treasure",
+  "kind": "Request",
+  "log": [
+   [
+    "t",
+    "By the time you read this, I will already be asleep in the Cradle. It’s called the Cradle, but isn't it more like a tomb?"
+   ],
+   [
+    "t",
+    "I'm writing this, because before I left for the Cradle, I hid one of my most precious treasures in a box. Whoever finds it will become the owner of that treasure. But wouldn't it be boring to just tell you where it is?"
+   ],
+   [
+    "t",
+    "Find the abandoned yellow bus on the Collapsed Overpass in the Great Desert. I moved the box there. Good luck on your journey."
+   ],
+   [
+    "o",
+    "Find the treasure chest in the Great Desert"
+   ],
+   [
+    "t",
+    "Head back to the Bulletin Board in Xion and report the results."
+   ],
+   [
+    "o",
+    "Return to the Bulletin Board and report the results"
+   ]
+  ],
+  "reward": "Gold x1000   Blue Monsoon   White Monsoon {NG+)"
+ },
+ {
+  "id": "reboot",
+  "name": "Reboot!",
+  "kind": "Side",
+  "log": [],
+  "reward": ""
+ },
+ {
+  "id": "reboot-2",
+  "name": "Reboot!!!",
+  "kind": "Side",
+  "log": [
+   [
+    "t",
+    "The Great Desert’s power supply is unstable. Locate a Sentinel stationed in the Great Desert and ask for help."
+   ],
+   [
+    "o",
+    "Locate a Sentinel"
+   ],
+   [
+    "t",
+    "Heard about Mu and Gus comrades’ failed mission. Find the lost Service Drones in the vicinity of the Solar Tower in the Great Desert and see if they can be restarted."
+   ],
+   [
+    "o",
+    "Reactivate the lost Service Drones (0/4)"
+   ],
+   [
+    "t",
+    "Restored all Service Drones and sent them to the Solar Tower. Use the control panel to restart the Solar Tower."
+   ],
+   [
+    "o",
+    "Operate the Solar Tower control panel"
+   ],
+   [
+    "t",
+    "The Solar Tower is functioning, and the sandstorm cleared up. Head back to Mu and discuss the situation."
+   ],
+   [
+    "o",
+    "Talk to Mu"
+   ],
+   [
+    "t",
+    "EVE discovers Mu, a Sentinel, who was leading his squad through the Great Desert. He, along with his squadmates, was tasked with dealing with the Sand Storm of the Great Desert, but had failed."
+   ],
+   [
+    "t",
+    "His squad had discovers that restarting the Solar Tower would reboot the terraforming system back to normal. However, in the process of transporting the Service Drones, his subordinates all died, leaving him as the only survivor. As such, he asked EVE to complete his mission."
+   ],
+   [
+    "t",
+    "EVE then found and estates all the Service Drones, successfully restoring the Solar Tower. The sandstorm ceased immediately. She went back to Mu to tell him the good news, but discovered that he had passed away. With his wish fulfilled, Mu would surely be smiling down from above."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": ""
+ },
+ {
+  "id": "recruit-passcode-specialists",
+  "name": "Recruit Passcode Specialists",
+  "kind": "Request",
+  "log": [
+   [
+    "t",
+    "When I was exploring the Wasteland to look for resources, I found a strange place: a ship smack in the middle of the Wasteland."
+   ],
+   [
+    "t",
+    "Inside were many suspicious-looking containers, one of which was locked with some kind of passcode."
+   ],
+   [
+    "t",
+    "It looked like some people had made this place their hideout. After an initial investigation, I discovered it was a place where \"Followers\" would gather to pray."
+   ],
+   [
+    "t",
+    "Putting faith in religion at a time like this? Geez. Why waste your time praying when you could be scavenging?"
+   ],
+   [
+    "t",
+    "Anyway, further investigation is needed. If there’s a passcode specialist out there, come take a look. If there’s something useful inside, it’s a blessing for Xion. If not, oh well."
+   ],
+   [
+    "o",
+    "Open the container with the passcode and investigate inside"
+   ],
+   [
+    "t",
+    "Head back to the Bulletin Board in Xion and report the results."
+   ],
+   [
+    "o",
+    "Return to the Bulletin Board and report the results"
+   ],
+   [
+    "t",
+    "Those who faithfully believed in Mother Sphere were scattered throughout the Wasteland, the Great Desert, and all over the world."
+   ],
+   [
+    "t",
+    "In their desperation, they called out the name of their god, and took their secrets to the grave…"
+   ],
+   [
+    "t",
+    "I investigated their hideout and paid my respects."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": "Gold x20,000   La Vie en Rose"
+ },
+ {
+  "id": "simple-puzzle",
+  "name": "Simple Puzzle",
+  "kind": "Request",
+  "log": [],
+  "reward": "Gold x 1000   Vitcoin x2"
+ },
+ {
+  "id": "sirens-song",
+  "name": "Siren's Song",
+  "kind": "Side",
+  "log": [
+   [
+    "t",
+    "Got information about the Siren from Olivia. Find the Siren Statue to verify the information at the Flooded Commercial Sector in Eidos 7."
+   ],
+   [
+    "o",
+    "Search for the Siren stone statue"
+   ],
+   [
+    "t",
+    "You already know how to activate the Siren. Activate the Fusion Drive and check to see what happens."
+   ],
+   [
+    "o",
+    "Activate the Fusion Drive"
+   ],
+   [
+    "t",
+    "The power came back on at the motel, but nothing else happened. The information wasn't the best either. Tell Olivia about it."
+   ],
+   [
+    "o",
+    "Talk to Olivia"
+   ],
+   [
+    "t",
+    "Olivia, a Scavenger, got hold of information about a Siren's song from the map data of Eidos 7. However, because of the Naytibas and the dangerous work involved, she was about to give up, until she met EVE, with whom she shared what she knew."
+   ],
+   [
+    "t",
+    "With the given information, EVE uncovered a secret lodging facility in the Flooded Commercial Sector, where a statue of a Siren stood. In truth, there was nothing special about the Siren's song. All it did was turn the lights on and play a song. In other words, it was a place of respite."
+   ],
+   [
+    "t",
+    "Still, though it might seem worthless, a short break could be worth more than any other treasure, especially in this ruined, awful world."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": ""
+ },
+ {
+  "id": "sleeping-beauty",
+  "name": "Sleeping Beauty",
+  "kind": "Request",
+  "log": [],
+  "reward": "Gold x1400"
+ },
+ {
+  "id": "stolen-treasure",
+  "name": "Stolen Treasure",
+  "kind": "Side",
+  "log": [],
+  "reward": ""
+ },
+ {
+  "id": "strange-signal",
+  "name": "Strange Signal",
+  "kind": "Request",
+  "log": [
+   [
+    "t",
+    "Beep. A strange signal is being detected from a connection device abandoned at the Scrap Yard."
+   ],
+   [
+    "t",
+    "It may be faulty or defective, and I need someone to investigate."
+   ],
+   [
+    "t",
+    "Please examine the device and determine if anything unusual has occurred."
+   ],
+   [
+    "t",
+    "I wish to build a sustainable and constructive relationship with the people of Xion. Beep, beep."
+   ],
+   [
+    "o",
+    "Investigate the Connection Device at the Scrap Yard"
+   ],
+   [
+    "t",
+    "Head back to the Bulletin Board in Xion and report the results."
+   ],
+   [
+    "o",
+    "Return to the Bulletin Board and report the results"
+   ],
+   [
+    "t",
+    "At the request of D1G-g2r, I investigated a neglected connection device at the Scrap Yard."
+   ],
+   [
+    "t",
+    "Once it powered on, the damaged device began to malfunction and displayed strange information."
+   ],
+   [
+    "t",
+    "Since the connection device itself showed no particular issues, I considered the request complete. However, I decided it might be wise to investigate the strange data further."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": "Micro Coil x30   Micro Motor x60   Micro Drive x120"
+ },
+ {
+  "id": "stubbornness",
+  "name": "Stubbornness",
+  "kind": "Side",
+  "log": [
+   [
+    "t",
+    "Barry, who runs Barry's, is a bit of an eccentric when it comes to cooking. What he wants is essentially useless: fish. Try to find some for him."
+   ],
+   [
+    "o",
+    "Get some fish (0/3)"
+   ],
+   [
+    "t",
+    "Got the fish. Barry will love them."
+   ],
+   [
+    "o",
+    "Sell the fish you got to Barry (0/3)"
+   ],
+   [
+    "t",
+    "A strange shop in Xion's marketplace. The store's owner, Barry, shrivels in shock when he sees EVE. To EVE, \"cooking\" is nothing but processing a corpse a resources – a very strange deed. Barry is disappointed and ask her to help him cook."
+   ],
+   [
+    "t",
+    "When EVE hands Barry the fish, which are useless to her, he explains to her why he does what he does."
+   ],
+   [
+    "t",
+    "Barry finds it unfortunate that people prioritize only efficiency and usefulness after Xion went into hardship. He thinks it's because essential functions are now performed by machines, not people. Thus, Barry is trying to preserve culture to the best of his ability."
+   ],
+   [
+    "t",
+    "Though she found him odd at first, EVE comes to appreciate Barry's efforts. Barry seems happy to know that he taught the angel something new."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": ""
+ },
+ {
+  "id": "taboo",
+  "name": "Taboo",
+  "kind": "Side",
+  "log": [],
+  "reward": ""
+ },
+ {
+  "id": "the-fish-of-legends",
+  "name": "The Fish of Legends",
+  "kind": "Request",
+  "log": [
+   [
+    "t",
+    "In my father's journal, I read about the Whale Shark, a legendary fish. He wrote that the fish is as big as a house. He had not seen it himself, but he heard it from Clyde, who witnessed the gigantic fish."
+   ],
+   [
+    "t",
+    "After learning of its existence, catching the Whale Shark became my father's sole purpose. He even set aside his responsibilities as a scavenger to fulfill his goal."
+   ],
+   [
+    "t",
+    "If Whale Sharks are prospering out there, it means the Earth is healing, right? That’s why my father was after the huge fish – to give hope to the people of Xion. Even though I share the same goal, I know that I'm not a good enough fisher to catch it."
+   ],
+   [
+    "t",
+    "If someone catches a Whale Shark, please scan it and send the data to me."
+   ],
+   [
+    "t",
+    "[Memo]"
+   ],
+   [
+    "t",
+    "According to the journal, only the Fantastic Bait can lure Whale Sharks."
+   ],
+   [
+    "o",
+    "Catch a Whale Shark"
+   ],
+   [
+    "t",
+    "Excluding Naytibas, Whale Sharks are the largest organic life forms on earth. Their existence is proof that the Earth is healing."
+   ],
+   [
+    "t",
+    "I proved the existence of Whale Sharks as my client requested. I hope this news spreads to Xion and gives hope to others."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": "Gold x7000"
+ },
+ {
+  "id": "the-king-of-the-tunnel",
+  "name": "The King of the Tunnel",
+  "kind": "Side",
+  "log": [
+   [
+    "t",
+    "Cedric wants an energy source. Find the Hypertube in the Great Desert."
+   ],
+   [
+    "o",
+    "Investigate the Hypertube Entrance"
+   ],
+   [
+    "t",
+    "Arrived at the Hypertube. Search the inside to see if there is still a salvageable energy source."
+   ],
+   [
+    "o",
+    "Investigate the cargo"
+   ],
+   [
+    "t",
+    "Found an Old-style Fusion Cell. Bring it to Cedric."
+   ],
+   [
+    "o",
+    "Talk to Cedric"
+   ],
+   [
+    "t",
+    "Cedric is acting suspiciously. Investigate the Fusion Drive near Cedric's shop."
+   ],
+   [
+    "o",
+    "Control the Fusion Drive"
+   ],
+   [
+    "t",
+    "Cedric, a Scavenger, runs a stall at the back of the market. He tries to give the usual cold shoulder to EVE, but this time he tells her a story."
+   ],
+   [
+    "t",
+    "The most important thing in Xion is energy. If you want to use energy for yourself, you have to get a power source from outside. Cedric reveals that he has set his sights on the Hypertube in the Great Desert. It is very likely that something valuable is hidden there, but no Scavenger has ever dare to search such a dangerous place."
+   ],
+   [
+    "t",
+    "Following up on what she learned, EVE enters the Hypertube. The facility appears to be intact, but most of the tube is destroyed and lost. EVE is then thrown out of the broken Hypertube."
+   ],
+   [
+    "t",
+    "The cargo transferred to the place must have met the same fate, as they are found damaged and abandoned… EVE searches the cave for the item Cedric asked for. For better or worse, she successfully finds an old-style Fusion Cell."
+   ],
+   [
+    "t",
+    "When she returns to Xion and shows Cedric what she found, he gets excited. Adam notices the Fusion Drive behind Cedric and points it out, making Cedric nervous. EVE places the fusion cell in the Fusion Drive. Then, a screen connected to it turns on to reveal someone's face. Cedric finally shares the truth: he wanted to see his dead wife again."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": ""
+ },
+ {
+  "id": "the-last-wine",
+  "name": "The Last Wine",
+  "kind": "Request",
+  "log": [
+   [
+    "t",
+    "I went to Barry's storage room and saw three bottles of wine on display there. He said they were for the memorial service."
+   ],
+   [
+    "t",
+    "Clearly, they weren't there a couple days ago, and he won't tell me where he got them. What a greedy little jerk!"
+   ],
+   [
+    "t",
+    "I have to go to the Cradle soon. Before that, I want to take a nice, long sip of that smooth and sour elixir."
+   ],
+   [
+    "t",
+    "If any Scavengers see this request note, bring me a bottle of Chateau Moulac. You won’t be disappointed with the rewards. Thanks."
+   ],
+   [
+    "o",
+    "Retrieve Chateau Moulac in Eidos 7"
+   ],
+   [
+    "t",
+    "Head back to the Bulletin Board in Xion and report the results."
+   ],
+   [
+    "o",
+    "Return to the Bulletin Board and report the results"
+   ],
+   [
+    "t",
+    "I was able to retrieve the bottle of wine requested by the client from the flooded Petelos Plaza."
+   ],
+   [
+    "t",
+    "I don't know why bottles of liquid are so popular among the people of Xion."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": "Gold x2000"
+ },
+ {
+  "id": "the-scavengers-story",
+  "name": "The Scavenger's Story",
+  "kind": "Side",
+  "log": [],
+  "reward": ""
+ },
+ {
+  "id": "the-words-of-mother-sphere",
+  "name": "The Words of Mother Sphere",
+  "kind": "Side",
+  "log": [],
+  "reward": ""
+ },
+ {
+  "id": "time-for-revenge",
+  "name": "Time for Revenge",
+  "kind": "Request",
+  "log": [
+   [
+    "t",
+    "My everything… My beloved son was killed by Naytibas in the Wasteland Great Canyon a while ago."
+   ],
+   [
+    "t",
+    "I have nothing else to live for. I can’t close my eyes without seeing those monsters that killed my son."
+   ],
+   [
+    "t",
+    "The monsters that killed my son are called \"Hedgeboars.\" Anyone, please kill 10 of them."
+   ],
+   [
+    "t",
+    "I beg of you, avenge the death of my son."
+   ],
+   [
+    "o",
+    "Defeat Hedgeboars in the Wasteland (0/10)"
+   ],
+   [
+    "t",
+    "Head back to the Bulletin Board and report the results."
+   ],
+   [
+    "o",
+    "Return to the Bulletin Board and report the results"
+   ],
+   [
+    "t",
+    "The client lost a son to a Hedgeboar."
+   ],
+   [
+    "t",
+    "I avenged the client by hunting Hedgeboars roaming around the Wasteland."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": "Gold x5000"
+ },
+ {
+  "id": "urgent-information",
+  "name": "Urgent Information",
+  "kind": "Side",
+  "log": [],
+  "reward": ""
+ },
+ {
+  "id": "where-is-the-fantastic-bait",
+  "name": "Where is the Fantastic Bait?",
+  "kind": "Request",
+  "log": [
+   [
+    "t",
+    "I will reward you handsomely if you leave information here about the Fantastic Bait."
+   ],
+   [
+    "t",
+    "[Memo]"
+   ],
+   [
+    "t",
+    "1. Fill in 20 entries of the Fishing Codex by catching 20 different fish, and visit Clyde."
+   ],
+   [
+    "t",
+    "2. Gain information about the Fantastic Bait from Clyde."
+   ],
+   [
+    "t",
+    "3. Visit Roxanne, the info dealer in Xion."
+   ],
+   [
+    "t",
+    "4. Purchase the information about the Fantastic Bait from Roxanne."
+   ],
+   [
+    "t",
+    "[Memo]"
+   ],
+   [
+    "t",
+    "When will I get the reward?"
+   ],
+   [
+    "t",
+    "I will track you down to the end of the world if it means I can get that reward out of you."
+   ],
+   [
+    "t",
+    "[Memo]"
+   ],
+   [
+    "t",
+    "The client drowned himself while fishing at the Plant in the Wasteland."
+   ],
+   [
+    "t",
+    "I got my reward by liquidating the client's assets."
+   ],
+   [
+    "t",
+    "Whoever finds the Fantastic Bait can have the rest of his fortune."
+   ],
+   [
+    "o",
+    "Find the Fantastic Bait"
+   ],
+   [
+    "t",
+    "Head back to the Bulletin Board in Xion and report the results."
+   ],
+   [
+    "o",
+    "Return to the Bulletin Board and report the results"
+   ],
+   [
+    "t",
+    "I was able to find the Fantastic Bait by combining the clues in the memos left by my client."
+   ],
+   [
+    "t",
+    "However, I still don't know where to use the Fantastic Bait."
+   ],
+   [
+    "t",
+    "I bet Clyde knows."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": "Gold x6000"
+ },
+ {
+  "id": "wifes-water-tank",
+  "name": "Wife's Water Tank",
+  "kind": "Request",
+  "log": [
+   [
+    "t",
+    "Now that I retired from the Sentinels, all I have left is my wife's fish tank."
+   ],
+   [
+    "t",
+    "Looking at the fish tank lessens the pain of losing my wife. However, this morning, I found one of the Porcupinefish dead in the tank. It saddens me to see that only one Porcupinefish remains to swim in the tank."
+   ],
+   [
+    "t",
+    "Can anyone get me a Porcupinefish? I will reward you handsomely. Please note that Porcupinefish love Small Shrimp."
+   ],
+   [
+    "o",
+    "Catch a Porcupinefish"
+   ],
+   [
+    "t",
+    "Head back to the Bulletin Board in Xion and report the results."
+   ],
+   [
+    "o",
+    "Return to the Bulletin Board and report the results"
+   ],
+   [
+    "t",
+    "The client, a retired Sentinel, has only one important thing left in his life: his wife's water tank."
+   ],
+   [
+    "t",
+    "He said looking at the pair of fish swimming in the tank lessens the pain of losing his wife."
+   ],
+   [
+    "t",
+    "Maybe he's projecting himself and his wife onto the fish in the water tank. There's nothing sadder than reminiscing one's happy past."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": "Gold x2000   Vitcoin x4"
+ },
+ {
+  "id": "wisdom-puzzle",
+  "name": "Wisdom Puzzle",
+  "kind": "Request",
+  "log": [
+   [
+    "t",
+    "Oh! You’re pretty good. Should I give you a harder puzzle to solve?"
+   ],
+   [
+    "t",
+    "37#21 = 928"
+   ],
+   [
+    "t",
+    "77#44 = 3993"
+   ],
+   [
+    "t",
+    "123#17 = 14840"
+   ],
+   [
+    "t",
+    "71#6 = ?"
+   ],
+   [
+    "o",
+    "Solve the puzzle"
+   ],
+   [
+    "t",
+    "The second puzzle from the client took a little more time to figure out. I solved it after figuring out the intricate pattern behind the numbers and symbols."
+   ],
+   [
+    "s",
+    "Complete"
+   ]
+  ],
+  "reward": "Gold x1000"
+ }
+]

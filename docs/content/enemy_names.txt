@@ -1,0 +1,67 @@
+Aid Drone
+Boarlet
+Broken Droid
+Creeper
+Kokeshi
+Lesser Lurker
+Mite
+Mutated Mite
+Skulling
+Tentacle
+Test Subject
+Thornhead
+Barnacle
+Battle Droid
+Beholder
+Cannon Guardian
+Cocoon
+Cricket Boomer
+Cricket Butcher
+Cricket Slasher
+Defiler
+Dozer
+Droid
+Guard Turret
+Guardian
+Heavy Droid
+Heavy Guardian
+Hedgeboar
+Hive
+Houndborg
+Hydra
+Infector
+Lesser Behemoth
+Lump
+Lurker
+Machine Hive
+Mutated Boarlet
+Mutated Creeper
+Mutated Defiler
+Mutated Hydra
+Old Droid
+Sentryborg
+Skull Berserker
+Skull Fighter
+Skull Gunner
+Skull Trooper
+Turret Droid
+Waster
+Abaddon
+Behemoth
+Belial
+Brute
+Corrupter
+Democrawler
+Juggernaut
+Karakuri
+Maelstrom
+Stalker
+Demogorgon
+Gigas
+Orcal
+Raven
+Tachy
+Unidentified Naytiba
+Adam
+Elder Naytiba
+Providence

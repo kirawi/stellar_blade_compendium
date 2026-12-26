@@ -1,0 +1,591 @@
+{
+ "a-gift-for-a-fishing-maniac": {
+  "notice": [
+   "My father was the best Scavenger and a fishing maniac. I'm sharing some interesting information I found in his diary.",
+   "There is a hidden cave nearby the Solar Tower in the Wasteland. It used to be a fishing spot only my father knew. On his last fishing day, he dropped by the cove and left a gift for fellow fishing maniacs. If you're a fishing maniac like him, you can become the owner of this gift.",
+   "The passcode for the chest is 0508. Good luck finding it."
+  ],
+  "report": [
+   "I found Fishing Data inside the chest. They were collected by your father. It's nice to be acknowledged as a fellow fishing maniac. Thanks."
+  ],
+  "log": [
+   "There's a hidden cave near the Solar Tower in the Wasteland.",
+   "I was able to gather Fishing Data from the pool of clean water inside. Now I can fish better, thanks to the data.",
+   "I look forward to catching more fish in the future."
+  ]
+ },
+ "an-unforgettable-fish-dish": {
+  "notice": [
+   "My father, who was the best Scavenger, was also crazy about fishing. He used to fish at the brooks nearby the exit from Xion to the Wasteland.",
+   "Whenever he came back from fishing, he used to cook me some of the Channel Catfish he caught on his own. Though the fish looked ugly, its chewy, soft texture and sumptuous taste is unforgettable.",
+   "I'd like you to catch one for me. I want to cook Channel Catfish using what I learned from my father.",
+   "Using Wriggling Insects as bait is best for catching Channel Catfish."
+  ],
+  "report": [
+   "How can someone cook with this slippery fish? I can't even imagine what the result will be like."
+  ],
+  "log": [
+   "This mission made me realize why people of Xion cook, which I consider wasteful and inefficient.",
+   "It's because the resulting food releases substances that remind you of memories connected to that food.",
+   "I came to the conclusion that it won't affect me, since I never had cooked food back in the Colony."
+  ]
+ },
+ "cat-photo-exhibition": {
+  "notice": [
+   "Announcement from Lucid Dream, Xion's premier photography club:",
+   "We're hosting the ultimate photography event for our new members!",
+   "Cats have been spotted all around Xion, and your task is to take photos of them!",
+   "Do cats actually live in the cold city.",
+   "Check your Data Bank after accepting this request.",
+   "A special reward awaits the one who sends us the photographs of all the cats!",
+   "[Note]",
+   "Camera owners automatically become members of Lucid Dream!"
+  ],
+  "report": [
+   "I've sent you all the cat photos. Take a look. I have one question, though: Who created these heartwarming paintings scattered around this cold city? It must have been quite a challenge to do so without drawing attention."
+  ],
+  "log": [
+   "I joined the event hosted by Lucid Dream, the sole photography club in Xion. My mission was to photograph cats throughout the city, but I stumbled upon cat paintings instead of real cats.",
+   "Amidst the cold cityscape, these paintings felt like the last whispers of Hope remaining in Xion."
+  ]
+ },
+ "find-the-cat": {
+  "notice": [
+   "Isn't it interesting that cats still exist in this wreckage of a world?",
+   "Everyone thinks I'm lying, but I'm not! A cute cat as black as the night was wandering around Barry's shop",
+   "But it looked tired, sick, and scared.",
+   "I want to find that black cat and take care of it. Please help me find out where it is."
+  ],
+  "report": [
+   "I found the black cat. But, um, I think it went to see Mother Sphere first."
+  ],
+  "log": [
+   "EVE has seen data on cats.",
+   "Over 300 million of them were bred on Earth in the distant past.",
+   "They were all thought to be extinct, which made it exciting news to hear there's one in Xion. Near Barry's shop, there was the black cat that the client mentioned, but it only lay there helplessly, cold to the touch."
+  ]
+ },
+ "fish-research": {
+  "notice": [
+   "On land, the only organic life forms are humans and Naytibas.",
+   "However, there are a variety of life forms underwater. I'm talking about fish. Aren't fish organic life forms? I'm researching how to turn organic life forms into energy.",
+   "If I succeed, I will be able to channel the energy I get from the fish to Body Cells. Though one fish may yield a very small amount of energy, it won't be a problem if I learn how to breed them.",
+   "This one Scavenger used to breed Halibuts near the clock tower in Eidos 7. I need some Halibut to use as samples. Can anyone catch some for me?",
+   "To catch Halibut, you might want to purchase Fish Slice Bait and Fishing Data from Clyde at the Oasis."
+  ],
+  "report": [
+   "I caught a Halibut for you. I hope you succeed in breeding them."
+  ],
+  "log": [
+   "The client is researching about how to transfer an organic lifeform's energy into a Body Cell. To continue their research, they must be able to breed fish. Though the chance of success is low, I'd like to applaud their endeavors for the sake of Xion."
+  ]
+ },
+ "generous-drop-pod": {
+  "notice": [
+   "Scavengers, have you heard?",
+   "An Angel visiting Xion has defeated the Alpha Naytiba Gigas of Eidos 7. Now that the Alpha Naytiba is gone, we can access the drop pod.",
+   "Of course, other Naytibas might interrupt. However, Scavengers are no strangers to that risk.",
+   "Whoever gets there first can claim the drop pod's advanced parts. Alright, get going."
+  ],
+  "report": [
+   "Only the shell of the drop pod remains. There's nothing useful left, so you can just delete this request."
+  ],
+  "log": [
+   "Lily's drop pod was targeted by Scavengers.",
+   "When I arrived, only the drop pod's shell and a pair of earrings remained."
+  ]
+ },
+ "legions-secret-stash": {
+  "notice": [
+   "We are publishing the information on the Legion's secret stash extracted from the Eidos 7 map data.",
+   "Find and investigate BAR 99 on Silent Street.",
+   "The passcode for the secret stash is 1228."
+  ],
+  "report": [
+   "I'll make good use of the items from the secret stash. Let me know if you have any other info on them."
+  ],
+  "log": [
+   "I was able to find the Legion's secret stash when I returned to Eidos 7.",
+   "Each item is a super valuable resource.",
+   "I feel like I owe the Legion for these."
+  ]
+ },
+ "like-butterflies": {
+  "notice": [
+   "Announcement from Lucid Dream, Xion's premier photography club.",
+   "We're hosting a photography event for our new members!",
+   "Butterflies have been spotted in the Wasteland, and your task is to take photos of them!",
+   "How do you find butterflies in the vast Wasteland?",
+   "Check your Data Bank after accepting the request.",
+   "A special reward awaits the one who sends us the photographs of all the butterflies!",
+   "[Note]",
+   "Camera owners automatically become members of our club."
+  ],
+  "report": [
+   "I've sent you all the butterfly photos. I have a question. I haven't encountered anyone else who owns a camera. Are we the only members of the club?"
+  ],
+  "log": [
+   "I joined an event hosted by Lucid Dream, a photography club. The event aimed to find butterflies in the Wasteland and photograph them.",
+   "I participated in hopes of encountering real butterflies, which I had only seen in documents. However, all I found in the Wasteland were drawings of butterflies painted by the event organizer."
+  ]
+ },
+ "looking-for-my-brother": {
+  "notice": [
+   "My name is Melina.",
+   "I'm looking for my younger brother Aaron. I have a reward for anyone who finds him.",
+   "He's of average height, kinda plain-looking.",
+   "He's really nice. He used to live in a small warehouse in upper Xion, hauling junk around the Scrap Plains.",
+   "The Sentinels say that Aaron is “under investigation,” and refuse to help find him.",
+   "I don't think the Sentinels are even capable of finding him…",
+   "But I'm out of options, so here I am, putting this up on the bulletin board.",
+   "If you see this, please help."
+  ],
+  "report": [
+   "It's unfortunate that I have to deliver the bad news. It would have been nice to clear up the misunderstanding."
+  ],
+  "log": [
+   "A man named Aaron was being chased by the Sentinels. He fled to the Wasteland and went missing.",
+   "His sister says he's been framed, but the truth will never be revealed now that he is dead."
+  ]
+ },
+ "lost-device": {
+  "notice": [
+   "Hello! Not too long ago, I lost a device with my precious journal in the caves on the way to the Wasteland.",
+   "It's very precious to me, so I need to find it!",
+   "Since it's my diary, you can't read it. Ever! Never ever!!!"
+  ],
+  "report": [
+   "It's been submerged in water, so I checked the contents to see if it was working properly. And, um... Well, sorry."
+  ],
+  "log": [
+   "I was able to recover the client's device, which fell into the water.",
+   "While I was checking the device, I got a peek into the client's…peculiar tastes."
+  ]
+ },
+ "lurker-hunt": {
+  "notice": [
+   "Lately, Lurkers hiding in the sand have been frequently attacking Scavengers.",
+   "The Sentinel Captain Mann has been ignoring our requests for help, using the excuse that he doesn't have enough manpower even though Scavengers go through the Great Desert, even when it's dangerous, to get supplies for the Sentinels.",
+   "We're on our own for this, so we're looking for a hunter who can take out the Lurkers. Five should be enough.",
+   "No evidence is required, as we'll be keeping a close eye on you.",
+   "We'll provide plenty of compensation if you can solve this problem."
+  ],
+  "report": [
+   "Was that enough to resolve your problem? Just leave a memo to me if you need more of those Lurkers taken care of."
+  ],
+  "log": [
+   "Lurkers like to hide in the sand and attack people.",
+   "The hunt for Lurkers was a success, and the Scavenger's worries were resolved, as requested."
+  ]
+ },
+ "missing-husband": {
+  "notice": [
+   "My husband is an engineer who did maintenance on the Cradle. He suddenly quit his job without saying anything.",
+   "There's not much time left in his Body Cell, so I tried to be understanding, but he refused to enter the Cradle until the very end. He never told me why.",
+   "My husband hasn't come home for several days. I looked everywhere but couldn't find him. I need to find him before his Body Cell runs out.",
+   "He can't have left Xion. If you know anything about my husband Matthew's whereabouts, please leave me a message."
+  ],
+  "report": [
+   "It's unfortunate that I have to deliver bad news. Matthew has chosen death over the Cradle. You can find Matthew in an alley near the Last Gulp."
+  ],
+  "log": [
+   "There are many missing people in Xion.",
+   "Many of them are found dead.",
+   "Just like the client's husband, Matthew."
+  ]
+ },
+ "missing-wife": {
+  "notice": [
+   "My wife Donna is missing. Someone saw her heading out to the Wasteland, but that only makes me nervous.",
+   "My wife always hated leaving Xion.",
+   "Why would she think to leave now? It just feels…so ominous.",
+   "Please help me find my wife. She can't have gone very far."
+  ],
+  "report": [
+   "I'll leave Donna's Memorystick. Oh, and Amanda's Memorystick too. If you're Chris, you're responsible for their deaths."
+  ],
+  "log": [
+   "The client's wife, found at the border of the Wasteland, was nothing more than a cold corpse.",
+   "Next to her body was the body of another woman. The client seems to be responsible for the death of both of these women."
+  ]
+ },
+ "photography-club": {
+  "notice": [
+   "A camera is a device that immortalizes moments into everlasting images.",
+   "These images are known as photos.",
+   "They hold a much deeper significance than mere visuals, encapsulating the essence of people and landscapes.",
+   "I have a camera awaiting its rightful owner.",
+   "Do you want it?",
+   "Accept the request and view the photo sent to your Data Bank.",
+   "Take a photo at the same spot, and then I'll give you ownership of the camera."
+  ],
+  "report": [
+   "I sent you a photo of Memory Square. Thanks for the camera."
+  ],
+  "log": [
+   "A camera is a device that captures moments in time and preserves them as images. These same scene can be depicted differently depending on the angle, lighting, and distance. It's very easy to operate and portable.",
+   "I should capture as many photos of Earth as possible and bring them back to the Colony."
+  ]
+ },
+ "pisces": {
+  "notice": [
+   "Announcement from Lucid Dream, Xion's premier photography club:",
+   "We're receiving an overwhelming number of membership requests, all thanks to your passionate participation!",
+   "To show our gratitude, we're hosting another event to beat the heat!",
+   "You'll be photographing fish swimming in the Great Desert.",
+   "Fish in a sandy desert?",
+   "Well, surprise, surprise! The desert was once a vast sea before the Final War.",
+   "Accept the request and check your Data Bank.",
+   "Remember, a special reward awaits the one who sends us the photographs of all the fish!"
+  ],
+  "report": [
+   "I've sent you all the fish photos. You couldn't have possibly painted all those fish in the Great Desert yourself.",
+   "Anyway, I hope more events are coming."
+  ],
+  "log": [
+   "In this event, I was tasked with finding fish paintings and photographing them in the Great Desert.",
+   "How could someone possibly paint fish while avoiding Naytibas in the Great Desert? The event organizer must be a trained specialist."
+  ]
+ },
+ "precious-treasure": {
+  "notice": [
+   "By the time you read this, I will already be asleep in the Cradle. It's called the Cradle, but isn't it more like a tomb?",
+   "I'm writing this, because before I left for the Cradle, I hid one of my most precious treasures in a box. Whoever finds it will become the owner of that treasure. But wouldn't it be boring to just tell you where it is?",
+   "Find the abandoned yellow bus on the Collapsed Overpass in the Great Desert. I moved the box there. Good luck on your journey."
+  ],
+  "report": [
+   "I found the treasure box you hid. It was a bit unexpected. Was it a Nano Suit used by the Legion? When you wake up and see this message, I'd love to hear about it."
+  ],
+  "log": []
+ },
+ "recruit-passcode-specialists": {
+  "notice": [
+   "When I was exploring the Wasteland to look for resources, I found a strange place: a ship smack in the middle of the Wasteland.",
+   "Inside were many suspicious-looking containers, one of which was locked with some kind of passcode.",
+   "It looked like some people had made this place their hideout. After an initial investigation, I discovered it was a place where \"Followers\" would gather to pray.",
+   "Putting faith in religion at a time like this? Geez. Why waste your time praying when you could be scavenging?",
+   "Anyway, further investigation is needed. If there's a passcode specialist out there, come take a look. If there's something useful inside, it's a blessing for Xion. If not, oh well."
+  ],
+  "report": [
+   "No items were remaining. But those prayers... whose words were they?"
+  ],
+  "log": [
+   "Those who faithfully believed in Mother Sphere were scattered throughout the Wasteland, the Great Desert, and all over the world.",
+   "In their desperation, they called out the name of their god, and took their secrets to the grave…",
+   "I investigated their hideout and paid my respects."
+  ]
+ },
+ "scarlet-and-volts-situation": {
+  "notice": [
+   "I was certain I got on the elevator, but when I opened my eyes, I found myself stuck upside down in what looked like a junkyard. Can you imagine how I felt, my mademoiselle? It's the first time I've been upside down like that since… Hmm? My memory's a bit fuzzy. Has that really happened before? Never mind, forget I said anything—I was merely thinking out loud.",
+   "Anyway, as I lay there, a loud barking snapped me out of it. It was Volt, causing a scene after being caught by some box-shaped robot. I dealt with the thing in one swift strike and rescued Volt.",
+   "From there, things just took a weird turn. Volt and I somehow made it back to the elevator, and only then did I realize we had escaped with nothing but our lives, having lost all our important belongings.",
+   "I won't bore you with the details, so I'll cut to the chase. I've concluded that the box robots are suspicious. I'm sure they're the ones who took everything we lost.",
+   "That said, I can't just go around slashing every robot I see. So, I had Volt sniff out a few suspicious ones for us.",
+   "The first one is supposedly down in the chaotic canyon north of the Wasteland. Seek out the place, and if you find something like a hat, do bring it back. Volt will be with you to lend a hand."
+  ],
+  "report": [],
+  "log": [
+   "At Scarlet's request, I tracked down the drone that had stolen the item and, after a bit of commotion, managed to retrieve the military cap.",
+   "It didn't seem particularly special, but the emblem embedded on it carried a faint sense of nostalgia.",
+   "For a moment, I glanced down, wondering what someone else might think if they saw the symbol of the 7th Airborne Squad engraved on my nano suit."
+  ]
+ },
+ "scarlet-and-volts-predicament": {
+  "notice": [
+   "I've been trying to figure out how I ended up here, but I'm at a loss.",
+   "Truth is, I had just finished chasing and capturing Volt, and then took the elevator back to the outpost. Nothing out of the ordinary up until that point…",
+   "Now I'm just hoping the elevator will take me back to the outpost again.",
+   "At a time like this, a drink would be just the thing I need—though this really isn't the best time for it. If it were a better time, I'd offer my mademoiselle one as well, but alas.",
+   "Forgive me for rambling. The second box robot seems to be located near a cliff overlooking some strange ruins in the Wasteland. Seek out the place, and if you find a can or any other items, bring them back. Volt here will help you."
+  ],
+  "report": [],
+  "log": [
+   "After an unexpected confrontation with the drone that had stolen the item, I recovered the can of sparkling water.",
+   "It was hard to make sense of the claim that it would help you lose weight. The concept doesn't seem to hold water, given that no one has ever seen it work.",
+   "What also bothered me was that the can was very similar to the electrolyte solution cans scattered across the Wasteland. It's probably just a coincidence, but who knows?"
+  ]
+ },
+ "scarlet-and-volts-plight": {
+  "notice": [
+   "Although I've asked you to retrieve various lost items, none of them belong to me—and therein lies the problem.",
+   "This story goes back to when I was chasing after Volt.",
+   "The rascal was running around causing trouble and, in his mischief, bit into a package that My Lord had carefully hidden to gift the mademoiselles. He did it on impulse, and once he realized someone was chasing him, he instinctively started running and causing a ruckus.",
+   "He ended up bolting straight to the surface, and, in trying to catch him, I got caught up in the mess.",
+   "I managed to grab Volt and snatch the package back, thinking it was all over, but…no such luck.",
+   "So, about that third robot, my mademoiselle. Volt caught a scent of something near the ruins past the remnants of a tunnel north of the desert. If you find something that looks like a parasol, be sure to carefully bring it back to me. I'm counting on you."
+  ],
+  "report": [],
+  "log": [
+   "At Scarlet's request, I tracked down the drone that had stolen the item. There were some issues, but I successfully recovered Dorothy's Parasol.",
+   "The color and quality of the product gave the impression it was a luxury item. I figured it was meant to make the user feel as if they were somehow more valuable.",
+   "However, the explanation that it was a sun-protection device didn't make sense to me. It made me realize that someone might look at my Bloodedge, gear, or exospine, hear their purpose explained, and still not fully understand what they do."
+  ]
+ },
+ "scarlet-and-volts-circumstance": {
+  "notice": [
+   "I'm not exactly sure what happened when I got here.",
+   "All I know is that I was on the elevator, heading back to the outpost with Volt and a gift bundle in hand.",
+   "As soon as the doors closed, there was a loud crash, and the elevator started shaking and swaying in all directions. At first, I thought we were under attack by Raptures, but that wasn't it. Then I thought maybe the elevator had broken down, but I'm not even sure about that.",
+   "Ah, I even wondered if I was drunk and all of this—Volt, the bundle, the elevator—was just a dream. Honestly, that wouldn't be so bad.",
+   "But anyway, what's done is done. So, about the fourth bucket of bolts, my mademoiselle. Volt says it's near the Collapsed Overpass in the center of the Great Desert. Take a look, and if you find a rabbit doll, bring it back. I'm counting on you, my mademoiselle."
+  ],
+  "report": [],
+  "log": [
+   "I tracked down the drone that stole the item at Scarlet's request. There were some complications, but I successfully recovered the rabbit doll.",
+   "I admit, I don't fully understand the significance of these items, but I came to terms with the fact that it's something precious to its owner.",
+   "And for some reason, I'm starting to think that it would suit Lily well. After all, Lily has a habit of attaching her name to everything, whether it's “Lily” or “Artemis,” as a way of showing some sort of affection."
+  ]
+ },
+ "scarlet-and-volts-quagmire": {
+  "notice": [
+   "I found myself in an unexpected bind, but it doesn't seem all that bad. After all, I met a friend.",
+   "Oh, was I being too forward? I thought we had a thing going on, my mademoiselle…",
+   "In truth, I never imagined I'd run into another swordfighter in such a strange place. But I believe that good blades can recognize each other. Wouldn't you agree?",
+   "Ah, I'm not even drunk, but there I go again, blabbering away. Anyway, my mademoiselle, I'll tell you my last request.",
+   "The final box robot seems to be emitting a scent near the intersection in the southern area of the Great Desert. Go take a look, and if you find the Commander Doll, I'd appreciate it if you could recover it for me. I'm counting on you."
+  ],
+  "report": [],
+  "log": [
+   "I tracked down the drone that stole the item at Scarlet's request, and successfully recovered the commander doll with no major issues.",
+   "I understood that they have a culture of creating items based on their commander and showing respect for them. The idea is interesting, but I couldn't help but think it would make more sense to show respect directly to the source.",
+   "If Tachy were made into a soft item like this…a logical error might arise from this line of thinking, so I think I'll stop fantasizing about that for now."
+  ]
+ },
+ "secret-request": {
+  "notice": [
+   "Look, you know the good stuff, right? Those little drops that twinkle all green. Shhh. Those Orcal jerks can't find out about this.",
+   "I know it's forbidden. But so what if, you know, while I'm overclocking my brain, it, uhh...fizzles? Or goes totally kaput? Or—oh, whatever. Anyway, why do they have to get in our way like this? We need a little bit of happiness to survive in this godforsaken wasteland, don't we?",
+   "If you bring me some drops, I'll give you a crazy reward. But don't get caught. Got it?"
+  ],
+  "report": [],
+  "log": []
+ },
+ "simple-puzzle": {
+  "notice": [
+   "Oh, I'm so bored! Won't someone please play with me?",
+   "What shall we play?",
+   "How about this? I'll give you an easy puzzle, and you try to solve it!",
+   "If you enter the correct answer into the input device installed at the elevator leading to the Presence Chamber, I'll give you a prize!",
+   "No wild guesses, okay?",
+   "4@7@8 = 285684",
+   "9@3@5 = 271542",
+   "6@2@7 = 121426",
+   "5@6@7 = ?"
+  ],
+  "report": [
+   "The puzzle is easy once you get the pattern. Is there anything harder?"
+  ],
+  "log": [
+   "A client posted a puzzle out of boredom.",
+   "There was a hidden pattern within the puzzle, which consisted of numbers and symbols."
+  ]
+ },
+ "sleeping-beauty": {
+  "notice": [
+   "Hello. I've been told that someone might pick up my request if I posted it here.",
+   "It's been over three years since my beloved wife went into the Cradle. Is she still sleeping peacefully?",
+   "I would like to check it out for myself, but I can't get close to the Cradle for…reasons. You don't need to know to do this job, right?",
+   "Would you check on my wife's condition for me? I'll send you her name. I hope she's doing okay…"
+  ],
+  "report": [
+   "I think she's sleeping soundly. Uh... And she said to run and not to come find her. Not really sure what that's supposed to mean."
+  ],
+  "log": [
+   "It has been three years since the client's wife fell asleep in the Cradle.",
+   "The client wanted me to check if she is doing okay.",
+   "It was a simple request, which could be done very easily, but… Why did the client's wife leave a message saying to run away and not look for her?"
+  ]
+ },
+ "source-of-the-nightmare": {
+  "notice": [
+   "Roxanne told me that sometimes Angels come to fulfill requests. I hope an Angel comes to help me.",
+   "I've been having nightmares every night since the operation in Matrix 11. Whenever I close my eyes, I can see the Skulls crushing Jerome's head and tearing Natasha to pieces.",
+   "The only way to get rid of a nightmare is to get rid of the source.",
+   "Dear Angel, can you deal with the Skulls roaming around Matrix 11?",
+   "I think 10 should be enough to end my nightmares."
+  ],
+  "report": [
+   "I dealt with the Skulls. I hope you don't have any more nightmares..."
+  ],
+  "log": [
+   "The client said they suffer from nightmares every night.",
+   "I wiped out Skulls roaming around Matrix 11 to remove the source of the nightmares."
+  ]
+ },
+ "strange-signal": {
+  "notice": [
+   "Beep. A strange signal is being detected from a connection device abandoned at the Scrap Yard.",
+   "It may be faulty or defective, and I need someone to investigate.",
+   "Please examine the device and determine if anything unusual has occurred.",
+   "I wish to build a sustainable and constructive relationship with the people of Xion. Beep, beep."
+  ],
+  "report": [],
+  "log": [
+   "At the request of D1G-g2r, I investigated a neglected connection device at the Scrap Yard.",
+   "Once it powered on, the damaged device began to malfunction and displayed strange information.",
+   "Since the connection device itself showed no particular issues, I considered the request complete. However, I decided it might be wise to investigate the strange data further."
+  ]
+ },
+ "the-diarys-revenge": {
+  "notice": [
+   "No way! They seriously peeked into someone's private diary?!",
+   "I'll never forgive those a*$%#les for reading MY secret thoughts!",
+   "Stupid, boorish troglodytes! Find whoever did it and kill them!",
+   "Burn their Memorystick to cinders!"
+  ],
+  "report": [],
+  "log": []
+ },
+ "the-fish-of-legends": {
+  "notice": [
+   "In my father's journal, I read about the Whale Shark, a legendary fish. He wrote that the fish is as big as a house. He had not seen it himself, but he heard it from Clyde, who witnessed the gigantic fish.",
+   "After learning of its existence, catching the Whale Shark became my father's sole purpose. He even set aside his responsibilities as a scavenger to fulfill his goal.",
+   "If Whale Sharks are prospering out there, it means the Earth is healing, right? That's why my father was after the huge fish – to give hope to the people of Xion. Even though I share the same goal, I know that I'm not a good enough fisher to catch it.",
+   "If someone catches a Whale Shark, please scan it and send the data to me.",
+   "[Memo]",
+   "According to the journal, only the Fantastic Bait can lure Whale Sharks."
+  ],
+  "report": [
+   "Here's the data I got from scanning a Whale Shark. It's the largest life form that exists on Earth, excluding Naytibas. Now, it's up to you to spread hope to the people of Xion."
+  ],
+  "log": [
+   "Excluding Naytibas, Whale Sharks are the largest organic life forms on earth. Their existence is proof that the Earth is healing.",
+   "I proved the existence of Whale Sharks as my client requested. I hope this news spreads to Xion and gives hope to others."
+  ]
+ },
+ "the-last-wine": {
+  "notice": [
+   "I went to Barry's storage room and saw three bottles of wine on display there. He said they were for the memorial service.",
+   "Clearly, they weren't there a couple days ago, and he won't tell me where he got them. What a greedy little jerk!",
+   "I have to go to the Cradle soon. Before that, I want to take a nice, long sip of that smooth and sour elixir.",
+   "If any Scavengers see this request note, bring me a bottle of Chateau Moulac. You won't be disappointed with the rewards. Thanks."
+  ],
+  "report": [
+   "I brought the last wine. Have a nice, wine-induced dream."
+  ],
+  "log": [
+   "I was able to retrieve the bottle of wine requested by the client from the flooded Petelos Plaza.",
+   "I don't know why bottles of liquid are so popular among the people of Xion."
+  ]
+ },
+ "time-for-revenge": {
+  "notice": [
+   "My everything… My beloved son was killed by Naytibas in the Wasteland Great Canyon a while ago.",
+   "I have nothing else to live for. I can't close my eyes without seeing those monsters that killed my son.",
+   "The monsters that killed my son are called \"Hedgeboars.\" Anyone, please kill 10 of them.",
+   "I beg of you, avenge the death of my son."
+  ],
+  "report": [
+   "Someday, all Naytibas will be wiped out from the Earth.",
+   "Please live on, for the sake of your son. He would've wanted it as well."
+  ],
+  "log": [
+   "The client lost a son to a Hedgeboar.",
+   "I avenged the client by hunting Hedgeboars roaming around the Wasteland."
+  ]
+ },
+ "valuable-cargo": {
+  "notice": [
+   "I left my cargo behind in the middle of the Scrap Plains in the Wasteland, because of a damn Naytiba.",
+   "I still can't move my left leg, so I'm putting out a request for someone to get it back for me.",
+   "The cargo contains parts that are needed to maintain and repair the Cradle.",
+   "It can be found in the Oil Storage Facility in the Scrap Plains."
+  ],
+  "report": [
+   "The box was completely empty. Someone probably stole all the cargo, or it was simply a bait to lure me in."
+  ],
+  "log": [
+   "I successfully retrieved the cargo the client left behind in the Wasteland, but the cargo was empty.",
+   "Someone must have stolen it."
+  ]
+ },
+ "where-is-the-fantastic-bait": {
+  "notice": [
+   "I will reward you handsomely if you leave information here about the Fantastic Bait.",
+   "[Memo]",
+   "1. Fill in 20 entries of the Fishing Codex by catching 20 different fish, and visit Clyde.",
+   "2. Gain information about the Fantastic Bait from Clyde.",
+   "3. Visit Roxanne, the info dealer in Xion.",
+   "4. Purchase the information about the Fantastic Bait from Roxanne.",
+   "[Memo]",
+   "When will I get the reward?",
+   "I will track you down to the end of the world if it means I can get that reward out of you.",
+   "[Memo]",
+   "The client drowned himself while fishing at the Plant in the Wasteland.",
+   "I got my reward by liquidating the client's assets.",
+   "Whoever finds the Fantastic Bait can have the rest of his fortune."
+  ],
+  "report": [
+   "The Fantastic Bait was underwater in the Plant. It's where the original client was found dead. I have one question for the person who left the last memo. How are you so certain that the original client drowned to death? Maybe you're the culprit?"
+  ],
+  "log": [
+   "I was able to find the Fantastic Bait by combining the clues in the memos left by my client.",
+   "However, I still don't know where to use the Fantastic Bait.",
+   "I bet Clyde knows."
+  ]
+ },
+ "wheres-the-item": {
+  "notice": [
+   "It's past the date that Frank promised.",
+   "There's only one reason why a Scavenger who left for the Great Desert would be late: a Naytiba probably got him.",
+   "I need a Scavenger who can retrieve the items I asked Frank to get. I'll give double the reward that I promised Frank.",
+   "Find Frank's body in the Great Desert. His bag will probably be nearby. I don't know if it'll help, but Frank used a route close to the overpass that has a lot of boxes filled with explosives.",
+   "He said bombs were safer than Naytibas. Anyway, you should take a look around there."
+  ],
+  "report": [
+   "I found Frank's bag. I'll leave it here. I also found a body that's presumably Frank's, but his Memorystick was badly damaged. I'll leave the coordinates here, in case it helps."
+  ],
+  "log": [
+   "Frank's items that the client requested were discovered in the vicinity of an overpass in the Great Desert.",
+   "Frank's Memorystick had been caught in an explosion and was badly damaged.",
+   "I could only retrieve the bag and deliver it to the client."
+  ]
+ },
+ "wifes-medicine": {
+  "notice": [
+   "Yesterday my wife developed a fever, and it's hard for her to even breathe.",
+   "I think she caught the sand disease from all of the contaminated sand from the Great Desert accumulating in her body. It's an awful disease that hardens the organs if you wait too long to get treatment.",
+   "I need medicine to cure my wife. There's a high chance that there's some sand disease medicine in Matrix 11's Survivor Sector.",
+   "I don't have much, but I'll give you what I have if you can bring me the medicine."
+  ],
+  "report": [
+   "I brought the medicine for the sand disease. I hope it will help treat your wife's illness."
+  ],
+  "log": [
+   "The client's wife caught the sand disease.",
+   "It is a terrible disease that hardens the organs if you don't treat it quickly enough.",
+   "Luckily, I was able to find the necessary medicine in Matrix 11."
+  ]
+ },
+ "wifes-water-tank": {
+  "notice": [
+   "Now that I retired from the Sentinels, all I have left is my wife's fish tank.",
+   "Looking at the fish tank lessens the pain of losing my wife. However, this morning, I found one of the Porcupinefish dead in the tank. It saddens me to see that only one Porcupinefish remains to swim in the tank.",
+   "Can anyone get me a Porcupinefish? I will reward you handsomely. Please note that Porcupinefish love Small Shrimp."
+  ],
+  "report": [
+   "I brought you the fish you asked for. I hope it helps you cope with your wife's passing."
+  ],
+  "log": [
+   "The client, a retired Sentinel, has only one important thing left in his life: his wife's water tank.",
+   "He said looking at the pair of fish swimming in the tank lessens the pain of losing his wife.",
+   "Maybe he's projecting himself and his wife onto the fish in the water tank. There's nothing sadder than reminiscing one's happy past."
+  ]
+ },
+ "wisdom-puzzle": {
+  "notice": [
+   "Oh! You're pretty good. Should I give you a harder puzzle to solve?",
+   "37#21 = 928",
+   "77#44 = 3993",
+   "123#17 = 14840",
+   "71#6 = ?"
+  ],
+  "report": [
+   "The puzzle was interesting, and the prize was a nice bonus. I hope there's more."
+  ],
+  "log": [
+   "The second puzzle from the client took a little more time to figure out. I solved it after figuring out the intricate pattern behind the numbers and symbols."
+  ]
+ }
+}

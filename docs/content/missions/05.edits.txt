@@ -1,0 +1,10 @@
+<<<
+The name shown is only “Engineer”.
+===
+The only name given is “Engineer”.
+>>>
+<<<
+in the shadow under the ship. “So, you're ready to go?”
+===
+in the shadow under the ship. “So, you're ready to go?” he asks.
+>>>

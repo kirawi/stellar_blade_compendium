@@ -1,0 +1,82 @@
+<<<
+In both missions it is day, the air is full of brown-gold dust, and distant houses fade into it.
+===
+By day the air is full of brown-gold dust, and distant houses fade into it.
+>>>
+<<<
+No moving cars, animals or crowds were seen.
+===
+There are no moving cars, animals or crowds.
+>>>
+<<<
+**The plan** *(from the game's map; “north” is the top of the map)*.
+===
+**The plan** *(“north” is the top of the map)*.
+>>>
+<<<
+It is the only way that the story shows to the Presence Chamber and, behind that, the Cradle.
+===
+It is the only known way to the Presence Chamber and, behind that, the Cradle.
+>>>
+<<<
+ *(Measured in the video.)*
+===
+>>>
+<<<
+ *(the characters do not name it here; the mission log does)*
+===
+ *(the characters do not name it here)*
+>>>
+<<<
+ *(The player saves time and jumps over the railing.)*
+===
+>>>
+<<<
+ *(Nobody in the scene says its name; the name comes from files.)*
+===
+ *(Nobody in the scene says its name.)*
+>>>
+<<<
+ *(This line is only in the unnamed captions of other recordings; it is most likely Rael, who is known for saying this to EVE.)*
+===
+ (most likely Rael, who often says this to EVE)
+>>>
+<<<
+17. “What? No way.” *(No name could be read on this line; the picture shows Lily.)*
+===
+17. Lily: “What? No way.”
+>>>
+<<<
+“But is... Is there really no other way to reach the nest?” *(name not read; the picture shows EVE)*
+===
+“But is... Is there really no other way to reach the nest?”
+>>>
+<<<
+ Liam turns out later, in a side quest, to belong to a secret group that is against Orcal.)*
+===
+)*
+>>>
+<<<
+“Don't bother me. Mind your own business.” *(speakers not confirmed)*
+===
+“Don't bother me. Mind your own business.”
+>>>
+<<<
+ *(The words on it cannot be read.)*
+===
+>>>
+<<<
+Then: “Let's try again.” *(Other recordings also have “Now, focus.”)* After the last one: “Perfect!” *(How many shots EVE misses is the player's doing.)*
+===
+Then: “Let's try again.” After the last one: “Perfect!”
+>>>
+<<<
+*(Lily calls out to EVE; the player may stop or not)*
+===
+*(Lily calls out to EVE; stopping is optional)*
+>>>
+<<<
+EVE's answer is not given.
+===
+EVE's answer is not heard.
+>>>

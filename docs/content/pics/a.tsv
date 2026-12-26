@@ -1,0 +1,310 @@
+36	scene:1.1	The fleet of white, whale-shaped carriers hangs above the curve of the Earth, against black space
+60	scene:1.1	Beams from the surface cut through the fleet, and carriers burn and break apart in low orbit
+126	scene:1.1	A stricken carrier falls nose first through green-grey clouds, trailing fire
+192	scene:1.2,person:tachy	Tachy stands in the torn opening of the pod, lit by the orange sky, and looks in
+204	scene:1.2,person:tachy	Tachy’s black-gloved hand drags EVE out of the pod in a splash of clear liquid
+216	scene:1.2,person:eve	A ring of white light passes over EVE and draws her green fighting suit onto her body
+222	scene:1.3,place:star-descent	A giant Naytiba, taller than the ruined towers, breathes fire on the horizon beyond the beach
+276	scene:1.3,enemy:beholder,person:tachy	A Beholder, grey and sinewy with a glowing red head, looms over Tachy
+282	scene:1.3,enemy:beholder	A Beholder stalks forward through a shallow pool among the burning wreckage
+330	scene:1.3,enemy:thornhead	EVE closes with a Thornhead, its spiked tail curling over its brown body, before a fire
+312	scene:1.3,person:tachy	Tachy, long dark hair loose, turns a stern look on EVE, who has stopped with pain
+294	scene:1.3,enemy:thornhead	EVE dashes in as a spiked Thornhead swings round on the sand
+390	scene:1.4,enemy:brute	The Brute squats across the yard, a mound of flesh between two red cores like fists
+462	scene:1.4,person:tachy	With fire behind her, Tachy looks hard at EVE and reminds her that the mission is unfinished
+468	scene:1.4,place:star-descent	The wrecked yard burns beneath the towering hull of the crashed carrier
+444	scene:1.4	EVE stands alone before the blazing wreck, reading what is left of the squad’s life signs
+516	scene:1.5,enemy:brute	The huge Brute rears over EVE, a red machine core glowing at the end of each arm
+522	scene:1.5,enemy:brute	EVE slashes past one of the Brute’s great red cores while the yard burns
+552	scene:1.5,person:tachy	Tachy lays a hand on EVE’s shoulder and tells her that she fought well
+570	scene:1.5,place:star-descent	Tachy holds EVE by the arm as they walk slowly among the fires of the yard
+618	scene:1.6,enemy:raven	The black-winged Naytiba rises out of the smoke, gold-faced, its ragged wings spread wide
+654	scene:1.6,enemy:raven	The winged Naytiba holds Tachy close, its long gold blade driven through her
+660	scene:1.6,person:tachy	Run through by the blade, Tachy turns her head and tells EVE to get out
+906	scene:1.7,person:adam	In EVE’s memory, a masked man leans down from a hoverbike and reaches for her wrist
+900	scene:1.7	EVE lies barely conscious on the ground beside the feathers of the great wing
+1302	scene:1.7	In a narrow metal room thick with cables, Adam works over EVE’s damaged body frame
+1320	scene:1.8,person:adam	EVE, sword in hand, faces Adam across the narrow room as they first speak
+780	scene:2.1,place:eidos-7	A colossal broken statue towers over the drowned roofs of Eidos 7 in the murk
+792	scene:2.1	EVE holds up her gloved hand and feels the rain of Earth for the first time
+774	scene:2.1,place:eidos-7	A giant seated statue rests among overgrown houses on Silent Street
+732	scene:2.1	The Tetrapod comes down through the rain on four glowing engines
+852	scene:2.2,place:eidos-7	EVE stands still in the street to watch the front of a building collapse
+828	scene:2.2	A dead soldier of the Legion lies half buried in the rubble of a store
+882	scene:2.3	A Legion camp glows among tall ferns, a small island of light in the dark street
+894	scene:2.3	EVE wakes from her dream in the camp chair, her eyes wide
+972	scene:2.3,place:eidos-7	EVE crosses a fallen steel girder high over a torn street
+1044	scene:2.4	EVE holds the Fusion Cell, a clear cylinder streaming green light
+1026	scene:2.4,place:eidos-7	A rusted yellow car with one lamp still burning stands on the wet road
+1038	scene:2.4,person:drone	Adam’s Drone hovers close, its single white lamp lit in the dim street
+1104	scene:2.4	Creatures on long, jointed legs burst up through the broken asphalt in a shower of stones and dust
+1128	scene:2.5,place:eidos-7	EVE hangs from a bar high on a house front, beside big red Russian letters
+1212	scene:2.5,place:eidos-7	The street ahead has split apart, leaving a wide chasm of broken slabs
+1194	scene:2.5,place:eidos-7	EVE stands at an old piano in the dim, ruined library, with full shelves on both sides
+1290	scene:2.6,place:eidos-7	EVE sits at the Supply Camp in the Parking Tower, beside vending machines and a lit stove
+1308	scene:2.6	By the stove, EVE listens as Adam says what repairing her has cost him
+1338	scene:2.6,person:eve	EVE lifts her head and promises that she will repay him
+1374	scene:2.7,enemy:abaddon	Abaddon stands on the wet roof, its two horns closed into a ring above its body
+1434	scene:2.7,enemy:abaddon	Abaddon rears close, horned ring and thorned blade sharp against the dark sky
+1398	scene:2.7,enemy:abaddon	EVE fights Abaddon at close quarters on the rooftop car park
+1446	scene:2.7,enemy:abaddon	Abaddon’s body splits open from below in a spray of dark blood
+1464	scene:2.7	Wet and tired, EVE says that it was not an Alpha Naytiba
+1506	scene:2.8,place:eidos-7	Beyond the roof’s edge, a stretch of the city lies flooded beside an old transport line
+1716	scene:2.8,place:eidos-7	EVE searches an old yellow car in an overgrown street lit by low sun
+1758	scene:2.8	Under black water, a dead soldier still kneels before a rusted door
+1788	scene:2.8,place:eidos-7	EVE swims through a drowned passage below a sign reading Entrance
+1848	scene:2.8	In the red light of the camp chair, EVE says what the Colony teaches about Earth
+1698	scene:2.8,enemy:dozer	EVE fights a Dozer on the road, its wide flat head swinging above her
+1944	scene:2.9,place:eidos-7	The old blue monorail car marked Eidos VII glides into the station out of the haze
+2004	scene:2.9,place:eidos-7	A colossal stone woman with one arm raised stands beside the monorail track in golden light
+2028	scene:2.9,place:eidos-7	Drowned towers of the city stretch away into a pale golden haze
+1974	scene:2.9,person:tachy	In memory, Tachy’s face lies sideways, close, with open eyes
+2076	scene:2.10,place:eidos-7	The old plaza is now a lake, with a stone giant standing in the water
+2184	scene:2.10,enemy:guardian	Guardians of cracked stone and flesh close round EVE before the shuttered fronts
+2244	scene:2.10	At the camp EVE asks the Drone why Adam saved her
+2358	scene:2.10,place:eidos-7	A great clock stands against the brown sky beside EVE and the Drone
+2412	scene:2.10,place:eidos-7	EVE hangs from a cable over a deep, overgrown gap between broken buildings
+2448	scene:2.10,place:eidos-7	EVE stands at the locked gate of a club under its lit blue sign
+2376	scene:2.10,enemy:creeper	A Creeper stands on its long, thin legs in the wet, overgrown grass
+2694	scene:2.11,place:eidos-7	A tall clean door bearing the Eidos mark opens into the Hall of Records
+2730	scene:2.11	A huge curved screen of small panels looms at the far end of the Hall
+2832	scene:2.11	EVE stands at the ringed Hyper Drive in the middle of the Hall
+2838	scene:2.11,person:drone	With the Drone beside her, EVE turns away from the drive with the Hyper Cell
+2634	scene:2.11,place:eidos-7	The tall victory monument rises over the Hall of Records among ruined blocks
+2904	scene:2.12,enemy:corrupter	The Corrupter charges, its head a mass of black needles glowing poison green
+2940	scene:2.12,enemy:corrupter	EVE faces the Corrupter as its needle head bristles and drips in the street
+2952	scene:2.12,enemy:corrupter	EVE swings her blade into the Corrupter amid a burst of green slime
+3060	scene:2.13,place:eidos-7	A colossal stone figure stands among tall cranes over the ruins of the Construction Zone
+3468	scene:2.13,place:eidos-7	EVE and the Drone stand at the broken edge, looking over towers lost in golden haze
+3456	scene:2.13,place:eidos-7	EVE stands in somebody’s old home, with books and shelves still in place
+3198	scene:2.13,place:eidos-7	A Supply Camp with a red vending machine sits among the dusty steel of the building site
+3312	scene:2.13,enemy:cricket-slasher	A tall, thin Cricket Slasher stands in the glare of a bare upper floor before EVE
+3612	scene:2.13,place:eidos-7	EVE walks out along steel beams laid across the wide drop
+3384	scene:2.13,enemy:cricket-slasher	A tall, thin Cricket Slasher strides at EVE among the rubble and broken walls
+3702	scene:2.14	In the dark of the sewers, points of light rise round EVE beside a pale dead body
+3846	scene:2.14,place:eidos-7	Water pours into a round, mossy shaft deep under the city
+3750	scene:2.14,enemy:barnacle	A pale, crusted Barnacle advances on EVE in a dripping underground hall
+3762	scene:2.14,enemy:barnacle	EVE faces a Barnacle hunched behind its great rounded shield
+3936	scene:2.14	EVE wades up a tunnel towards a square of daylight
+3954	scene:2.15,place:eidos-7	An old Drop Pod lies half sunk in the red-brown earth of the crater
+4038	scene:2.15,place:eidos-7	EVE halts before the wrecked pod of the 5th Airborne Squad in the bowl of the crater
+4104	scene:2.16,enemy:gigas	Gigas, a stony giant with a spiked wheel for a head, raises two burning fists
+4086	scene:2.16,enemy:gigas	The huge stone body of Gigas lumbers towards EVE across the crater floor
+4116	scene:2.16,enemy:gigas	EVE clings to the spiked wheel of Gigas and tears it open
+4164	scene:2.16,person:drone	EVE holds up the first Alpha Core, a dark red ball, before the Drone
+4236	scene:2.17,person:lily	Lily salutes smartly and reports as Engineering Support of the 5th Airborne Squad
+4218	scene:2.17,person:lily	Lily, freckled, with short red-brown hair, answers that the distress signal was hers
+4242	scene:2.17,person:lily	Lily drops the salute and tells EVE that she can just call her Lily
+4260	scene:2.18	EVE, Adam and Lily stand together in the cabin of the Tetrapod for the first time
+4302	scene:2.18,person:adam	Adam tells the two women that other survivors live in a city
+4368	scene:2.18,person:eve	EVE says that she will come, but wants to hear Orcal before she decides
+4404	scene:2.18,place:eidos-7	The Tetrapod flies off between two broken towers into the glare of the sun
+4434	scene:3.1,place:xion	Xion appears below, a mass of rust-brown buildings heaped on a rock inside a deep canyon
+4458	scene:3.1,place:xion	Daylight falls through a tall crack in the cliff onto the stacked roofs of Xion as the Tetrapod descends
+4482	scene:3.1,place:xion	The Tetrapod settles on its round platform with engines blazing in clouds of smoke
+4518	scene:3.1,person:adam	Adam turns on the walkway and tells EVE that there is no time for breaks
+4572	scene:3.2,place:xion	Memory Square from above, the great dark sphere on its trunk of cables in an empty paved circle
+4566	scene:3.2,place:xion	Tiers of balconies and shacks rise over an empty street in the lower town
+4560	scene:3.2,place:xion	An empty bar, one stool lying on its side before the dark counter
+4608	scene:3.2,person:lily	Lily looks round at the shuttered streets of Xion
+4692	scene:3.3,person:royal-guards	Rael, in a red mask and gold cape, guards the door with her glowing blade
+4620	scene:3.3,person:adam	Adam looks back below the red sign of the Underground Lift
+4644	scene:3.3,place:xion	The dark red lift sinks through a shaft filled with red smoke
+4866	scene:3.4,place:xion,person:orcal	The Presence Chamber from above: Orcal in a pool of light among books, candles and plants
+4764	scene:3.4,person:orcal	Orcal, bald and white-bearded, his body joined to cables, looks up at his guests
+4800	scene:3.4,person:orcal	Orcal holds the glowing red Alpha Core close to his face and studies it
+4722	scene:3.4,person:lily	Lily gazes up in wonder as she enters the Presence Chamber
+4980	scene:3.5,place:xion	EVE stands before the great white sphere of the Hyper Drive while Lily and Adam watch
+5016	scene:3.5,place:xion	A long narrow bridge leads through the darkness of the Cradle to the glowing Hyper Drive
+4974	scene:3.5	EVE pushes the Hyper Cell into the orange-lit socket of the Hyper Drive
+4998	scene:3.5,person:adam	Adam explains that the people behind the lights sleep because there is no energy
+5076	scene:3.6,person:mann	Mann, broad and armoured behind a grinning red mask, breaks into the talk
+5136	scene:3.6,person:mann	Mann stands with arms crossed and says that it will not be easy
+5112	scene:3.6,person:orcal	Orcal, a hand on his chest, tells of a ruin in the Wasteland called Altess Levoire
+5196	scene:3.7,person:lily	Lily, hands on hips, does not look convinced that Mann is friendly
+5226	scene:3.7,place:xion	Adam, EVE and Lily part ways on the cobbles at the edge of the square
+5244	scene:3.8,place:xion	EVE walks alone past a café with small tables on a worn cobbled street
+5268	scene:3.8,place:xion	EVE crosses a quiet, dusty street of Xion towards the parts stores
+5280	scene:3.9,person:kaya	Kaya, a shy girl with long hair and an army coat, faces the Angel
+5286	scene:3.9,place:xion,person:kaya	EVE and Kaya talk across the cluttered bench of Sisters’ Junk
+5340	scene:3.9,person:kaya	Kaya touches her hair and looks down, too embarrassed to ask for help
+5394	scene:3.9,place:xion	Sisters’ Junk, a corner crowded with tools, engine parts, old screens and a generator
+5460	scene:3.10,person:drone,person:lily	Drone 2.0 folds round EVE’s arm as a gun while Lily looks on with pride
+5484	scene:3.10,person:lily	Lily throws her arm into the air and calls the upgrade an evolution
+5496	scene:3.10	EVE tries the new gun, a burst of fire leaping from the Drone on her arm
+5616	scene:3.11,place:xion	The safehouse workshop, once a car wash, under its faded painted signs
+5556	scene:3.11,person:adam	Adam lowers his head and admits that the Tetrapod is not ready to leave
+5574	scene:3.11,person:eve	EVE decides that she will go ahead on foot
+5670	scene:4.1,place:wasteland	Flat-topped mesas stretch into the haze, with the thin tower of the Orbit Elevator beyond them
+5676	scene:4.1,place:wasteland,person:drone	EVE stands among red rocks and dead branches with the Drone at her shoulder
+5736	scene:4.2,place:wasteland	The Solar Tower rises from a ring of gleaming panels in the desert
+5706	scene:4.2,place:wasteland	EVE stands at a supply camp under a red cliff, its vending machine dark
+6102	scene:4.2b,place:wasteland	EVE runs down a sandy path past a roadside stop with a faded sign, among red rock stacks
+6180	scene:4.2b,place:wasteland	EVE walks along a broken stretch of motorway high above the canyon floor
+5976	scene:4.2b,enemy:hedgeboar	EVE fights a heavy Hedgeboar with a red, spiked bundle where its face should be
+5964	scene:4.2b,enemy:hedgeboar	A broad, heavy Hedgeboar waits under the red cliffs as EVE approaches
+6138	scene:4.2b,place:wasteland	EVE runs along a dusty ridge, with the cranes and dishes of the Scrap Plains behind
+6252	scene:4.3,place:wasteland	A blue sign of thin light burns on a shadowed cliff at the end of the sandy way
+6264	scene:4.3,person:royal-guards	Royal Guard Quiel, red-masked, with a glowing spear and gold cape, bars the way
+6282	scene:4.3,place:altess-levoire	The tall blue sign of Altess Levoire shines on the dark face of the cliff
+6324	scene:4.3,person:royal-guards	Quiel swings her spear in a wide red arc as she duels EVE
+6348	scene:4.3,person:royal-guards	Quiel stands aside after the duel and tells EVE that she has hope
+6378	scene:4.4,place:altess-levoire	EVE stands in a round lift lined with blue screens under the sign of Eidos
+6420	scene:4.4	EVE reaches back for the sword folded in her hair, and it does not answer
+6456	scene:4.4,place:altess-levoire	EVE switches on her torch and walks down a ramp into the dark
+6534	scene:4.5,place:altess-levoire	A purification scanner floods the passage with turquoise light and sweeps over EVE
+6540	scene:4.5,place:altess-levoire	The scanner’s honeycomb turns red as it refuses EVE
+6552	scene:4.5	EVE swings across a dark trench on a hanging rope
+6570	scene:4.5,enemy:test-subject	A red body bag bursts apart against a sealed door marked Eidos
+6588	scene:4.6,place:altess-levoire	Hundreds of blue-lit capsules ring a vast drum, all pointing at the narrow bridge through it
+6606	scene:4.6,place:altess-levoire	EVE walks the narrow bridge between tier upon tier of capsules
+6660	scene:4.6,place:altess-levoire	A lit camp stands before a window where something burns orange behind the glass
+6618	scene:4.6,enemy:test-subject	Red body bags burst into flame on the narrow bridge among the capsules
+6690	scene:4.6b,place:altess-levoire	EVE moves through the dark Security Center, lit blue at its far end by the screens of its control room
+6756	scene:4.6b	EVE stands in the control room over the bloody remains of the creature she has killed
+6810	scene:4.6c,place:altess-levoire	Loose metal panels marked with crosses, circles and triangles hang in a bottomless shaft
+6870	scene:4.6c	EVE crouches with her torch below large black handwriting on the wall: For HUMANS! For LIFE!
+7008	scene:4.6d,place:altess-levoire	Tall specimen tanks and a hanging generator fill the blue, misty preservation lab
+7104	scene:4.6d,place:altess-levoire	A mirrored laser beam strikes the round generator between two rows of specimen tanks
+7020	scene:4.6d,enemy:defiler	A tall, long-limbed Defiler flares yellow as EVE’s shots strike it in a doorway
+7110	scene:4.6d	The Fusion Cell lies on the floor, streaming green light
+7152	scene:4.6e,place:altess-levoire	The round lift sinks past rings of dark capsules while EVE stands in its pool of light
+7164	scene:4.6e,place:altess-levoire	EVE stands on the round lift as it comes down past bands of blue and red light
+7206	scene:4.7,place:altess-levoire	Red laser beams shut EVE into a square in the flooded red light of the lobby
+7242	scene:4.7	Inside the closing lasers, EVE blasts a Naytiba apart at close range
+7230	scene:4.7,enemy:defiler	A Defiler steps through the red laser beams as EVE opens fire
+7176	scene:4.7,place:altess-levoire	A camp glows warm yellow at the foot of the lift, with vending machines and cables
+7308	scene:4.7b,place:altess-levoire	Thick red roots crawl over the walls above EVE on the upper floor
+7326	scene:4.7b,place:altess-levoire	A long corridor choked with knotted growth, black lettering painted on its wall
+7410	scene:4.7c,place:altess-levoire	EVE walks into a vast round air tunnel towards the great fan at its far end
+7416	scene:4.7c	EVE fires down the tunnel at the hub of the turning fan
+7404	scene:4.7c,place:altess-levoire	EVE crosses an orange-lit gangway with red growth clinging to the steel
+7542	scene:4.8,place:altess-levoire	EVE sits by the camp stove in the vapour and speaks to the unseen Elder
+7524	scene:4.8,place:altess-levoire	EVE stands at a camp ringed by great red-lit capsules
+7566	scene:4.9,enemy:maelstrom	Maelstrom hangs on its stalk, a wreath of pale faces and thin arms under the red dome
+7602	scene:4.9,enemy:maelstrom	EVE shoots into the glowing mass of faces that makes up Maelstrom
+7578	scene:4.9,enemy:maelstrom	Orange blisters glow among the bodies of Maelstrom as EVE takes aim
+7614	scene:4.9,enemy:maelstrom,place:altess-levoire	Maelstrom swings its head of fused bodies low over the floor of the capsule dome
+7638	scene:4.9,person:drone	EVE and the Drone find that the Hyper Cell has come through in good condition
+7686	scene:4.10,person:raven	Raven stands as a figure of turquoise light, long-haired and grave, leaving her record
+7722	scene:4.10,person:raven	EVE listens beside the hologram as Raven tells of a war before the Final War
+7656	scene:4.10	A small glowing Legacy disc marked 02 floats in the air
+7800	scene:4.11	EVE stands with her fingers to her forehead after the image has gone
+7812	scene:4.11	EVE asks Adam what he makes of the war nobody told her about
+8088	scene:5.1,place:xion	Lily, Adam and EVE stand before rank upon rank of small lights in the Cradle
+8148	scene:5.1,place:xion	The machine above Orcal draws a buried district in fine white lines above the candles
+8076	scene:5.1,place:xion	EVE sets the second Hyper Cell into the Hyper Drive at the head of the stair
+8058	scene:5.1,person:orcal	Orcal says that his eyes did not deceive him
+8136	scene:5.1,person:mann	Mann, arms folded in his battle harness, tells EVE that she will have her answer
+8214	scene:5.2,place:xion	People stand talking again in a street of Xion with lit shop signs
+8220	scene:5.2,place:xion	A wet alley with a red octopus sign and coloured shop lamps coming back to life
+8232	scene:5.2,person:adam	Adam, pleased, thinks that there will be no more sideways glances
+8280	scene:5.3	The Alpha Signal Meter, a yellow case with a round dial, lies on Lily’s bench
+8292	scene:5.3,person:lily	Lily explains how the meter uses the resonance of the Alpha Core
+8328	scene:5.3,person:lily	Lily asks EVE to turn round and reaches for the green lights on her back
+8310	scene:5.3,person:adam	Adam grins and says that Lily is going to put him out of a job
+8424	scene:5.4,place:xion	The Tetrapod rises from its platform in Xion, engines blazing through the smoke
+8394	scene:5.4,person:lily	Lily clasps her hands, eyes shut, delighted that the meter will be tried at last
+8382	scene:5.4,person:adam	Adam tells EVE that Matrix 11 is an underground facility with a large area to search
+8556	scene:6.1,place:matrix-11	EVE lays her gloved fingers on a huge glowing red advertising screen in the ticket hall
+8448	scene:6.1,place:matrix-11	A broken bridge and ruined platform stand in thick yellow haze above Matrix 11
+8466	scene:6.1	The Tetrapod sinks through yellow haze with its four engines glowing
+8676	scene:6.2,enemy:skulling	A Skulling seen close, slimy brown and gold with curling tentacles
+8670	scene:6.2,enemy:skulling,enemy:skull-trooper	A Skulling sits where a dead man’s head was and raises his body to its feet
+8682	scene:6.2,enemy:skull-trooper	EVE meets the walking corpse on the rails as it advances with its heavy tool
+8646	scene:6.2,place:matrix-11	A dead man in red work clothes leans against a steel platform beside the rails
+8712	scene:6.2,enemy:skulling	EVE cuts into a Skull, the tentacles of its Skulling flailing round her
+8802	scene:6.3,enemy:hive	EVE fires a blue beam into a Hive that blocks a subway carriage from floor to ceiling
+8772	scene:6.3,place:matrix-11	EVE lingers in a dark carriage and wonders how long since a piano sounded here
+8904	scene:6.3,enemy:skulling	EVE fights a large tentacled Skull in a red-lit stretch of tunnel
+8964	scene:6.4,place:matrix-11	Headlights blaze at the end of the tunnel as a runaway subway car bears down
+9072	scene:6.4,place:matrix-11	Great stained gates open on the Landfill, its black water choked with rubbish
+9078	scene:6.4,enemy:skulling	One of the walking dead lunges at EVE in the shallow black water
+9150	scene:6.4	The chest in the black water springs open and lights up before EVE
+9312	scene:6.5,place:matrix-11	Arms spread, EVE walks a single rail over a shaft with no visible bottom
+9258	scene:6.5	EVE kneels beside a dead woman, pale as a doll, propped against the tunnel wall
+9438	scene:6.5	A hanging subway car marked Matrix XI falls away with EVE scrambling on it
+9336	scene:6.5	A dead body walked by a Skulling rises over EVE on the rail bridge
+9546	scene:6.6,place:matrix-11	EVE sits down in the red light of a supply camp beside its vending machine
+9564	scene:6.6	EVE rests with folded arms while Adam and Lily quarrel over who navigates
+9690	scene:6.7,place:matrix-11	On the roof of a derailed train EVE walks beside a stony, empty desert
+9594	scene:6.7,place:matrix-11	A wrecked train lies on the broken bridge, bound with purple growth
+9636	scene:6.7	EVE swings at a Skull crouching on the steel deck of the bridge
+9876	scene:6.7b,place:matrix-11	A camp against a hut front, with fairy lights, a dartboard and a neon sign saying Open
+9786	scene:6.7b,enemy:skull-fighter	A Skull Fighter with a long-shafted blade sprawls towards EVE between steel drums
+9840	scene:6.7b,enemy:hive	A Hive grown across the tunnel flares at its centre
+9918	scene:6.8,enemy:stalker	The Stalker crouches on the rails in a patch of daylight, long arms spread wide
+9966	scene:6.8,enemy:stalker	The Stalker rears up, its hollow sawing head glowing red above EVE
+9930	scene:6.8,enemy:stalker,place:matrix-11	EVE faces the Stalker in the factory-sized Rail Yard, yellow machinery behind it
+10002	scene:6.8,enemy:stalker	EVE rides on the Stalker’s back with her sword driven into it
+10038	scene:6.8b,place:matrix-11	A whole subway car rests high on the yellow arms of a giant vehicle
+10074	scene:6.8b	The washed side of the carriage shows N72R5 in big yellow characters above EVE
+10146	scene:6.9,person:eve	Struck by the scream on the channel, EVE says that the noise is not normal
+10104	scene:6.9	EVE warms herself at the red-lit camp before the sewers
+10164	scene:6.9,person:drone	EVE and the Drone by the vending machine, puzzling over what is happening below
+10248	scene:6.10,place:matrix-11	Shafts of light fall on an ivy-hung sewer hall as EVE looks up at its galleries
+10500	scene:6.10,place:matrix-11	The great sewer hall has become a lake, light falling through the hanging green
+10260	scene:6.10,place:matrix-11	A red-lit lift shutter framed with ivy stands on the far side of the hall
+10302	scene:6.10	EVE fights one of the walking dead knee-deep in the sewer water
+10806	scene:6.11,place:matrix-11	EVE walks a round brick drain lit from both sides
+10662	scene:6.11,enemy:hive	A Hive sprawls with its tentacles across the passage as EVE attacks it
+10686	scene:6.11,place:matrix-11	Raw, fleshy growth has swallowed the wall and part of a gate
+10704	scene:6.11	Two of the walking dead with tentacled heads crowd EVE by a doorway
+10998	scene:6.12,place:matrix-11	A shrine of photographs, flowers and hundreds of candles stands under a hanging lantern
+11016	scene:6.12	Old sepia photographs stand among the melted candles on the table
+11010	scene:6.12,person:eve	EVE bows her head before the candles, a lantern of Memorysticks hanging above
+11022	scene:6.12,person:drone	The Drone hovers above the candle flames as Adam says that he will help
+10902	scene:6.12,place:matrix-11	EVE and the Drone stand in an underground street where people once lived
+11316	scene:6.13,enemy:hive	A great Hive, a knot of red flesh and roots, hangs across the sewer passage
+11424	scene:6.13	EVE stands on a goods lift where three dead soldiers lie
+11460	scene:6.13,enemy:hive	EVE slashes at a Hive that has closed the lift shaft
+11310	scene:6.13,place:matrix-11	Red growth with a pale, swollen mass at its heart covers the walls of the second sewer
+11508	scene:6.14	EVE at the camp by the Temporary Armory, ringed in red light
+11532	scene:6.15,enemy:juggernaut	The Juggernaut, a swollen dead soldier with golden masks for a face, seen close
+11544	scene:6.15,enemy:juggernaut	The huge Juggernaut heaves up from among the piled containers
+11550	scene:6.15,enemy:juggernaut	EVE stands with her sword before the towering Juggernaut on the armoury floor
+11604	scene:6.15,enemy:juggernaut	EVE raises her blade against the Juggernaut and its hammer
+11520	scene:6.15,place:matrix-11	A cone of yellow light falls on the heaped containers of the Temporary Armory
+11832	scene:6.16,place:matrix-11	EVE stands on a stack of yellow containers under a lit Exit sign
+11748	scene:6.16,place:matrix-11	Rail tracks slope down into dark water beneath a red-lit signal frame
+11916	scene:6.16,enemy:hive	A Hive with a glowing, spiked mouth grows among the drowned carriages
+11904	scene:6.16,person:eve	Dripping wet, EVE stands on a gantry and finds the swim a waste of time
+11940	scene:6.16	Under water, EVE finds a drowned soldier beside a green door
+12054	scene:6.17	EVE slides past an iron drum and strikes it as red figures close in
+12042	scene:6.17,place:matrix-11	A heavy door drops shut in the red alarm light and EVE calls it a trap
+12198	scene:6.17,place:matrix-11	The last camp sits between two iron stairways, ringed with red light
+12234	scene:6.17	A flat round disc marked 02, a Legacy of the 2nd Airborne Squad, glows green
+12324	scene:6.18,enemy:tachy	A human figure hangs tangled in cables in golden light
+12372	scene:6.18,enemy:tachy	A helmet with a skull behind its visor closes over the head of the hanging figure
+12486	scene:6.18,enemy:tachy	Tachy’s helmeted form, skull-faced and armoured, rises with blades and tentacles
+12492	scene:6.18,enemy:tachy,person:tachy	Her helmet open, Tachy lies back among metal feathers and swollen growth, her face bare
+12510	scene:6.18,enemy:tachy	Tachy, black metal wings spread and Tachyon Blade glowing, bears down on EVE
+12402	scene:6.18,enemy:tachy	EVE parries Tachy’s long glowing blade in a ring of blue light
+12342	scene:6.18,place:matrix-11	EVE stares, stunned, as she recognises the fallen figure and says Tachy’s name
+12294	scene:6.18,place:matrix-11	A giant machine hangs from the roof of the purification plant, lit from within
+12588	scene:6.19,person:tachy	Tachy, lying in EVE’s arms, smiles faintly and calls her my EVE
+12606	scene:6.19	EVE holds Tachy on the floor of the plant while the Drone hovers over them
+12624	scene:6.19,person:tachy	Tachy asks EVE whether she can send her memories to Mother Sphere
+12660	scene:6.19	The slim black Memorystick lies in EVE’s gloved palm
+12648	scene:6.19	Tachy stretches her hand towards the round light far above, as if it were a star
+12666	scene:6.19	Tachy’s body breaks into black flakes while EVE holds the Memorystick to her chest
+12732	scene:7.1,place:xion,person:orcal	EVE, Lily and Adam stand in the white hall before Orcal among his books
+12750	scene:7.1,person:orcal	Orcal holds Tachy’s Memorystick with his eyes on his hand, deep in thought
+12804	scene:7.1,person:lily	Lily looks towards Orcal with Adam standing behind her
+12762	scene:7.1	EVE’s head comes up as Orcal speaks of black wings
+12786	scene:7.1,person:adam	Adam remarks that Naytibas often find themselves at odds with humans
+12864	scene:7.2	Hard-faced, EVE promises to find the black-winged one and make it pay
+12876	scene:7.2,place:xion	EVE, Adam and Lily stand at the edge of Memory Square after the vow
+12900	scene:7.3,person:lily	Lily throws one arm high and calls that she has been waiting for EVE
+12906	scene:7.3,person:lily	Hands on hips and eyes shut with pride, Lily announces the finished Tachy device
+12918	scene:7.3,person:eve	EVE says that she did not think such a thing was possible
+12930	scene:7.3,person:lily	Lily drops her head bashfully at EVE’s praise
+12972	scene:7.4,person:raven	Adam, EVE and Lily watch the hologram of Raven rise above the workbench
+12984	scene:7.4,person:raven	Raven, transparent and teal, lays a hand on her chest as she speaks
+13014	scene:7.4,person:raven	Raven’s long hair and grave face shimmer in teal light
+13002	scene:7.4,place:xion	The three stand round Lily’s bench in the safehouse as the Legacy plays
+13068	scene:7.4	The palm-sized Legacy tin marked 02 lies dark on the bench
+13116	scene:7.5,person:adam	Adam turns to Lily as she cries blasphemy and sacrilege
+13128	scene:7.5,person:adam	Adam looks sideways, serious, after saying that the truth need not be kind
+13170	scene:7.5	EVE looks up and asks Adam to take her to Abyss Levoire
+13134	scene:7.5,place:xion	The long bridge runs from the safehouse towards the piled buildings of Xion

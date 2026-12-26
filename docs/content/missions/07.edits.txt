@@ -1,0 +1,25 @@
+<<<
+The video goes from black to Xion, and the flight home is not shown.
+===
+The flight home is not shown.
+>>>
+<<<
+**Clothes in the video:** EVE wears the default green Planet Diving Suit (7th). *(This is the player's choice.)* Lily is
+===
+**Clothes:** EVE wears the green Planet Diving Suit (7th). Lily is
+>>>
+<<<
+**When:** whenever EVE comes there; in the video at once.
+===
+**When:** whenever EVE comes there after 7.2.
+>>>
+<<<
+*(It is a game ability. No story scene explains how it works or what the “device” is. Nothing in this scene shows it in use.)*
+===
+How it works, and what the “device” is, is not explained.
+>>>
+<<<
+*(The player can now leave at any time.)* At the foot
+===
+At the foot
+>>>

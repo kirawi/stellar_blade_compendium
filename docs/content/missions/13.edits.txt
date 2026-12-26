@@ -1,0 +1,23 @@
+<<<
+**Enemies on the path:** none. This player met no Naytiba at all between the Tetrapod and the clearing.
+===
+**Enemies on the path:** none.
+>>>
+<<<
+ *(No name is shown for this line. It can only be Lily.)*
+===
+>>>
+<<<
+*(Resting there is the player's choice.)*
+===
+*(Resting there is optional.)*
+>>>
+<<<
+ *(No name is shown for this line, but Raven speaks it in the picture.)*
+===
+>>>
+<<<
+EVE's own attacks, lightning, red bursts and stabs from behind, are the player's choice.
+===
+EVE answers with lightning, red bursts and stabs from behind.
+>>>

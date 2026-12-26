@@ -1,0 +1,236 @@
+<<<
+ *(Its look can be changed by the player. Up to 2.6 this player's Drone has a tall, square-edged head in two halves with thin aerials. From 2.7 on it has the usual rounded, skull-like head with one white lamp in front and a yellow-green ring on the side. Use the rounded one. Two long, jointed limbs hang under it in both cases.)*
+===
+ It has a rounded, skull-like head with one white lamp in front and a yellow-green ring on the side, and two long, jointed limbs hang under it.
+>>>
+<<<
+2. In the unnamed captions of other recordings someone says: “Alright. Area is clear. We need the security code.” *(speaker not confirmed; probably Adam)*.
+===
+2. A voice, probably Adam's, says: “Alright. Area is clear. We need the security code.”
+>>>
+<<<
+*(The box is optional. In another recording a voice remarks on a second box: “There's another supply box over here. Did someone forget to retrieve this? I'm sure there are more supply boxes. It'll help us survive, so look carefully.” Speaker not confirmed; the content points to Adam.)*
+===
+*(The box is optional. At a second one Adam, probably, remarks: “There's another supply box over here. Did someone forget to retrieve this? I'm sure there are more supply boxes. It'll help us survive, so look carefully.”)*
+>>>
+<<<
+*(In other recordings a voice adds: “At least the fusion cell is intact.” Speaker not confirmed; probably Adam.)*
+===
+“At least the fusion cell is intact,” he adds (probably Adam).
+>>>
+<<<
+ *(One recording has a line about here that a Memorystick is fried. Speaker and occasion are not confirmed.)*
+===
+>>>
+<<<
+In the captions the answer is: “This way! There are traces of markers left behind by the Legion.” *(speaker not confirmed; the sense points to Adam)*.
+===
+The answer (probably Adam's) is: “This way! There are traces of markers left behind by the Legion.”
+>>>
+<<<
+ *(This player runs through and does not look at the books, so the library shelves are not clearly seen.)*
+===
+>>>
+<<<
+Adam: “Scan complete!” In the captions he then says that she has to cross here.
+===
+Adam: “Scan complete!” He then says that she has to cross here.
+>>>
+<<<
+4. In the captions the following lines come next *(speakers not confirmed; the sense gives the first to EVE and the second to Adam)*: “I can't reach the ladder. The water level is too low.” “Try using the plank.”
+===
+4. EVE (probably): “I can't reach the ladder. The water level is too low.” Adam (probably): “Try using the plank.”
+>>>
+<<<
+7. The next lines are optional. They come only from the unnamed captions, and the speakers are given by the sense:
+===
+7. The next lines are optional:
+>>>
+<<<
+3. In the captions of three other recordings there is an optional exchange about here: “What was that just now?” “It's a machine that collects relics. It's rare so make sure to hold onto it if you come across one.” *(Speakers not confirmed; probably EVE asks and Adam answers. The machine is not seen in this video.)*
+===
+3. About here there is an optional exchange. EVE (probably): “What was that just now?” Adam (probably): “It's a machine that collects relics. It's rare so make sure to hold onto it if you come across one.”
+>>>
+<<<
+ *(By their look they are Barnacles.)* The game sets no special end to any of these fights.
+===
+ By their look they are Barnacles.
+>>>
+<<<
+ *(In other recordings somebody also says “Great! Let's go back”, speaker not confirmed; it is probably Adam.)*
+===
+ “Great! Let's go back,” says Adam (probably).
+>>>
+<<<
+ *(In this playthrough the first try is wrong; that is only a slip of the player.)*
+===
+>>>
+<<<
+*(Optional, seen only in the captions of other recordings: at one point beside the water there is a control device. The line is: “This must be the control device for the floodgate. You can only activate it with the right credentials. Let's come back later. We have things to do.” Speaker not confirmed, probably Adam.)*
+===
+*(Optional: at one point beside the water there is a control device. Adam (probably): “This must be the control device for the floodgate. You can only activate it with the right credentials. Let's come back later. We have things to do.”)*
+>>>
+<<<
+ *(only partly readable, “ОТТО...”)*
+===
+ that begins “ОТТО...”
+>>>
+<<<
+ *(The fall is this player's; the advice comes in other recordings too.)*
+===
+>>>
+<<<
+**Fights.** All these are ordinary fights, and another story may handle them differently.
+===
+**Fights.**
+>>>
+<<<
+spiked, club-like hand *(a Heavy Guardian, to judge by the wiki)*.
+===
+spiked, club-like hand (a Heavy Guardian).
+>>>
+<<<
+*(Cricket Boomers, to judge by the wiki: they spit and run at EVE to blow themselves up)*
+===
+(probably Cricket Boomers, which spit and run at EVE to blow themselves up)
+>>>
+<<<
+a recorded voice, which the subtitles call only “Announcement”.
+===
+a recorded voice, named only as “Announcement”.
+>>>
+<<<
+ *(perhaps carved or written; not readable)*
+===
+ (perhaps carved or written)
+>>>
+<<<
+*(If the player reaches the generator without it, there is another line in the other recordings: “It looks like the fusion cell's dead. Wait, I'm sensing another fusion cell around here.” Speaker not confirmed; surely Adam. Likewise “We'll need to restore the power.”)*
+===
+*(If she reaches the generator without it, Adam says: “We'll need to restore the power.” And then: “It looks like the fusion cell's dead. Wait, I'm sensing another fusion cell around here.”)*
+>>>
+<<<
+*(In one other recording he adds: “We won't be able to enter without access codes.”)*
+===
+He adds: “We won't be able to enter without access codes.”
+>>>
+<<<
+the data stores of the archive *(this is what they look like; nobody explains them)*.
+===
+apparently the data stores of the archive.
+>>>
+<<<
+The announcement plays all the way. In the subtitles every sentence stands in quotation marks:
+===
+The announcement plays all the way:
+>>>
+<<<
+naked-looking bodies *(Crickets, to judge by the wiki)*
+===
+naked-looking bodies (probably Crickets)
+>>>
+<<<
+- *How this fight goes* (this player). EVE stays close
+===
+- *How the fight goes.* EVE stays close
+>>>
+<<<
+*(In the captions of three other recordings there is a short exchange soon after this, which this player does not trigger: “Should we head down again?” “No, just follow the path and go straight.” Speakers not confirmed; the first is probably EVE and the second Adam.)*
+===
+*(Optional: soon after this there is a short exchange. EVE (probably): “Should we head down again?” Adam (probably): “No, just follow the path and go straight.”)*
+>>>
+<<<
+long blade-like arms and red marks *(Crickets, to judge by the wiki)*
+===
+long blade-like arms and red marks (Crickets)
+>>>
+<<<
+hammer-shaped head *(a Dozer, to judge by the wiki)* guards the lower road. It charges EVE. *This player does not fight it: she jumps over the railing on to the grating, and climbs the ladder.* On the upper road
+===
+hammer-shaped head (a Dozer) guards the lower road. It charges EVE. She jumps over the railing on to the grating and climbs the ladder. On the upper road
+>>>
+<<<
+This player finds it before the panel, and Adam says: “ID card? Let's keep it for now.” In other recordings, the player finds it after the panel, and the line is: “Great! Let's look for the rest.” *(speaker not confirmed; probably Adam)*.
+===
+When she finds it before she has tried the panel, Adam says: “ID card? Let's keep it for now.” When she finds it afterwards, he says (probably): “Great! Let's look for the rest.”
+>>>
+<<<
+“Understood. Loud and clear.” He does not tell her that it is for Xion.
+===
+“Understood. Loud and clear.” He does not say what it is for.
+>>>
+<<<
+She does not ask when that was, although the city fell long before a normal man of his age could have been born *(the game does not comment on this here)*.
+===
+She does not ask when that was.
+>>>
+<<<
+    - In two other recordings there is one more exchange, with no names shown. If EVE stays at the edge, someone asks: “EVE, are you ready to leave?” *(certainly Adam)*. The answer is: “I just wanted to imagine what you were telling me... It's hard to imagine... Let's go.” *(certainly EVE)*.
+===
+    - If EVE stays at the edge, there is one more exchange. Adam asks: “EVE, are you ready to leave?” EVE: “I just wanted to imagine what you were telling me... It's hard to imagine... Let's go.”
+>>>
+<<<
+Small groups are spread through the zone, and the order depends on the player.
+===
+Small groups are spread through the zone, and EVE may meet them in any order.
+>>>
+<<<
+ *(the wiki calls this kind Guardians)*
+===
+ (a Guardian)
+>>>
+<<<
+ *(the wiki lists Cricket Slashers for this mission)*
+===
+ (probably Cricket Slashers)
+>>>
+<<<
+7. **At the gate control,** in two other recordings, someone first says: “We have to open the valve to supply water.” *(speaker not confirmed; the way the captions are divided suggests Adam)*. EVE tries it
+===
+7. **At the gate control,** Adam (probably) first says: “We have to open the valve to supply water.” EVE tries it
+>>>
+<<<
+In other recordings, someone adds at the second valve: “You'll need a key here, too.” *(speaker not confirmed; almost certainly Adam)*.
+===
+At the second valve Adam (almost certainly) adds: “You'll need a key here, too.”
+>>>
+<<<
+ *(this fits the wiki's Barnacle)*. This player is hit once here. At the junction
+===
+ (probably Barnacles). At the junction
+>>>
+<<<
+*(This talk happens only if the player rests here.)*
+===
+*(This talk happens only if EVE rests here.)*
+>>>
+<<<
+The wiki says that there is a cherub's face at the bottom of the wheel. No voice or words from it appear in the subtitles.
+===
+There is a cherub's face at the bottom of the wheel. It speaks no words.
+>>>
+<<<
+How it goes depends on the player. What this recording shows, in order:
+===
+The course of the fight:
+>>>
+<<<
+According to the wiki, it can also leap high and come down on her, throw rocks, and seize her and grind her against the spinning spikes. None of those is clearly visible here *(except for the leap at the start)*.
+===
+It can also leap high and come down on her, throw rocks, and seize her and grind her against the spinning spikes.
+>>>
+<<<
+*(Its use is not explained in this scene.)* The wiki says that the Tetrapod also has a seat and a monitor for controlling the Drone, and an operating table; they are not pointed out here.
+===
+Its use is not explained. The Tetrapod also has a seat and a monitor for controlling the Drone, and an operating table.
+>>>
+<<<
+*(He seems to mean “The truth is...” in 2.16. The game does not show if this is really what he was going to say.)*
+===
+He seems to mean “The truth is...” in 2.16, though it is not clear whether this is really what he was going to say.
+>>>
+<<<
+14. Here the player chooses “Cooperate” or “Do not cooperate”. This player chooses to cooperate, and so do the other recordings used here. *(What Adam says to a refusal is not shown.)* EVE says
+===
+14. Here there is a choice, “Cooperate” or “Do not cooperate”. When she cooperates, EVE says
+>>>

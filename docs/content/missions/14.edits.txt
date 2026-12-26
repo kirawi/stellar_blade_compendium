@@ -1,0 +1,29 @@
+<<<
+ *(The wiki says that the newborns that hatch here soon die.)*
+===
+ The newborns that hatch here soon die.
+>>>
+<<<
+**EVE's outfit** in the video is still the default
+===
+**EVE's outfit** is still the default
+>>>
+<<<
+ The story works the same in any outfit.
+===
+>>>
+<<<
+(In the game the player chooses to sit; the talk comes when she does.)
+===
+*(Sitting down is optional; the talk comes when she does.)*
+>>>
+<<<
+Here the player chooses: take Adam's hand, or “Do not take Adam's hand.”
+===
+Here the choice is made: take Adam's hand, or “Do not take Adam's hand.”
+>>>
+<<<
+> **Canon note.** Adam calls himself the Elder but **never says the name Raphael Marks** here. His Databank entry makes the link, and Mother Sphere's words about her “father” hint at it in one ending. Do not write EVE or Lily hearing it in this scene.
+===
+Adam calls himself the Elder but **never says the name Raphael Marks** here, and EVE and Lily do not hear it. His Data Bank entry makes the link, and Mother Sphere's words about her “father” hint at it in one ending.
+>>>

@@ -1,0 +1,143 @@
+[
+ {
+  "n": 1,
+  "t": "7th Airborne Squad",
+  "area": "Star Descent",
+  "ko": "별의 강림지",
+  "where": "Low orbit, then the Drop Point, a burning beach",
+  "when": "The day before Mission 2",
+  "comms": "An Operator, during the descent only",
+  "d": "EVE comes down from the Colony with the 7th Airborne Squad to kill the Alpha Naytibas, and then the Elder Naytiba. The landing is a slaughter."
+ },
+ {
+  "n": 2,
+  "t": "Scavenger Adam",
+  "area": "Eidos 7",
+  "where": "Eidos 7, a ruined and overgrown city in constant rain",
+  "when": "The day after the landing",
+  "comms": "Adam only. Lily has not been met",
+  "d": "A scavenger has pulled EVE out and repaired her. They have a bargain: he leads her to an Alpha, and she helps him to get a Hyper Cell out of the Hall of Records."
+ },
+ {
+  "n": 3,
+  "t": "Xion",
+  "area": "Xion",
+  "ko": "자이온",
+  "where": "Xion, from the landing platform to the Presence Chamber",
+  "when": "Straight after Mission 2",
+  "comms": "Nobody. All talk is face to face",
+  "d": "EVE was taught that nobody on Earth was left alive. Adam brings her to a city of survivors, and to its leader, Orcal."
+ },
+ {
+  "n": 4,
+  "t": "Altess Levoire",
+  "area": "Wasteland",
+  "where": "The Wasteland, then an underground laboratory of the EIDOS company",
+  "when": "One day in full sun",
+  "comms": "Adam and Lily, both in Xion",
+  "d": "Xion needs a second Hyper Cell. It lies in Altess Levoire, behind a Royal Guard, and with it lies a recording that contradicts what the Colony teaches."
+ },
+ {
+  "n": 5,
+  "t": "Light of Hope",
+  "area": "Xion",
+  "ko": "자이온",
+  "where": "Xion: safehouse, streets, Presence Chamber, Cradle, Memory Square",
+  "when": "Straight after Mission 4",
+  "comms": "Nobody",
+  "d": "The second cell goes into the Hyper Drive. While Orcal looks for the next Alpha, Lily builds a meter that can track it."
+ },
+ {
+  "n": 6,
+  "t": "Alpha Signal",
+  "area": "Matrix 11",
+  "where": "Matrix 11, a subway station first and a bunker later",
+  "when": "Straight after Mission 5",
+  "comms": "Adam and Lily",
+  "d": "EVE goes down by lift into a huge underground rail complex to hunt the second Alpha. She believes that Tachy died on the beach."
+ },
+ {
+  "n": 7,
+  "t": "Hidden Truth",
+  "area": "Xion",
+  "ko": "자이온",
+  "where": "Xion: Presence Chamber, Memory Square, safehouse",
+  "when": "Straight after Mission 6",
+  "comms": "Nobody",
+  "d": "Orcal reads a Memorystick, a second recording is played, and EVE, Adam and Lily quarrel about what it means."
+ },
+ {
+  "n": 8,
+  "t": "Abyss Levoire",
+  "area": "Great Desert",
+  "where": "The Great Desert, then a ruined facility of Eidos Cybernetics below it",
+  "when": "Directly after the quarrel",
+  "comms": "Lily alone inside, until Adam comes back on the line",
+  "d": "A sandstorm brings the Tetrapod down. EVE goes on alone, on foot, to the third Hyper Cell and the third Legacy."
+ },
+ {
+  "n": 9,
+  "t": "Orcal’s Testimony",
+  "area": "Presence Chamber",
+  "where": "Xion: Presence Chamber and safehouse",
+  "when": "Straight after Mission 8",
+  "comms": "Nobody",
+  "d": "EVE and Lily put their question to Orcal, and he answers it."
+ },
+ {
+  "n": 10,
+  "t": "Secret Garden",
+  "area": "Eidos 9",
+  "where": "Eidos 9, a big drowned city, and Lily’s Atelier in the water",
+  "when": "On the way to the Orbit Elevator",
+  "comms": "Adam and Lily, from the Tetrapod",
+  "d": "Lily asks for a detour to the place where she hid after her own squad crashed. Someone is still there."
+ },
+ {
+  "n": 11,
+  "t": "Eye of the Hurricane",
+  "area": "Spire 4",
+  "where": "Spire 4, from the rocky shore up to low orbit",
+  "when": "Straight after Eidos 9",
+  "comms": "Lily alone. She also operates the Drone",
+  "d": "The third Alpha is in space, at the top of the Orbit Elevator. Adam leaves on the way there, and EVE climbs without him."
+ },
+ {
+  "n": 12,
+  "t": "Burning Xion",
+  "area": "Xion",
+  "ko": "자이온",
+  "where": "Xion, by night and the morning after",
+  "when": "Straight after Mission 11",
+  "comms": "Lily, through the Drone",
+  "d": "EVE and Lily fly home as it gets dark, and the city is on fire."
+ },
+ {
+  "n": 13,
+  "t": "Last Fragment",
+  "area": "Wasteland",
+  "where": "A canyon path and the clearing at the door of the Nest",
+  "when": "The same day, in daylight",
+  "comms": "Nobody. Lily walks with EVE",
+  "d": "EVE and Lily go to the Nest alone. Someone is waiting for them in front of the door."
+ },
+ {
+  "n": 14,
+  "t": "Selection of Species",
+  "area": "Nest",
+  "ko": "네스트",
+  "where": "The Nest: egg cavern, dark blue passage, Hall of Life",
+  "when": "As soon as the door opens",
+  "comms": "Nobody else",
+  "d": "Below the door lies one long cave system, and at its end the one whom EVE was sent to kill."
+ },
+ {
+  "n": 15,
+  "t": "EVE Protocol",
+  "area": "Three endings",
+  "where": "The Hall of Life, and what comes after",
+  "when": "At once after the choice",
+  "comms": "—",
+  "d": "The endings begin with EVE’s answer. There are three, and which one follows also depends on whether she went to Eidos 9."
+ }
+]

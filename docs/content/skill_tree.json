@@ -1,0 +1,1007 @@
+{
+ "attack": {
+  "open": "The tree is open from the beginning. The four stages of Onslaught and Incursion, Rush and Assault cost nothing.",
+  "nodes": {
+   "Assault": [
+    -0.249,
+    -0.19,
+    []
+   ],
+   "Ambush": [
+    -0.462,
+    -0.344,
+    [
+     "Assault"
+    ]
+   ],
+   "Chain Charge": [
+    -0.462,
+    -0.597,
+    [
+     "Ambush"
+    ]
+   ],
+   "Beta Energy Theft": [
+    -0.708,
+    -0.279,
+    [
+     "Ambush"
+    ]
+   ],
+   "Beta Energy Recharge I": [
+    0.256,
+    -0.2,
+    []
+   ],
+   "Beta Energy Recharge II": [
+    0.626,
+    -0.252,
+    [
+     "Beta Energy Recharge I"
+    ]
+   ],
+   "Beta Chain": [
+    0.403,
+    -0.531,
+    [
+     "Beta Energy Recharge I"
+    ]
+   ],
+   "Onslaught I": [
+    0.0,
+    0.272,
+    []
+   ],
+   "Onslaught II": [
+    -0.138,
+    0.439,
+    [
+     "Onslaught I"
+    ]
+   ],
+   "Onslaught III": [
+    -0.111,
+    0.62,
+    [
+     "Onslaught II"
+    ]
+   ],
+   "Onslaught IV": [
+    -0.279,
+    0.748,
+    [
+     "Onslaught III"
+    ]
+   ],
+   "Incursion I": [
+    -0.246,
+    0.289,
+    [
+     "Onslaught I"
+    ]
+   ],
+   "Incursion II": [
+    -0.443,
+    0.341,
+    [
+     "Incursion I"
+    ]
+   ],
+   "Incursion III": [
+    -0.567,
+    0.485,
+    [
+     "Incursion II"
+    ]
+   ],
+   "Incursion IV": [
+    -0.767,
+    0.462,
+    [
+     "Incursion III"
+    ]
+   ],
+   "Rush": [
+    0.125,
+    0.531,
+    [
+     "Onslaught I"
+    ]
+   ],
+   "Lightning Rush": [
+    0.18,
+    0.715,
+    [
+     "Rush"
+    ]
+   ],
+   "Infinite Rush": [
+    0.177,
+    0.898,
+    [
+     "Lightning Rush"
+    ]
+   ],
+   "Rush Chain I": [
+    0.328,
+    0.58,
+    [
+     "Rush"
+    ]
+   ],
+   "Rush Chain II": [
+    0.449,
+    0.728,
+    [
+     "Rush Chain I"
+    ]
+   ],
+   "Aerial Blow": [
+    0.554,
+    0.348,
+    [
+     "Onslaught I"
+    ]
+   ]
+  }
+ },
+ "survival": {
+  "open": "The tree is open from the beginning. The second jump comes with the story, when Lily has changed the Body Cell (5.3).",
+  "nodes": {
+   "Perfect Parry": [
+    -0.003,
+    -0.282,
+    []
+   ],
+   "Counter I": [
+    0.285,
+    -0.331,
+    [
+     "Perfect Parry"
+    ]
+   ],
+   "Counter Chain I": [
+    0.534,
+    -0.416,
+    [
+     "Counter I"
+    ]
+   ],
+   "Counter II": [
+    0.305,
+    -0.564,
+    [
+     "Counter I"
+    ]
+   ],
+   "Counter Chain II": [
+    0.459,
+    -0.728,
+    [
+     "Counter II"
+    ]
+   ],
+   "Focus Boost": [
+    -0.066,
+    -0.626,
+    [
+     "Perfect Parry"
+    ]
+   ],
+   "Beta Energy Recharge I": [
+    -0.305,
+    -0.341,
+    [
+     "Perfect Parry"
+    ]
+   ],
+   "Beta Energy Recharge II": [
+    -0.551,
+    -0.223,
+    [
+     "Beta Energy Recharge I"
+    ]
+   ],
+   "Perfect Dodge": [
+    0.203,
+    0.203,
+    []
+   ],
+   "Reflection I": [
+    0.016,
+    0.515,
+    [
+     "Perfect Dodge"
+    ]
+   ],
+   "Chain Reflection I": [
+    -0.174,
+    0.672,
+    [
+     "Reflection I"
+    ]
+   ],
+   "Reflection II": [
+    0.049,
+    0.711,
+    [
+     "Reflection I"
+    ]
+   ],
+   "Chain Reflection II": [
+    0.21,
+    0.836,
+    [
+     "Reflection II"
+    ]
+   ],
+   "Burst Energy Recharge I": [
+    0.275,
+    0.475,
+    [
+     "Perfect Dodge"
+    ]
+   ],
+   "Burst Energy Recharge II": [
+    0.37,
+    0.646,
+    [
+     "Burst Energy Recharge I"
+    ]
+   ],
+   "Reflex Boost": [
+    0.443,
+    0.269,
+    [
+     "Perfect Dodge"
+    ]
+   ],
+   "Double Dodge": [
+    0.557,
+    0.439,
+    [
+     "Reflex Boost"
+    ]
+   ],
+   "Blink": [
+    0.479,
+    0.039,
+    [
+     "Perfect Dodge"
+    ]
+   ],
+   "Repulse": [
+    0.81,
+    0.01,
+    [
+     "Blink"
+    ]
+   ],
+   "Threat Detection": [
+    0.728,
+    0.239,
+    [
+     "Blink"
+    ]
+   ],
+   "Impact Control": [
+    -0.433,
+    0.266,
+    []
+   ],
+   "Precise Landing": [
+    -0.639,
+    0.39,
+    [
+     "Impact Control"
+    ]
+   ],
+   "Double Jump": [
+    -0.403,
+    0.502,
+    [
+     "Impact Control"
+    ]
+   ]
+  }
+ },
+ "beta": {
+  "open": "The tree is open from the beginning. The outermost stages, the four Infinite skills and their Extreme Enhancements, belong to New Game Plus.",
+  "nodes": {
+   "Triplet": [
+    -0.311,
+    -0.006,
+    []
+   ],
+   "Damage Boost (Triplet)": [
+    -0.458,
+    -0.092,
+    [
+     "Triplet"
+    ]
+   ],
+   "Beta Energy Withdrawal (Triplet)": [
+    -0.458,
+    0.08,
+    [
+     "Triplet"
+    ]
+   ],
+   "Quadruplet": [
+    -0.603,
+    -0.006,
+    [
+     "Damage Boost (Triplet)",
+     "Beta Energy Withdrawal (Triplet)"
+    ]
+   ],
+   "Impact Enhancement": [
+    -0.683,
+    -0.258,
+    [
+     "Quadruplet"
+    ]
+   ],
+   "Finishing Blow Increase (Quadruplet)": [
+    -0.683,
+    0.246,
+    [
+     "Quadruplet"
+    ]
+   ],
+   "Infinite Pierce": [
+    -0.775,
+    -0.006,
+    [
+     "Impact Enhancement",
+     "Finishing Blow Increase (Quadruplet)"
+    ]
+   ],
+   "Extreme Enhancement (Infinite Pierce)": [
+    -0.929,
+    -0.006,
+    [
+     "Infinite Pierce"
+    ]
+   ],
+   "Slash": [
+    0.0,
+    -0.305,
+    []
+   ],
+   "Beta Energy Withdrawal (Slash)": [
+    -0.166,
+    -0.455,
+    [
+     "Slash"
+    ]
+   ],
+   "Shield Damage Boost (Slash)": [
+    0.0,
+    -0.455,
+    [
+     "Slash"
+    ]
+   ],
+   "Damage Boost (Slash)": [
+    0.166,
+    -0.455,
+    [
+     "Slash"
+    ]
+   ],
+   "Crescent Slash": [
+    0.0,
+    -0.612,
+    [
+     "Beta Energy Withdrawal (Slash)",
+     "Shield Damage Boost (Slash)",
+     "Damage Boost (Slash)"
+    ]
+   ],
+   "Finishing Blow Increase (Crescent Slash)": [
+    -0.252,
+    -0.68,
+    [
+     "Crescent Slash"
+    ]
+   ],
+   "Charge Enhancement": [
+    0.252,
+    -0.68,
+    [
+     "Crescent Slash"
+    ]
+   ],
+   "Infinite Slash": [
+    0.0,
+    -0.782,
+    [
+     "Charge Enhancement",
+     "Finishing Blow Increase (Crescent Slash)"
+    ]
+   ],
+   "Extreme Enhancement (Infinite Slash)": [
+    0.0,
+    -0.932,
+    [
+     "Infinite Slash"
+    ]
+   ],
+   "Shock Wave": [
+    0.314,
+    -0.006,
+    []
+   ],
+   "Beta Energy Withdrawal (Shock Wave)": [
+    0.462,
+    -0.092,
+    [
+     "Shock Wave"
+    ]
+   ],
+   "Damage Boost (Shock Wave)": [
+    0.462,
+    0.08,
+    [
+     "Shock Wave"
+    ]
+   ],
+   "Cross Wave": [
+    0.606,
+    -0.006,
+    [
+     "Beta Energy Withdrawal (Shock Wave)",
+     "Damage Boost (Shock Wave)"
+    ]
+   ],
+   "Finishing Blow Increase (Cross Wave)": [
+    0.686,
+    -0.258,
+    [
+     "Cross Wave"
+    ]
+   ],
+   "Wave Enhancement": [
+    0.686,
+    0.246,
+    [
+     "Cross Wave"
+    ]
+   ],
+   "Infinite Wave": [
+    0.778,
+    -0.006,
+    [
+     "Wave Enhancement",
+     "Finishing Blow Increase (Cross Wave)"
+    ]
+   ],
+   "Extreme Enhancement (Infinite Wave)": [
+    0.932,
+    -0.006,
+    [
+     "Infinite Wave"
+    ]
+   ],
+   "Shield Breaker": [
+    0.0,
+    0.298,
+    []
+   ],
+   "Damage Boost I (Shield Breaker)": [
+    -0.166,
+    0.455,
+    [
+     "Shield Breaker"
+    ]
+   ],
+   "Shield Damage Boost (Shield Breaker)": [
+    0.0,
+    0.455,
+    [
+     "Shield Breaker"
+    ]
+   ],
+   "Fragmentation": [
+    0.166,
+    0.455,
+    [
+     "Shield Breaker"
+    ]
+   ],
+   "Beta Energy Withdrawal (Shield Breaker)": [
+    0.0,
+    0.609,
+    [
+     "Damage Boost I (Shield Breaker)",
+     "Shield Damage Boost (Shield Breaker)",
+     "Fragmentation"
+    ]
+   ],
+   "Damage Boost II (Shield Breaker)": [
+    -0.252,
+    0.677,
+    [
+     "Beta Energy Withdrawal (Shield Breaker)"
+    ]
+   ],
+   "Dual Breaker": [
+    0.252,
+    0.677,
+    [
+     "Beta Energy Withdrawal (Shield Breaker)"
+    ]
+   ],
+   "Infinite Breaker": [
+    0.0,
+    0.775,
+    [
+     "Damage Boost II (Shield Breaker)",
+     "Dual Breaker"
+    ]
+   ],
+   "Extreme Enhancement (Infinite Breaker)": [
+    0.0,
+    0.926,
+    [
+     "Infinite Breaker"
+    ]
+   ]
+  }
+ },
+ "burst": {
+  "open": "The tree is locked until EVE has killed the Stalker, the blind Naytiba with a saw for a head, in the Rail Yard of Matrix 11 (6.8). Then the game says: “A successful Perfect Dodge, Blink, or Repulse charges Burst Energy. You can use charged Burst Energy for Burst Skills.” At the next camp follows the message “Burst Skill Tree unlocked.” The last stage of each branch belongs to New Game Plus.",
+  "nodes": {
+   "Punishing Edge": [
+    -0.28,
+    0.005,
+    []
+   ],
+   "Damage Boost I (Punishing Edge)": [
+    -0.431,
+    0.167,
+    [
+     "Punishing Edge"
+    ]
+   ],
+   "Damage Boost II (Punishing Edge)": [
+    -0.633,
+    0.254,
+    [
+     "Damage Boost I (Punishing Edge)"
+    ]
+   ],
+   "Disable": [
+    -0.548,
+    -0.066,
+    [
+     "Punishing Edge"
+    ]
+   ],
+   "Dual Edge": [
+    -0.732,
+    -0.231,
+    [
+     "Disable"
+    ]
+   ],
+   "Damage Boost III (Punishing Edge)": [
+    -0.831,
+    0.024,
+    [
+     "Damage Boost II (Punishing Edge)",
+     "Dual Edge"
+    ]
+   ],
+   "Descending Break": [
+    0.007,
+    -0.289,
+    []
+   ],
+   "Aftershock I": [
+    -0.118,
+    -0.501,
+    [
+     "Descending Break"
+    ]
+   ],
+   "Aftershock II": [
+    -0.36,
+    -0.659,
+    [
+     "Aftershock I"
+    ]
+   ],
+   "Damage Range Boost": [
+    0.144,
+    -0.398,
+    [
+     "Descending Break"
+    ]
+   ],
+   "Demolish": [
+    0.136,
+    -0.581,
+    [
+     "Damage Range Boost"
+    ]
+   ],
+   "Damage Boost (Descending Break)": [
+    -0.089,
+    -0.812,
+    [
+     "Demolish",
+     "Aftershock II"
+    ]
+   ],
+   "Tempest": [
+    0.275,
+    0.007,
+    []
+   ],
+   "Damage Boost I (Tempest)": [
+    0.428,
+    -0.151,
+    [
+     "Tempest"
+    ]
+   ],
+   "Life Steal": [
+    0.631,
+    -0.24,
+    [
+     "Damage Boost I (Tempest)"
+    ]
+   ],
+   "Shield Break": [
+    0.546,
+    0.082,
+    [
+     "Tempest"
+    ]
+   ],
+   "Pulse Storm": [
+    0.732,
+    0.245,
+    [
+     "Shield Break"
+    ]
+   ],
+   "Damage Boost II (Tempest)": [
+    0.84,
+    -0.012,
+    [
+     "Life Steal",
+     "Pulse Storm"
+    ]
+   ],
+   "Overdrive": [
+    0.007,
+    0.289,
+    []
+   ],
+   "Overload I": [
+    -0.127,
+    0.398,
+    [
+     "Overdrive"
+    ]
+   ],
+   "Overload II": [
+    -0.12,
+    0.579,
+    [
+     "Overload I"
+    ]
+   ],
+   "Quick Boost I": [
+    0.134,
+    0.501,
+    [
+     "Overdrive"
+    ]
+   ],
+   "Quick Boost II": [
+    0.372,
+    0.656,
+    [
+     "Quick Boost I"
+    ]
+   ],
+   "Deactivate Limiter": [
+    0.087,
+    0.8,
+    [
+     "Overload II",
+     "Quick Boost II"
+    ]
+   ]
+  }
+ },
+ "tachy": {
+  "open": "The tree is locked until EVE is back in Xion after Matrix 11. Before the three set out for the Great Desert, Lily tells her: “You can now use Tachy's weapon and skills!” (7.3). The game adds: “Equip Tachy's memento, Tachyon Blade, to use its powerful skills. Tachy Energy is charged during battle with enemies. Attacking or defeating enemies charges more Tachy Energy.” It runs down with time and with every hit that EVE takes, and when it is spent, Tachy Mode ends. Beta and Burst Energy do not charge meanwhile.",
+  "nodes": {
+   "Tachy Mode": [
+    -0.381,
+    -0.029,
+    []
+   ],
+   "Surge": [
+    -0.521,
+    0.262,
+    [
+     "Tachy Mode"
+    ]
+   ],
+   "Overwhelm": [
+    -0.586,
+    0.519,
+    [
+     "Surge"
+    ]
+   ],
+   "Judgment Rush": [
+    -0.755,
+    0.274,
+    [
+     "Surge"
+    ]
+   ],
+   "Interception": [
+    -0.26,
+    0.31,
+    [
+     "Tachy Mode"
+    ]
+   ],
+   "Nosedive": [
+    -0.338,
+    0.66,
+    [
+     "Interception"
+    ]
+   ],
+   "Judgment Rave": [
+    -0.85,
+    -0.005,
+    [
+     "Tachy Mode"
+    ]
+   ],
+   "Blade Fury": [
+    -0.786,
+    -0.305,
+    [
+     "Judgment Rave"
+    ]
+   ],
+   "Judgment Wave": [
+    -0.586,
+    -0.576,
+    [
+     "Blade Fury"
+    ]
+   ],
+   "Revenge": [
+    -0.271,
+    -0.674,
+    [
+     "Judgment Wave"
+    ]
+   ],
+   "Judgment Time": [
+    -0.455,
+    -0.317,
+    [
+     "Revenge"
+    ]
+   ],
+   "Winged Shield": [
+    0.255,
+    -0.205,
+    []
+   ],
+   "Swift Movement": [
+    0.417,
+    0.126,
+    [
+     "Winged Shield"
+    ]
+   ],
+   "Judgment Counter I": [
+    0.379,
+    -0.524,
+    [
+     "Winged Shield"
+    ]
+   ],
+   "Counter Link I": [
+    0.65,
+    -0.438,
+    [
+     "Judgment Counter I"
+    ]
+   ],
+   "Judgment Counter II": [
+    0.586,
+    -0.145,
+    [
+     "Winged Shield"
+    ]
+   ],
+   "Counter Link II": [
+    0.805,
+    0.043,
+    [
+     "Judgment Counter II"
+    ]
+   ],
+   "Judgment Reflection I": [
+    0.245,
+    0.469,
+    [
+     "Swift Movement"
+    ]
+   ],
+   "Reflection Link I": [
+    0.395,
+    0.71,
+    [
+     "Judgment Reflection I"
+    ]
+   ],
+   "Judgment Reflection II": [
+    0.607,
+    0.3,
+    [
+     "Swift Movement"
+    ]
+   ],
+   "Reflection Link II": [
+    0.638,
+    0.557,
+    [
+     "Judgment Reflection II"
+    ]
+   ]
+  }
+ },
+ "droneskills": {
+  "open": "What the Drone can learn is paid for with Drone Upgrade Modules at a camp.",
+  "nodes": {
+   "Shotgun Shell Magazine": [
+    0.0,
+    -0.31,
+    [
+     "Enhanced Slugs"
+    ]
+   ],
+   "Explosive Shell Magazine": [
+    0.0,
+    0.0,
+    [
+     "Shotgun Shell Magazine"
+    ]
+   ],
+   "Stinger Missile Pod": [
+    0.31,
+    -0.62,
+    []
+   ],
+   "Guidance System Upgrade I": [
+    0.31,
+    -0.31,
+    [
+     "Stinger Missile Pod"
+    ]
+   ],
+   "Guidance System Upgrade II": [
+    0.31,
+    0.0,
+    [
+     "Guidance System Upgrade I"
+    ]
+   ],
+   "Charge Blaster Rail": [
+    0.62,
+    -0.62,
+    []
+   ],
+   "Overcharge I": [
+    0.62,
+    -0.31,
+    [
+     "Charge Blaster Rail"
+    ]
+   ],
+   "Overcharge II": [
+    0.62,
+    0.0,
+    [
+     "Overcharge I"
+    ]
+   ],
+   "Hacking Tool": [
+    -0.62,
+    -0.62,
+    []
+   ],
+   "Scanner Upgrade I": [
+    -0.62,
+    -0.31,
+    [
+     "Hacking Tool"
+    ]
+   ],
+   "Scanner Upgrade II": [
+    -0.62,
+    0.0,
+    [
+     "Scanner Upgrade I"
+    ]
+   ],
+   "Can Detector": [
+    -0.62,
+    0.31,
+    [
+     "Scanner Upgrade II"
+    ]
+   ],
+   "Enhanced Slugs": [
+    -0.155,
+    -0.62,
+    []
+   ],
+   "Slug Magazine Expansion I": [
+    -0.31,
+    -0.31,
+    [
+     "Enhanced Slugs"
+    ]
+   ],
+   "Slug Magazine Expansion II": [
+    -0.31,
+    0.0,
+    [
+     "Slug Magazine Expansion I"
+    ]
+   ],
+   "Enhanced Shotgun Shell": [
+    0.0,
+    0.31,
+    [
+     "Explosive Shell Magazine"
+    ]
+   ],
+   "Enhanced Explosive Shell": [
+    0.0,
+    0.62,
+    [
+     "Enhanced Shotgun Shell"
+    ]
+   ],
+   "Enhanced Stinger": [
+    0.31,
+    0.31,
+    [
+     "Guidance System Upgrade II"
+    ]
+   ],
+   "Enhanced Blaster Cell": [
+    0.62,
+    0.31,
+    [
+     "Overcharge II"
+    ]
+   ],
+   "Quick Charge": [
+    0.62,
+    0.62,
+    [
+     "Enhanced Blaster Cell"
+    ]
+   ]
+  }
+ }
+}
