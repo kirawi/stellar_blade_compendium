@@ -9,15 +9,15 @@ fact: Commander | Tachy
 fact: Called | “Angel” by the people of Xion
 
 ## Who she is
-EVE grew up in the Colony and was trained there for years beside Tachy, her commander and closest friend. Like all Angels, she knows what her purpose is and holds to it firmly.
+EVE is the protagonist of *Stellar Blade*. She is a soldier of the 7th Airborne Squad, which Mother Sphere sends from the Colony down to Earth to wipe out the Naytibas and save mankind.
 
-She speaks of it on the monorail in Eidos 7, when Adam asks what she is going to do after she has defeated the Alpha Naytiba. “All Airborne Squad members exist for one sole purpose,” she answers. She looks down, and after a pause she goes on: “All we must do... Is complete the mission.” Adam asks whether she means the extinction of all Naytibas. To him it is no fun that the point of her existence should be to snuff out another species. EVE does not reply (2.9).
+The mission fails in the first minutes. The carriers of the 7th are shot apart in the sky, the last soldiers die at the rendezvous point, and Tachy, the commander of the squad, puts herself between EVE and a black-winged Alpha Naytiba (1.6). EVE is the only one who walks away. A scavenger named Adam pulls her out of the smoke and repairs her. From then on she goes on with the order that brought her to Earth, first with Adam and later with Lily as well, and she does it among people who, according to the Colony, do not exist.
 
-In Xion she tells Lily what the mission means to her. Many people there believe that the Colony abandoned them, and she wants them to see that it “isn't just for the sake of appearances”. “Our mission... is to save mankind.” Lily finds this “typical EVE” (*Looking at You*).
+Like every person in the Colony and in Xion, EVE is an Andro-Eidos, an artificial human being. She does not know this when she lands. She works it out on Earth, and Orcal confirms it (9.1).
 
-The mission fails in the first minutes. The carriers of the 7th are shot apart in the sky, the last soldiers die at the rendezvous point, and Tachy puts herself between EVE and a black-winged Alpha Naytiba (1.6). A scavenger named Adam pulls EVE out of the smoke and repairs her. From then on she goes on with the order that brought her to Earth, and she does it among people who, according to the Colony, do not exist.
+EVE grew up in the Colony and was trained there for years beside Tachy, who was her closest friend as well as her commander. Like all Angels, she knows what her purpose is and holds to it firmly. At first the mission is the only reason for her existence. In Xion it comes to include the people who live there, and in the end she makes a decision of her own.
 
-She is dutiful, direct, polite and curious. Her kindness shows in what she does. She helps strangers without asking for anything, and when somebody in Xion worries about how to repay her, she says: “I don't need any kind of incentive to save someone.” (3.8)
+She is dutiful, direct, polite and curious, and she helps strangers without asking for anything.
 
 ## Appearance
 EVE is a young woman with brown eyes, light skin with a few small moles, straight black bangs and a very long black ponytail. The clip that holds the hair is her folded sword, a black and blue piece at the back of the head from which long black blades hang down beside the ponytail like ribbons. Folded up, the sword looks rather like a ribbon made of metal: a blue piece sits on top like a bow, and flat, jointed black strips with pale edges hang down from it.
@@ -31,6 +31,8 @@ In the landing pod she does not wear the suit yet, only a thin, pale, skin-tight
 
 ## Manner and voice
 EVE speaks in short, clear sentences, because she is usually on duty. When there is time, she also speaks in full, careful and slightly formal ones. She says thank you often and means it. The day after the landing she thanks Adam for her life and promises to repay him (2.6). To Kaya, whom she has only just met, she offers help in return for a gift (3.9).
+
+Her kindness shows in what she does. When somebody in Xion worries about how to repay her, she says: “I don't need any kind of incentive to save someone.” (3.8)
 
 With Lily she is the older colleague. She praises her, calms her, and takes the hard part herself: “Relax, Lily. I can still manage.” (8.5) When Lily and Adam quarrel over the Drone, one sentence from her ends it (6.6).
 
@@ -85,6 +87,11 @@ What EVE is comes out in pieces, and she puts them together herself. In Abyss Le
 She is an Andro-Eidos, an artificial human being made without any human DNA, as is every person in the Colony and in Xion. Mother Sphere, who sent her, is an artificial intelligence. The Naytibas that she has been killing descend from the last humans. EVE does not deny any of this. She says that she needs to think, and she goes on.
 
 Adam tells her in the Nest that she has the most advanced body ever made for an Andro-Eidos and that he has been looking for one like it for decades. She is one of the two beings his plan needs (14.6). Raven's hatred of her has the same root: “he” chose EVE.
+
+### What the mission means to her
+EVE speaks of her purpose on the monorail in Eidos 7, when Adam asks what she is going to do after she has defeated the Alpha Naytiba. “All Airborne Squad members exist for one sole purpose,” she answers. She looks down, and after a pause she goes on: “All we must do... Is complete the mission.” Adam asks whether she means the extinction of all Naytibas. To him it is no fun that the point of her existence should be to snuff out another species. EVE does not reply (2.9).
+
+In Xion she tells Lily what the mission means to her. Many people there believe that the Colony abandoned them, and she wants them to see that it “isn't just for the sake of appearances”. “Our mission... is to save mankind.” Lily finds this “typical EVE” (*Looking at You*).
 
 How EVE sees her task changes with each step. In Eidos 7 it is the only reason for her existence. In Xion it comes to include the people who live there. After Matrix 11 it is revenge. In low orbit she is ready to die for it, and says that this is what she was born to do (11.16). In the Nest she makes her own decision for the first time.
 
