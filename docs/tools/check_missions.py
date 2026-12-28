@@ -3,7 +3,7 @@ Also holds the reader for these files, which build.py uses."""
 import re, sys, os, glob
 from problems import FOUND, problem, show, blocks
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); ROOT = os.path.dirname(SITE)
-FLAG = re.compile(r"this player|playthrough|\bplayer'?s?\b|captions?\b|subtitles?\b|recordings?\b|the video|\bwiki|not confirmed|unconfirmed|nobody explains|other files?|\bwriters?\b|a story|legible|could be read|name (?:shown|on this)|the log\b", re.I)
+FLAG = re.compile(r"this player|playthrough|\bplayer'?s?\b|captions?\b|subtitles?\b|recordings?\b|the video|\bwiki|not confirmed|unconfirmed|other files?|\bwriters?\b|a story|legible|could be read|name (?:shown|on this)|the log\b", re.I)
 
 def story(n):
     return open(glob.glob(f'{ROOT}/story/mission_{n:02d}_*.md')[0]).read()
@@ -74,14 +74,8 @@ if __name__ == '__main__':
     for a in sys.argv[1:]:
         n = int(a); print(f'== Mission {n}'); err = []
         FOUND.clear(); d = texts(n)
-        words = lambda s: len(s.split())
-        if not 25 <= words(d['lead']) <= 75: err.append(f'lead has {words(d["lead"])} words')
-        if 'Overview' in d and not 120 <= words(d['Overview']) <= 560: err.append(f'overview has {words(d["Overview"])} words')
         for i, s in d['scenes'].items():
-            w = words(s.get('summary', ''))
-            if not 25 <= w <= 210: err.append(f'{i}: summary has {w} words')
             err += [f'{i}: enemy not in the list: {e}' for e in s.get('enemies', []) if e not in names]
-            if 'place' in s and words(s['place']) > 9: err.append(f'{i}: place is long')
         t, e2 = account(n); err += e2 + [f'{w}: {x}' for w, x in FOUND]
         page = open(f'{SITE}/content/missions/{n:02d}.md').read()
         err += [f'page text speaks of the source: …{page[max(0, m.start()-50):m.end()+40]!r}' for m in FLAG.finditer(page)]

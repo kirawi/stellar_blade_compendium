@@ -7,7 +7,7 @@ fact: Family | An older sister, Kara
 fact: Sells | Salvage, pumps, Mind Map Copies, earrings
 
 ## Who she is
-Kaya looks like a teenager and is most of a head shorter than EVE. She has large dark eyes and very long, wavy hair of a greyish lavender, with a straight fringe. Her olive-green army coat is too big for her; with it she wears dark shorts and lace-up sandals. She often looks at the floor when she talks, holds her collar or plays with a strand of hair.
+Kaya looks like a teenager and is most of a head shorter than EVE. She has large dark eyes and very long, wavy hair of a greyish lavender, with a straight fringe. Her olive-green army coat is too big for her; with it she wears dark shorts and lace-up sandals. She often looks at the floor when she talks, holds her collar or plays with a strand of hair. Her body looks entirely human, which is not a matter of course in Xion.
 
 She seems frail and is nothing of the kind. She is a scavenger with a strong will, who goes out among the Naytibas to look for goods and keeps the shop open by herself. It lies in a round yard one floor below the street, under a sand-coloured awning, with a long workbench, an old television, engine parts and tins, and a great deal of darkness at the back.
 

@@ -9,14 +9,18 @@ fact: Commander | Tachy
 fact: Called | “Angel” by the people of Xion
 
 ## Who she is
-EVE grew up in the Colony and was trained there for years beside Tachy, her commander and closest friend. The purpose of her squad was put to her in one sentence, and she repeats it in Eidos 7 as if there were nothing to add: “All Airborne Squad members exist for one sole purpose.” All they must do, she says, is complete the mission (2.9).
+EVE grew up in the Colony and was trained there for years beside Tachy, her commander and closest friend. Like all Angels, she knows what her purpose is and holds to it firmly.
+
+She speaks of it on the monorail in Eidos 7, when Adam asks what she is going to do after she has defeated the Alpha Naytiba. “All Airborne Squad members exist for one sole purpose,” she answers. She looks down, and after a pause she goes on: “All we must do... Is complete the mission.” Adam asks whether she means the extinction of all Naytibas. To him it is no fun that the point of her existence should be to snuff out another species. EVE does not reply (2.9).
+
+In Xion she tells Lily what the mission means to her. Many people there believe that the Colony abandoned them, and she wants them to see that it “isn't just for the sake of appearances”. “Our mission... is to save mankind.” Lily finds this “typical EVE” (*Looking at You*).
 
 The mission fails in the first minutes. The carriers of the 7th are shot apart in the sky, the last soldiers die at the rendezvous point, and Tachy puts herself between EVE and a black-winged Alpha Naytiba (1.6). A scavenger named Adam pulls EVE out of the smoke and repairs her. From then on she goes on with the order that brought her to Earth, and she does it among people who, according to the Colony, do not exist.
 
 She is dutiful, direct, polite and curious. Her kindness shows in what she does. She helps strangers without asking for anything, and when somebody in Xion worries about how to repay her, she says: “I don't need any kind of incentive to save someone.” (3.8)
 
 ## Appearance
-EVE is a young woman with brown eyes, light skin with a few small moles, straight black bangs and a very long black ponytail. The clip that holds the hair is her folded sword, a black and blue piece at the back of the head from which long black blades hang down beside the ponytail like ribbons.
+EVE is a young woman with brown eyes, light skin with a few small moles, straight black bangs and a very long black ponytail. The clip that holds the hair is her folded sword, a black and blue piece at the back of the head from which long black blades hang down beside the ponytail like ribbons. Folded up, the sword looks rather like a ribbon made of metal: a blue piece sits on top like a bow, and flat, jointed black strips with pale edges hang down from it.
 
 ### The diving suit
 Her usual outfit is the Planet Diving Suit of the 7th Squad. Seen from the front it is close-fitting and sleeveless, pale grey-white and dark grey, with one broad panel of glossy, dark metallic green that runs from the breast down the middle and over the fronts of the legs. A patterned green ribbon is tied at the breast like a loose tie. Her shoulders and upper arms are bare, and two black straps with bright green edges lie across the upper arms. Round her neck are a black lace collar with a tiny green lamp and a piece of dark, see-through, glittering cloth.
@@ -42,7 +46,7 @@ She swims well and dislikes it. When Adam asks why, she says that it makes her t
 ## How she fights
 Among the soldiers of her squad EVE is the stronger fighter and Tachy the better leader. She kicks through iron doors, throws armoured opponents some ten metres, and brings the Juggernaut's own hammer down on its head (6.15).
 
-**Blood Edge** is a long, thin, straight black blade with a bright edge. EVE reaches to the back of her head to draw it, and the clip in her hair unfolds. When she puts it away, she lifts it over her shoulder, and it folds back into her hair in a scatter of white sparks. She parries, steps aside in a blur, and strikes when her opponent loses balance; a clean parry throws a ring of blue-white light round the crossed blades. Her strongest strokes carry lightning, a skill shared by the Airborne Squads.
+**Blood Edge** is a long, thin, straight black blade with a bright edge. EVE reaches to the back of her head to draw it, and the clip in her hair unfolds. When she puts it away, she lifts it over her shoulder, and it folds back into her hair in a scatter of white sparks. It can also turn into a rappelling device, with which she goes up or down a rope. She parries, steps aside in a blur, and strikes when her opponent loses balance; a clean parry throws a ring of blue-white light round the crossed blades. Her strongest strokes carry lightning, a skill shared by the Airborne Squads.
 
 **The Drone** is her firearm from the moment Lily rebuilds it (3.10). She stretches out her right arm, the Drone clamps round the forearm, and she holds it up in front of her face and looks along it. In Altess Levoire and Abyss Levoire, where a security field shuts down her sword, the Drone is all she has. Its strongest shot, the railgun, draws on her own Body Cell and can kill her.
 
@@ -61,7 +65,7 @@ On **Spire 4**, with only Lily's voice beside her, she climbs out of the atmosph
 
 ## EVE and the others
 ### Tachy
-Tachy is her mentor and almost a sister. On the beach EVE is lost without her voice and has to be called back to her feet (1.4). What happened there comes back to her in a dream (2.3) and in daylight, on the monorail, where her hand closes into a fist (2.9). When Tachy is freed at last, she calls her “My... EVE.”
+Tachy is her mentor and almost a sister. On the beach EVE is lost without her voice and has to be called back to her feet (1.4). What happened there comes back to her in a dream (2.3) and in daylight, on the monorail, where her hand closes into a fist (2.9). When Tachy is freed at last, she calls her “My... EVE.” A tear runs down EVE's cheek before Tachy dies, one of the rare times that she cries (6.19).
 
 ### Adam
 He saved her, he teaches her small things about Earth, and the two come to trust each other quietly. She tells Lily on Spire 4 that it was he who broadened her perspective (11.6). Nothing between them is called love. When she finally faces him in the Hall of Life, she is not surprised, only bitter: “It's like I thought... It was you.” (14.3)

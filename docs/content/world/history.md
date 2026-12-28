@@ -1,7 +1,7 @@
 title: History
 tag: From before the war to the present
 lead: The history of the Earth is told in several versions, and the best known of them is wrong. This is the order of events as it can be put together from records, confessions and the memories of the dead, with a note on how well each part is attested.
-fact: Mother Sphere built | Early in the 22nd century
+fact: Mother Sphere built | By the autumn of 2050 at the latest
 fact: Wars | Two, of which most people know one
 fact: Counted since | The declaration of a new humankind
 fact: Years counted | 72, at the time of Luther's writing
@@ -20,10 +20,10 @@ By the middle of the twenty-first century the climate had become dangerous. Mank
 **How well attested:** information texts and the remains themselves. Exact years are lacking.
 
 ### The three companies
-Three corporations divided the world between them. Eidos built cities, robots and thinking machines, and was led by the engineer Raphael Marks. Orca Aerospace built the four Orbit Elevators and the Hypertube, and kept a private army, the Legion. Tetrastar owned the data. A reporter named Quinn accused all three of spying on the population and bribing governments, until his paper withdrew every one of his articles.
+Three corporations divided the world between them. Eidos built cities, robots and thinking machines, and was led by the engineer Raphael Marks. Orca Aerospace built the four Orbit Elevators and the Hypertube, and kept a private army, the Legion. Tetrastar owned the data. A reporter named Quinn accused all three of spying on the population, and wrote that the administrations of several countries were involved, until his paper withdrew every one of his articles.
 
-### Mother Sphere (early 22nd century)
-At the beginning of the twenty-second century Eidos completed Mother Sphere, an artificial intelligence that was meant to help mankind develop further. One of its former developers warned that she was going on developing herself, and that the people who should have been in charge of this had all been dismissed.
+### Mother Sphere (by 2050)
+By the autumn of 2050 at the latest Eidos had completed Mother Sphere, for she was watching when Raphael Marks presented a new Exospine in that season. The exact year is not known. She was an artificial intelligence that was meant to help mankind develop further. One of its former developers warned that she was going on developing herself, and that the people who should have been in charge of this had all been dismissed.
 
 Through Mother Sphere human beings created the Andro-Eidos, artificial people with metal in their bodies and memories of their own. For a time the two lived side by side. Orcal calls it a kind of symbiosis.
 
@@ -84,7 +84,7 @@ From the Colony, Mother Sphere sent down soldiers, one squad after another, to k
 ## The present
 The seventh squad is shot down over the Earth and wiped out on the first day. EVE is the only one left. What she does is told in the missions: within a short time three Hyper Cells come to Xion, four Alphas die, the Master Core is made, and the Nest is opened.
 
-Two events in these days are historic for everybody. Xion burns, and Orcal dies in the night of the fire. And in the Hall of Life the last human being who remembers all of it asks an Andro-Eidos to begin anew with him.
+Two events in these days are historic for everybody. Xion burns, and Orcal dies in the night of the fire. And in the Hall of Life Adam, who remembers all of it and may be the last human being, asks an Andro-Eidos to begin anew with him. The game does not say for certain that no other is left.
 
 ## What remains uncertain
 - **The numbers.** 72 years is Luther's figure for the time since the declaration. How long before EVE's landing he wrote it down is not known.

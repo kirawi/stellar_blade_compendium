@@ -55,7 +55,7 @@ Captain Mann commands the Sentinels, who are soldiers, police and rescue service
 ## Opposition in Xion
 
 ### The Xion Freedom Liberation Alliance
-The most important enemy of the authorities. Its representative Aaron calls Orcal a false prophet and the Cradle a prison. The Alliance prints leaflets, it stormed a medal ceremony, and it tried to kill Orcal while he was inspecting the plaza and Exile's Passage. It has no weapons to match the Sentinels. Aaron disappears, others are taken, and the rest agree to meet in the far west of the Great Desert, at a statue that Orcal cannot see.
+The most important enemy of the authorities. Its representative Aaron calls Orcal a false prophet and the Cradle a prison. The Alliance prints leaflets, and it tried to kill Orcal while he was inspecting the plaza and Exile's Passage. Armed people also stormed a medal ceremony. The newspaper calls them anti-Colony criminals and does not say which group they belonged to. It has no weapons to match the Sentinels. Aaron disappears, others are taken, and the rest agree to meet in the far west of the Great Desert, at a statue that Orcal cannot see.
 
 Part of what it says is true. There is a Naytiba under the city, and it is the Prophet himself. It is not true that he is after the citizens' harm.
 
@@ -63,7 +63,7 @@ Part of what it says is true. There is a Naytiba under the city, and it is the P
 In Eidos 7 people have hidden who ran away from the Cradle. They call themselves no traitors, and only want to live awake. They were followed and killed by a woman whose identity remains unknown to them. EVE finds the bodies in a flooded warehouse.
 
 ### Ark-Tech
-This company advertised a shelter of its own, the Ark, and a green land beyond the deserts. Those who trusted it were locked in for their own protection, as the announcement repeated without end, and did not come out alive.
+This company advertised a shelter of its own, the Ark, and a green land beyond the deserts. Those who trusted it were locked in for their own protection, as the announcement repeated without end, and did not come out alive. It was murder. According to the mission log of *Lost Ark* somebody whom it calls a maniac, and who believed that Orcal was deceiving the citizens, had tricked people into entering the Ark, imprisoned them and killed them. Everybody involved is dead, and the truth will never come out.
 
 ### Xion Rocketeer
 A group of tinkerers collects money for a rocket named Vox Veritatis. It is to carry the city's request to Mother Sphere and put the Heaven's Royalty to shame. Whoever wants a seat has to pay a great deal.

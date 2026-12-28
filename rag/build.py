@@ -398,17 +398,18 @@ for f in sorted(glob.glob(C + "/enemies/*.md")):
             areas=e["areas"], url=WEBPAGES.find(f"enemy-{i}.html"),
         )  # fmt: skip
 
-# ---------- the lore files at the top. Left out: lists of files, sources, and the table of old mistakes
+# ---------- the lore files at the top. Left out: lists of files, sources, and the table of old mistakes.
+# lore.md is left out as a whole: it came from a web search and is not reliable (sources/owner.md, O-27)
 SKIP = {
     "writers_reference.md": ("7. Corrections to", "8. Sources"),
     "main_story.md": ("",),  # the list of files stands before the first heading
     "music.md": ("4. Who made it",),
 }
 for path, kind in (
-    ("lore.md", "lore"), ("characters_and_voices.md", "voices"), ("enemies.md", "enemy"),
+    ("characters_and_voices.md", "voices"), ("enemies.md", "enemy"),
     ("music.md", "music"), ("writers_reference.md", "guide"), ("main_story.md", "guide"),
 ):  # fmt: skip
-    name = {"lore.md": "Lore", "characters_and_voices.md": "Characters and voices", "enemies.md": "Enemies",
+    name = {"characters_and_voices.md": "Characters and voices", "enemies.md": "Enemies",
             "music.md": "Music", "writers_reference.md": "Writer's reference", "main_story.md": "Main story"}[path]  # fmt: skip
     for heads, line, body in sections(read(path)):
         rest = heads[1:]

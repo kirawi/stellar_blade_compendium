@@ -64,7 +64,7 @@ If EVE fuses with Adam, Mother Sphere sends soldiers against her. They wear grey
 ## Farewell to the dead
 A fallen Airborne soldier looks like a doll: pale, bare, seated against a wall, with a round black helmet over her head. EVE kneels beside such bodies and touches them. White light passes from them into her hand, and she says: “May your memories live on... forever.” This is a formula that goes back to Mother Sphere's last message to the Earth.
 
-The memories themselves are in a Memorystick and are meant to go back to the Colony. For Tachy, EVE decides otherwise. She lets the stick go among the stars (11.17).
+The memories themselves are in a Memorystick and are meant to go back to the Colony. Tachy asks for this too, and in the same breath speaks of floating among the stars (6.19). EVE lets her stick go in space (11.17).
 
 ## Angels
 On Earth the soldiers became a legend. A prayer foretells them, with a sword of blood and wings of wrath. The city's paper reports sightings and forbids both fanaticism and distrust. One leaflet says that they are rigged and were sent by the Heaven's Royalty, because they do not even know that Xion exists. The scavenger Ian met one who was dying, took her for mad, and later began to believe.

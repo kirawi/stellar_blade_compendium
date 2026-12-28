@@ -66,7 +66,7 @@ Quick checks for keeping new stories faithful. Read this first when writing fict
 | Orcal is the first Alpha | Orcal's death | Adam |
 | Mother Sphere caused the Colony Extinction | 4th Legacy | Raven, Adam |
 | Adam is the Elder Naytiba | The Nest | Raven, Orcal (implied) |
-| Adam is Raphael Marks | **Not spoken on screen** | Databank |
+| Adam is Raphael Marks | **Not spoken on screen**, although the Databank says that he tells EVE. A contradiction in the game itself *(owner O-63)* | Databank |
 
 Lily resists each revelation. Most of Xion never learns any of this on screen.
 
@@ -105,7 +105,7 @@ Players see these things hundreds of times, so a wrong picture is noticed at onc
 | **A dead Legion soldier or citizen** | EVE bends down, and the Drone lights the body and scans it. The message or the passcode of the Memorystick is then read. In the main story she does not say the farewell over them |
 | **Passcode doors** | A small panel at chest height with twelve Greek letters. The code has six letters and comes from a dead soldier's Memorystick. EVE types it herself. A few locks have digits instead, and the clue is something in the place, such as a stopped clock |
 | **Doors and lifts without power** | They need a Fusion Cell, from a car, a chest or a generator. She strikes off a car's bonnet with the sword, takes the glowing green Fusion Cell and pushes it into a waist-high metal cylinder beside the door |
-| **Ropes, bars and ladders** | Ropes are thick, twisted in black and yellow. She jumps, catches the rope with both hands and swings, or climbs hand over hand. On thin bars and cables she swings by her hands and flies on to the next. Ladders are mostly yellow |
+| **Ropes, bars and ladders** | Ropes are thick, twisted in black and yellow. She jumps, catches the rope with both hands and swings, or climbs hand over hand. Blood Edge can also turn into a rappelling device, with which she goes up or down a rope (from the owner's knowledge; the wiki has a picture of this form). On thin bars and cables she swings by her hands and flies on to the next. Ladders are mostly yellow |
 | **Ledges** | Edges she can hang from are marked: a stroke of worn yellow paint in old streets and on rock, black and yellow stripes with small red lamps in works and laboratories. She hangs by both hands, moves sideways, and leaps up or across. Nobody ever says who made the marks |
 | **Walls and pipes** | She runs only along red sheets of perforated metal, not along any wall. On pipes she walks with her arms spread, or hangs underneath |
 | **Orange crates** | Metal boxes taller than EVE, orange, stamped “Supply”, on a low black sledge. She leans in with both arms and pushes them: as a step, out of the way, or in front of her against lasers |
@@ -191,11 +191,13 @@ A rough guide to scale, from the chapter marks of two full playthroughs. **This 
 - **How Lily came to be in the Crater pod** is unexplained. She says she hid for almost two years, and Eidos 9 was her hideout.
 - **Whether Adam commands Naytibas** is unclear.
 - **Who made Tachy an Alpha** is strongly implied to be Raven (black wings in Tachy's memories, EVE's accusation at the Nest). The wiki concludes the same, but the act is never shown.
+- **Tachy's machine legs (6.18)** are never explained. On the beach she has legs of ordinary shape. The model in the game looks as if the machine legs had been built over her real ones and had not replaced them. Who built them, and what for, is open. *(From the owner, O-62.)*
 - **How sleepers leave the Cradle** is not shown. In the ending “Making New Memories”, after the last Hyper Cell the pods light up, and a crowd cheers; the story ends soon after (Mission 15, C5). Who wakes, how fast, and who receives them is open, and a story has to invent it.
 - **EVE after a fusion ending:** nothing shows whether she keeps the changed body for good, or where her sword is then.
 - **After the endings** nothing is said about the Naytibas that are left on Earth, the repair of Xion, or who flies the Drone now that Adam is gone.
 - **The fire in Xion:** what set it off is not shown. No Naytiba is seen in the streets; the only attacker seen is Raven, in the Presence Chamber.
-- **How old people get.** Andro-Eidos of different ages are seen, including grey-haired ones, but nothing says how or how fast they age.
+- **Age and generations.** Andro-Eidos of different ages are seen, including grey-haired ones. They do not age: they keep the body in which they were created and begin with preset memories. The people of Xion are older models, with artificial limbs that can be seen and sometimes skin that looks unreal; the Angels are newer, with synthetic flesh. Mother Sphere improves the design from generation to generation and collects the data for it through the Memorysticks. *(From the owner's knowledge of the game. The limbs, the sparks and the blood are seen; no line of dialogue in `story/` states the rest.)*
+- **What a Memorystick holds.** It is not a copy of the whole mind. It holds snippets, the most important thoughts and memories of a person. *(From the owner, O-54.)* EVE says: “Our Memorysticks are designed to store the most important information in the deepest places.”
 - **Memorysticks of the dead in Xion** are stored for the Day of Salvation, and earrings called Hanging Memory exist. Whether a family may keep a Memorystick at home, or ask an Angel to carry one to the Colony, is not said.
 - **Banishment.** Who passes the sentence, and whether an exile may return, is not said.
 - **The Legion:** ranks, trades and equipment are hardly described. When the last fighting in Spire 4 took place is not given; the cargo lift last ran 173 days before EVE's visit.

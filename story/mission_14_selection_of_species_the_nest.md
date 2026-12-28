@@ -147,4 +147,4 @@ Beyond the camp the path runs out of the cleft. It goes on as a narrow bridge of
 5. “I can save you. We can save each other. We can save everyone.” He keeps the hand out and waits, and looks straight at her.
 6. EVE stands still, several metres away, and says nothing. Here the player chooses: take Adam's hand, or “Do not take Adam's hand.” Everything after that belongs to one of the endings.
 
-> **Canon note.** Adam calls himself the Elder but **never says the name Raphael Marks** here. His Databank entry makes the link, and Mother Sphere's words about her “father” hint at it in one ending. Do not write EVE or Lily hearing it in this scene.
+> **Canon note.** Adam calls himself the Elder but **never says the name Raphael Marks** here. His Databank entry makes the link, and Mother Sphere's words about her “father” hint at it in one ending. The entry even says that he tells EVE so. This is a real contradiction between what the game shows and what it says, and the reveal may have been cut short. Do not write EVE or Lily hearing it in this scene.

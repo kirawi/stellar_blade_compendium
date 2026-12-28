@@ -51,7 +51,9 @@ Words in “ ” become a button that opens the dialogue at that line, if the bu
 
 ## Advice on a text
 
-These look at length and wording and write nothing:
+No text has a word limit: everything is as long as its content needs.
 
-    python3 docs/tools/check_articles.py FILE …     quotations word for word, length of the short texts
+These look at wording and write nothing:
+
+    python3 docs/tools/check_articles.py FILE …     quotations word for word, names, scene numbers
     python3 docs/tools/check_missions.py 6 7 …      the same for mission pages, by number

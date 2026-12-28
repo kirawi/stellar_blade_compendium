@@ -24,7 +24,7 @@ A passage has at most about 2,000 characters (some 500 tokens), so that small em
 |---|---|
 | `text` | **Embed this.** The first line, in [ ], says what the passage is about, so that it can be understood alone |
 | `id` | Name of the passage, such as `story/3/3-4.2`. Stays the same until the text is cut differently |
-| `kind` | `scene` (the story in full), `summary`, `dialogue`, `side story`, `quest text`, `person`, `place`, `enemy`, `world`, `lore`, `voices`, `music`, `guide`, `data bank`, `memorystick`, `document`, `passcode`, `fish`, `can`, `item`, `skill`, `pictures` |
+| `kind` | `scene` (the story in full), `summary`, `dialogue`, `side story`, `quest text`, `person`, `place`, `enemy`, `world`, `voices`, `music`, `guide`, `data bank`, `memorystick`, `document`, `passcode`, `fish`, `can`, `item`, `skill`, `pictures` |
 | `wording` | `game`: the game's own words. `ours`: written for this project. The talks outside the missions count as `game`, but hold short notes of ours |
 | `mission`, `scene`, `place` | Where it belongs in the story. Articles have no mission: they tell the whole story |
 | `present` | Who is there. In dialogue: who speaks |
@@ -39,7 +39,7 @@ In the database, `present`, `areas` and `mentions` are in the table `tags`.
 ## Advice
 
 - **What a character may know:** search only up to the mission in which the story is set (`--missions -6`). That leaves out the articles, which know the ending.
-- **If passages disagree,** `scene` and `dialogue` win over `lore`.
+- **If passages disagree,** `scene` and `dialogue` win. `lore.md` is not in the database, because it is not reliable.
 - **For a writer:** give the model the passages of kind `guide` and `voices` as well as what the search finds.
 - **Meaning, not only words:** the search here compares words. It does not know that “sister soldiers” are the Airborne Squad. For that, embed `text` with a model of your choice, and use both searches together.
 

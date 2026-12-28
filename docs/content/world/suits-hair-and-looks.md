@@ -31,7 +31,7 @@ One such gift has an owner who does not expect to need it any more. Before going
 ## The Skin Suit
 Under everything else EVE wears the Skin Suit. It is specially crafted by Mother Sphere, covers the whole body of a soldier, deploys on its own, and expands and contracts as required. “In other words, it’s like a living skin.”
 
-It has the colour of skin and is broken up by metal: cuffs at the wrists, plates at the neck, arms and legs, heels of metal, and along the back a pattern like a spinal column. On the left shoulder is a barcode, and at the neck stands the inscription “07 eve”. Nothing shows more clearly than this that a soldier of the Airborne Squads is regarded as equipment.
+It has the colour of skin and is broken up by metal: cuffs at the wrists, plates at the neck, arms and legs, heels of metal, and along the back a pattern like a spinal column. EVE is not naked in it: a beige leather covers her torso. On the left shoulder is a barcode, and at the neck stands the inscription “07 eve”. Nothing shows more clearly than this that a soldier of the Airborne Squads is regarded as equipment.
 
 It becomes visible only when every other suit has been taken off, and then the shield does not work. EVE is stronger in a bear costume than in this. Whoever goes into battle in the Skin Suit does without the most important part of her defence, of her own free will. The name EVE, together with a man called Adam, makes one think of the first two people, who were naked and knew nothing of shame. The game does not say whether this is meant.
 
@@ -95,7 +95,7 @@ The Junk Mechanic can open all of Tetrastar's repair manuals. The Orca Engineer 
 
 **The Kunoichi** in black and white have the word “Skynet” on the back. In a well-known series of films that is the name of a machine that turns against mankind.
 
-**FourSeconds Black Denim, Everyday Wear, Neurolink Skin and War Dress** are the pay of a group of people in the Cradle who collect photographs in a shared dream. They ask EVE for pictures of painted butterflies, of cats, and of the living city.
+**FourSeconds Black Denim, Everyday Wear, Neurolink Skin and War Dress** are the pay of Lucid Dream, a photography club in Xion. They ask EVE for pictures of painted butterflies, of cats, and of the living city.
 
 **Ocean String** is the result of a signal that leads to a door in Matrix 11, which had always been shut.
 

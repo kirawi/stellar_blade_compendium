@@ -38,7 +38,9 @@ The two bicker from morning to night, about the Drone, about navigation, about M
 He introduces Orcal to EVE as Xion's prophet and greets the guard at the door like an old acquaintance: “Hey Rael. It's been a while.” (3.3) Mann, he assures Lily, is friendlier than one would think (3.7).
 
 ## The way through the story
-He leads EVE through Eidos 7 to the Hyper Cell, then to Gigas. When she lifts the first Alpha Core out of the grass, he is shaken. He falls silent for several seconds and begins to tell her something. “The truth is...” At that moment Lily calls from the wreck of her pod, and he does not come back to it (2.16).
+He leads EVE through Eidos 7 to the Hyper Cell, then to Gigas. When she lifts the first Alpha Core out of the grass, he is shaken. He falls silent for several seconds and begins to tell her something. “The truth is...” At that moment Lily calls from the wreck of her pod (2.16). Later he says that he did want to say something earlier, and tells the two of them about Xion (2.17). Whether that was all he had meant to say is left open.
+
+In one reading there is more behind it. He is afraid that EVE might learn too early that she is not human, before he can guide her. His priorities differ from hers, because he has his own idea of what humanity is to be in a world after Mother Sphere.
 
 He guides EVE through the Wasteland, Altess Levoire and Matrix 11. When EVE has torn the core out of Tachy, he says only that the subjugation is being lifted (6.19). After the first Legacy, which leaves EVE and Lily astonished, he remarks that the history of mankind is riddled with conflict and that another war is hardly a surprise (4.11). In Xion, after EVE has sworn to make the black-winged Naytiba pay, he says to the ground: “That's the kind of mistake you can't make twice.” Asked what he said, he waves it away (7.2).
 
@@ -63,7 +65,7 @@ He is the same man, but he wears no shirt and no gloves, only black work trouser
 He is a Naytiba who has kept his mind. In this he is almost alone. Humanity gave itself up in order to survive, he says, and what came of it lost everything but strength and instinct; he alone has not succumbed to it.
 
 ### Raphael Marks
-He does not speak this name in the Hall of Life, but he is Raphael Marks. Before the wars Marks was the head of Eidos Company, praised as the father of technological innovation and space development. He created Mother Sphere. When she turned against humanity, he led a group of the last humans underground, into the Levoires, where they changed themselves in order to strike back (8.8). The central computer of those laboratories, RAFFY, addresses its administrator as Raphael. Out of that work came the Naytibas. The maker of Mother Sphere and the source of her enemies are the same man.
+He does not speak this name in the Hall of Life, but he is Raphael Marks. The game contradicts itself here. His Data Bank entry says that he “tells EVE the truth, that he is both Raphael Marks, the creator of Mother Sphere, and the Elder Naytiba”, and in the scene he only calls himself the Elder. The reveal may have been cut short, since the director has said that cutscenes had to be reduced, but that is an assumption. Before the wars Marks was the head of Eidos Company, praised as the father of technological innovation and space development. He created Mother Sphere. When she turned against humanity, he led a group of the last humans underground, into the Levoires, where they changed themselves in order to strike back (8.8). The central computer of those laboratories, RAFFY, addresses its administrator as Raphael. Out of that work came the Naytibas. The maker of Mother Sphere and the source of her enemies are the same man.
 
 Sayings of Marks have survived in books. “We have to be connected,” one of them runs. “Only when we're unified as one will the answer be revealed.”
 

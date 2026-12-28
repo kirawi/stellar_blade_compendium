@@ -12,9 +12,13 @@ Lore for writing stories set in the world of *Stellar Blade*. Full spoilers.
 | `enemies.md` | Look, movements and way of fighting of every kind of enemy. **Read it for any scene with a fight** |
 | `music.md` | Songs that characters can hear (camps, Enya, the Siren), the mood of each area, and which piece belongs to which scene |
 | `characters_and_voices.md` | Appearance, speech, arcs and relationships of the main cast |
-| `lore.md` | World history, factions, documents, bestiary, places, residents and side quests |
+| `lore.md` | **Not reliable, see the warning below.** World history, factions, documents, bestiary, places, residents and side quests. Not in the search database |
 
 **If files disagree,** the files in `story/` win over `lore.md` on plot. The conflicts found so far have been corrected in `lore.md`; section 7 of `writers_reference.md` lists them.
+
+**Warning about `lore.md`.** It was generated from web search before this project began, without a note of its sources. Parts of it were corrected later, but most of its sentences still stand as they were and have not been checked against the game. Other files here, among them the articles in `docs/`, took statements from it. Look a statement up in `dialogue.md`, in the game's own texts (`docs/content/databank.json`, `docs/content/items.json`) or in `story/` before you rely on it.
+
+Some statements are marked `owner O-12` or in similar words. They come from the owner of this project, who has played the game. The record of these statements is not part of this repository.
 
 The folder `docs/` holds a compendium website made from these files, for people to read: open `docs/index.html`. How it is built is described in `docs/README.md`.
 

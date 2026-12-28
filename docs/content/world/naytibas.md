@@ -67,7 +67,7 @@ Nothing suggests that ordinary Naytibas know this about themselves. They do not 
 ## The Elder
 The Elder is the oldest and the most powerful of them, and in the Colony's plan he is the lock on the door to the Earth. If he dies, the war is won. What nobody in the Colony says is that he can speak, think and be sorry.
 
-He lives under the name of Adam as a scavenger near Xion. He has kept his human form and his reason, and he can take on another shape: wings on his left side, or, when he gives up his humanity, a white and gold giant with many arms. His plan is to join both species in one being. The Databank names him as Raphael Marks, who built Mother Sphere and later led the Humanity Liberation Front. He does not tell EVE this name.
+He lives under the name of Adam as a scavenger near Xion. He has kept his human form and his reason, and he can take on another shape: wings on his left side, or, when he gives up his humanity, a white and gold giant with many arms. His plan is to join both species in one being. The Databank names him as Raphael Marks, who built Mother Sphere and later led the Humanity Liberation Front. He does not tell EVE this name in any scene, although his Data Bank entry says that he does.
 
 Whether he commands the other Naytibas is unclear. In the Nest nothing attacks EVE, but outside it they had tried to kill her while he was speaking to her through the Drone.
 

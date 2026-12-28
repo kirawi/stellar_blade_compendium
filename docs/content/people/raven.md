@@ -66,7 +66,7 @@ EVE does not answer. She tears off Raven's left arm, cuts off the right, catches
 ## Raven and the Elder
 Raven was the first of the Airborne soldiers to uncover the truth, and it broke her. The Elder Naytiba was her salvation. She swore to stand at his side to the end and served him for a very long time. He is Adam.
 
-There are traces of her path elsewhere on Earth. Felix, a believer from Xion, found one of her records, followed her trail through the Great Desert to her Drop Pod, which he calls the Angel's Egg, and on towards Abyss Levoire. He saw her kneel before what he called the true god and change her shape, and he did not survive it. The last distress call of a soldier of the 4th Airborne Squad speaks of a traitor in their midst who lured them into a trap. Whether that was Raven too is not said. In the Nest itself there is a supply camp that EVE takes for hers, unused “since she met the Elder and... changed.” (14.2)
+There are traces of her path elsewhere on Earth. Felix, a believer who had been a librarian in Eidos 7, found one of her records, followed her trail through the Great Desert to her Drop Pod, which he calls the Angel's Egg, and on towards Abyss Levoire. He saw her kneel before what he called the true god and change her shape, and he did not survive it. The last distress call of a soldier of the 4th Airborne Squad speaks of a traitor in their midst who lured them into a trap. Whether that was Raven too is not said. In the Nest itself there is a supply camp that EVE takes for hers, unused “since she met the Elder and... changed.” (14.2)
 
 The Elder chose EVE, not her. He needed the most advanced body there was, and Raven's was an older one. This is what she cannot forgive. She destroys Xion to mock the one who was preferred.
 

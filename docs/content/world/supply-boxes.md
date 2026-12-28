@@ -53,6 +53,7 @@ Fifteen of the codes open boxes and lockers. Others of the same kind open gates 
 | μηζεεγ | Great Desert, Solar Tower area | On a robot; the box is on a balcony of the tower |
 | ηηαμμδ | Great Desert, Buried Ruins | On a robot in the opera house |
 | λβιιδα | Great Desert, destroyed Hypertube | On a robot by the gate under the tube |
+| λλλλλλ | Great Desert, chest behind the statue of a goddess | In the message *Third Road*, on a body on top of the containers near the opening of the Hypertube in the north. Of the signs in its last line only every third counts |
 
 ### Number codes and tricks
 Some locks have nothing to do with soldiers' codes. A red chest in Bar 99 on Silent Street opens to the number 1228, which reaches EVE through a request from the bulletin board. A fishing chest in a cave pool near the Wasteland's Solar Tower takes a number found in a notice.
@@ -96,6 +97,6 @@ Not every locked thing in the world is army property. Aaron and Teddy have locke
 ## Who left them
 No account of the boxes is ever given. Who sets them out, why so many are still full after all the years, and how Scavengers who pick the ruins clean can have walked past them all remain open.
 
-What can be seen is this. Adam knows the chest in Eidos 7 as Legion property. The Legion hid a store in Bar 99 and it lay there untouched. A Scavenger at the Solar Tower notes: “I need to search the supply containers, destroyed armor, and heaps of metal.” So the people of Xion do look into such containers for a living.
+What can be seen is this. Adam knows the chest in Eidos 7 as Legion property. The Legion hid a store in Bar 99 and it lay there untouched. Su, who was looking for parts for the singer Enya at the Solar Tower, notes: “I need to search the supply containers, destroyed armor, and heaps of metal.” So people from Xion do look into such containers.
 
 It is a fair conclusion, though only a conclusion, that many of the crates are left over from the Legion and from the squads that followed it, just as the camps are. It may also be that the locked ones have lasted because their owners died with the codes in their pockets. That would fit the bodies that lie near so many of them, but it does not account for the open boxes, or for why the pattern of a knitted dress or a rabbit costume should be waiting in one.

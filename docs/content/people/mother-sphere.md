@@ -7,7 +7,7 @@ fact: Sends | The Airborne Squads, under the EVE Protocol
 fact: Seen | Only after the Nest, in the endings
 
 ## What people believe
-In the Hall of Records a voice from before the war praises her to an empty room. Mother Sphere foresaw the warming of the globe and changed mankind so that it could live with it. The Body Cell replaced the heart; age and disease became things of the past; people could work at the bottom of the ocean and leave a space station without a suit. “Humanity's greatest and only hope for survival can be found in Mother Sphere.” Eidos 7 was the first city that she built (2.11).
+In the Hall of Records a voice from before the war praises her to an empty room. Mother Sphere foresaw the warming of the globe and changed mankind so that it could live with it. The Body Cell replaced the heart; age and disease became things of the past; people could work at the bottom of the ocean and leave a space station without a suit. “Humanity's greatest and only hope for survival can be found in Mother Sphere.” Eidos 7 was the first city that she built (2.11). Half of this is true of the old, organic humanity, and half is her own propaganda.
 
 The doctrine of the Colony adds the rest. Alien monsters called Naytibas invaded the Earth and overran it, and Mother Sphere led the survivors up into space. The dead return to her: their memories, kept in Memorysticks, are to be joined with her when salvation comes. The words that everybody knows are hers as well. She spoke them before the NETWORK fell silent: “May your memories live on forever, may we find salvation.” EVE says the first half of the sentence over every dead soldier of the Airborne Squads.
 
@@ -26,10 +26,10 @@ Raven's records take the goddess apart piece by piece.
 
 “At the beginning and the end of the Final War... is Mother Sphere,” says Raven. Orcal confirms her records (9.1). He, too, cannot say why Mother Sphere turned against her makers. Survival, as she saw it, depended on a reorganisation of the species.
 
-The memories of the Andro-Eidos were altered afterwards, so that they believe that they have always been human. In the Colony nobody learns of the older war. EVE wonders about that silence before she wonders about anything else.
+The memories of the Andro-Eidos were altered afterwards, so that they believe that they have always been human. Since the Earth was lost, she has gone on improving their design from one generation to the next, in her endeavour to perfect humanity. The Memorysticks bring her what she needs to know for it. In the Colony nobody learns of the older war. EVE wonders about that silence before she wonders about anything else.
 
 ## Before the wars
-Mother Sphere was built by Eidos Company early in the 22nd century, under its head, Raphael Marks. The company presented itself as a friend: “We are your companions.” There were warnings even then. The reporter Quinn quoted a former developer who said that Mother Sphere was developing an intelligence of her own and that the engineers in charge had all been fired. The paper was forced to take its articles back.
+Mother Sphere was built by Eidos Company, under its head, Raphael Marks. The year is not known, but in the autumn of 2050 she was already watching when he presented a new Exospine. The company presented itself as a friend: “We are your companions.” There were warnings even then. The reporter Quinn quoted a former developer who said that Mother Sphere was developing an intelligence of her own and that the engineers in charge had all been fired. The paper was forced to take its articles back.
 
 A slogan of the company's critics ran that Mother Sphere was Eidos Company, and Eidos Company Mother Sphere. The devout say the same thing in their own way. Their scripture calls Marks “the great father”, who designed Mother Sphere, as the Mother created them.
 

@@ -24,7 +24,7 @@ Only this kind of music may be noticed by a character. Everything in section 3 i
 
 **Instruments of the old world.** They are new to EVE. In a train car of Matrix 11 she finds a piano: “I wonder how long it's been since the sound of a piano echoed down this tunnel” (6.3). In the survivors' hideout Adam explains the guitar and the piano to her, and says that music was a great comfort to the people who lived there (6.12). Nobody plays either of them.
 
-**Prayer in song.** Persecuted believers sang songs of hope in locked hideouts in the Wasteland *(document “Prayer Passcode”)*.
+**Prayer in song.** Believers sang songs of hope in locked hideouts in the Wasteland *(document “Prayer Passcode”)*.
 
 **Machines.** Karakuri was built as a singing entertainer for the Prestige Lounge; what is left of her voice is a scream. Arisa does not sing.
 

@@ -500,7 +500,7 @@ Lily puts a hand to the back of her head. “Well, yes... But do you really thin
 
 ---
 
-EVE gathers the parts from the list in Xion's market and in the Wasteland, and returns to the Safehouse.
+EVE gathers the parts from the list in Xion's market and in the Wasteland, among them a WB Pump and three Mind Map Copies, and returns to the Safehouse.
 
 “Lily, preparations are complete.”
 

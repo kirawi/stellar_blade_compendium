@@ -55,16 +55,12 @@ if __name__ == '__main__':
         if '/enemies/' in os.path.abspath(p):
             E = enemies(p); g = {'misc': 'Miscellaneous'}.get(os.path.basename(p)[:-3], os.path.basename(p)[:-3].title()); want = [e['id'] for e in nay if e['group'] == g]
             err += [f'missing: {i}' for i in want if i not in E] + [f'not in this group: {i}' for i in E if i not in want]
-            for i, e in E.items():
-                if len(e.get('short', '').split()) > 24: err.append(f'{i}: short is long')
         elif '/quests/' in os.path.abspath(p):
             names = {e['name'] for e in nay}
             for i, q in quests(p).items():
                 err += [f'{i}: enemy not in the Data Bank: {a}' for a in q.get('enemies', []) if a not in names]
-                if len(q.get('short', '').split()) > 28: err.append(f'{i}: short is long')
         else:
-            d = article(p)
-            if d.get('lead') and not 20 <= len(d['lead'].split()) <= 75: err.append(f'lead has {len(d["lead"].split())} words')
+            article(p)
         err += [f'{w}: {x}' for w, x in FOUND] + [f'no such scene: {m}' for m in re.findall(r'\((\d{1,2}\.\d{1,2}[a-e]?)\)', t) if m not in ids]
         err += [f'speaks of the source or to a writer: …{t[max(0, m.start()-40):m.end()+30]!r}' for r in (FLAG, ADDRESS) for m in r.finditer(t)]
         quotes = [q for q in re.findall(r'“([^”]{12,})”', t)]

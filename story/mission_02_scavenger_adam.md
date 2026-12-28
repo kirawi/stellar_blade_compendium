@@ -560,7 +560,7 @@ Among the towers stand the remains of gigantic statues. The nearest is a bearded
 10. The Drone turns away from EVE. It hangs with its back to her and says nothing for several seconds, while she goes on looking at the core. Then it faces her again, and Adam says, half to himself: **“If she were...”** He does not finish.
 11. He says her name: “EVE...” She lowers the core and turns to the Drone: “Hmm?”
 12. Adam: “Ahh... There's something you need to know.” The Drone looks aside, and then straight at her. **“The truth is...”**
-13. A voice from the pod cuts him off (2.17). He does not go back to it in this mission.
+13. A voice from the pod cuts him off (2.17). He does not go back to it in this mission, unless it was Xion that he meant (2.17). *(The owner of this project reads Adam like this: he is concerned that EVE could learn too early that she is not human, before he can guide her.)*
 
 **Fight.** EVE against Gigas alone; the Drone stays near her. How it goes depends on the player. What this recording shows, in order:
 - At first Gigas swings its fists and arms at her, slams the ground so that dust and rocks fly up, and turns its whole body to follow her. It covers the bowl in a few steps.

@@ -28,7 +28,7 @@ Thin bars stick out from walls or lie across a gap: rusty pipes, pale steel rods
 In Eidos 7 one of them crosses a housefront under big red Russian letters (2.5), and a row of cables spans a deep, overgrown gap in the flooded quarter (2.10). In the Wasteland a bare white branch over a canyon does the same service; somebody has tied strips of red cloth to it. In Abyss Levoire the bars run above drums of whirring saw blades (8.4).
 
 ### Ropes and ladders
-The ropes are thick and twisted in black and yellow. Some hang over a drop, and EVE swings on them and lets go at the far end, as over the red-lit trench in Altess Levoire (4.5), beside the falling subway car in Matrix 11 (6.5) and in the ruined wing of Abyss Levoire (8.6). Others hang straight down and are for climbing. She goes up them quickly, hand over hand.
+The ropes are thick and twisted in black and yellow. Some hang over a drop, and EVE swings on them and lets go at the far end, as over the red-lit trench in Altess Levoire (4.5), beside the falling subway car in Matrix 11 (6.5) and in the ruined wing of Abyss Levoire (8.6). Others hang straight down and are for climbing. She goes up them quickly, hand over hand. The Blood Edge helps her here too: it can turn into a rappelling device, with which she goes up or down a rope.
 
 Ladders are mostly bright yellow. A steep one leads up the red-lit shaft of the Orbit Elevator (11.14).
 

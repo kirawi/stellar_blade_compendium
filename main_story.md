@@ -26,7 +26,7 @@ Each scene gives, in this order: where, when and who; **The place** (what the se
 - Lines in “curly quotes” are the game's English subtitles (punctuation may differ slightly). All other speech is reported closely, line by line, but not word for word.
 - Scene numbers (such as 6.9 or 6.8b) are this document's own, not the game's.
 - *(Italics in brackets)* mark commentary, hindsight, optional content or uncertainty. Characters do not know what is said there.
-- Side quests are in `lore.md`; every kind of enemy is described in `enemies.md`.
+- Side quests are in `docs/content/quests/side.md` and the requests from the bulletin boards in `docs/content/quests/requests.md`; every kind of enemy is described in `enemies.md`.
 
 ## Where the key items come from
 

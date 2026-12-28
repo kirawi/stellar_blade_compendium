@@ -34,7 +34,7 @@ In the Great Desert the scavenger Griffin has heard an Angel in a collapsed tunn
 ### Instruments
 Musical instruments are new to EVE. In a railway car in Matrix 11 she stands before a piano and wonders how long it has been “since the sound of a piano echoed down this tunnel” (6.3). In the hideout of the survivors Adam explains a guitar and a second piano to her and says that music was a great comfort to the people there (6.12). None of the instruments is played.
 
-Persecuted believers, too, sang songs of hope in locked hiding places in the Wasteland.
+Believers, too, sang songs of hope in locked hiding places in the Wasteland.
 
 ### Machines that sang
 Karakuri was built as an entertainer for the lounge at the upper end of the Orbit Elevator. What is left of her voice is a scream. The main character of Enya's opera had the same name.

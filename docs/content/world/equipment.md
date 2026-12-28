@@ -9,7 +9,7 @@ fact: Healing | The Rechargeable Tumbler
 ## The sword
 
 ### Blood Edge
-The Blood Edge is a long, thin, straight sword with a dark blade and a bright edge. It has no scabbard. When EVE does not need it, it is a black and blue clip in her hair. She reaches to the back of her head, and it unfolds in her hand. When she has finished, she lifts it over her shoulder, and it folds up again in a scatter of white sparks.
+The Blood Edge is a long, thin, straight sword with a dark blade and a bright edge. It has no scabbard. When EVE does not need it, it is a black and blue clip in her hair. Folded up, the sword looks rather like a ribbon made of metal: a blue piece sits on top like a bow, and flat, jointed black strips with pale edges hang down from it. She reaches to the back of her head, and it unfolds in her hand. When she has finished, she lifts it over her shoulder, and it folds up again in a scatter of white sparks. It has a third form as well: it can turn into a rappelling device, with which she goes up or down a rope.
 
 It can be improved at a repair bench, provided that the right materials can be found. In a strong electromagnetic field, as in the two Levoires, it does not work at all.
 

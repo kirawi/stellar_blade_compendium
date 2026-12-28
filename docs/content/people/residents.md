@@ -68,7 +68,7 @@ Inn is a Sentinel in a green cape. In *An Unknown Present* he leads EVE into a t
 “Angel, the nice man over there told me to bring this over to you.” With these words a young girl hands EVE a letter and a program that can drain the flooded Petelos Plaza in Eidos 7. EVE is to look into Warehouse 77. There lie the bodies of people who had fled from the Cradle and were executed. In their last words they speak of a woman who hunted them and called them traitors. When EVE is back, the girl comes again with a present and his thanks. “I don't know, he was tall. He had a mask, so I couldn't see his face.” Neither the man nor the hunter is ever named.
 
 ### The clients of Ark-Tech
-Ark-Tech offered a shelter that was supposed to be better than the Cradle, with the strongest walls on Earth. Those who went in could not get out again. Their employees vanished, the energy ran down, and the Memorysticks of the prisoners beg somebody to open the door. EVE uncovers the trap in *Lost Ark*, too late for them.
+Ark-Tech offered a shelter that was supposed to be better than the Cradle, with the strongest walls on Earth. Those who went in could not get out again. Their employees vanished, the energy ran down, and the Memorysticks of the prisoners beg somebody to open the door. EVE uncovers the trap in *Lost Ark*, too late for them. A maniac, as the mission log says, who believed that Orcal was deceiving the citizens, had lured them in, locked them up and killed them.
 
 ### The Rocketeers
 A group named Xion Rocketeer collects money for a rocket called *Vox Veritatis*. It is to fly to the orbit of the Colony, tell Mother Sphere what the people on Earth think, and accuse those who live up there in comfort. Large donors are promised a ticket.
@@ -128,7 +128,7 @@ Cedric asks for a fusion cell from the cavern of the Hypertube. It is for Xion, 
 An old brochure in the Hypertube bears the last words of a scavenger who crawled there and died. This person regrets having listened to Cedric's talk of treasure.
 
 ### Kara
-Kara was the older of the sisters who ran Sisters' Junk. Behemoth killed her in the north of the desert. EVE finds her body there and takes her Memorystick home to Kaya.
+Kara was the older of the sisters who ran Sisters' Junk. Behemoth killed her in the north of the desert. She had a natural face and hair to the chin, and dark artificial arms, while Kaya's body looks entirely human. The two sisters may therefore come from different generations. EVE finds her body there and takes her Memorystick home to Kaya.
 
 ### Echo
 Echo carried money, supplies and evidence for the Freedom Liberation Alliance through the desert. The rebels meant to found a settlement of their own, near a statue in the far west. They were attacked in the sandstorm and scattered. Alone and confused, Echo sent off the data with drones so that it would reach the others, and died in the belief that they were already in sight.

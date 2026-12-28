@@ -1,6 +1,6 @@
 # All the dialogue
 
-4203 lines, by mission and scene, then by side story, then the talks that belong to neither. A speaker marked “?” is not known. This file is written by `site/build.py`; do not change it by hand.
+4205 lines, by mission and scene, then by side story, then the talks that belong to neither. A speaker marked “?” is not known. This file is written by `site/build.py`; do not change it by hand.
 
 ## Mission 1: 7th Airborne Squad
 
@@ -4803,6 +4803,12 @@
 
 - **EVE:** What's that tunnel-like thing?
 - **?:** It's a high-speed transport tunnel that goes south. You can use it to travel without any enemy interference.
+
+### The Great Desert: the exiles
+*Where and when: the open dunes of the Great Desert, just after EVE has taken a Memorystick from a body. It is not tied to one certain body: in one playthrough it followed “Citizen 206's Memory”, by a heap of rocks, and in the game of the owner of this project it followed a different one. The owner believes that the first Memorystick she finds in the Great Desert sets off the talk.*
+
+- **Adam:** Those who break the rules of Xion are exiled to the desert.
+- **Adam:** Most of them being murderers.
 
 ### The Buried Ruins
 *Where and when: the Buried Ruins, during An Eye for an Eye, a Tooth for a Tooth.*

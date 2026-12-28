@@ -99,7 +99,7 @@ EVE understands the room at once: “It's a place to honor the dead.” She want
 More brick channels follow, and the farther they lead, the more red there is on the walls. EVE compares the place to a matryoshka doll, because there is always another space inside the last (6.13). A platform for heavy goods, big enough for two lorries, waits at the top of a sloping shaft. Three soldiers lie dead on it.
 
 ### Temporary Armory
-At the bottom is a store hall in brown dust. A sound that comes over the Drone is worked on by Lily until it can be understood. It says: “Kill me.” (6.14) Containers lie on top of one another like toy bricks around a flat floor of concrete, and between them the Juggernaut is waiting (6.15).
+At the bottom is a store hall in brown dust. Lily has worked on the noise that broke into the channel of the Airborne Squad until it can be understood. It says: “Kill me.” (6.14) Containers lie on top of one another like toy bricks around a flat floor of concrete, and between them the Juggernaut is waiting (6.15).
 
 ### The flooded Train Graveyard
 EVE slides down a second sloping shaft on her feet and drops into black water. One very large hall is flooded from wall to wall. Old cars and containers stick out of the surface at all angles. Under water everything is clear and emerald green, and a whole station lies there, with its platform edge, open carriages and steel doors (6.16). Swimming, EVE thinks of the time when she was born.
@@ -108,7 +108,7 @@ EVE slides down a second sloping shaft on her feet and drops into black water. O
 A bare hall behind a concrete corridor is a trap. The door comes down, the floor gives way, and EVE slides through a metal duct in which rollers with teeth like cogwheels shred whatever comes near them. She lands in a cellar that is one mass of dark red and grey roots. On an iron stair above it is the last camp, and near it lies the second Legacy that Raven left, the disc that is only looked at later, in Xion (6.17).
 
 ### Contaminated Water Purification Plant
-At the lowest point of Matrix 11 an enormous machine hangs in a round shaft, and cables and flesh have grown together all around it. In the middle of them hangs the second Alpha Naytiba. It is Tachy, whom EVE saw die on the first day of the mission. Part of her still knows EVE. The fight begins on the upper platform and goes on, when the floor has broken, in the dark hall below (6.18).
+At the lowest point of Matrix 11 an enormous machine hangs in a round shaft, and cables and flesh have grown together all around it. In the middle of them hangs the second Alpha Naytiba. It is Tachy, whom EVE saw struck down on the first day of the mission. She fights EVE without a sign of knowing her, and only when the core has been torn out does she speak her name. The covered walkway to the platform is attached to the mechanism overhead. When that starts to spin, in a cloud of dust, the walkway swings away with it, and EVE cannot go back. The fight begins on the upper platform and goes on, when the floor has broken, in the dark hall below (6.18).
 
 There, over the faded red paint of an old floor sign, EVE holds Tachy in her arms until she turns to black dust. Only her Memorystick is left (6.19).
 

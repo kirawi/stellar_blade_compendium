@@ -28,7 +28,7 @@ The city paper, *The Xion*, shows how life has narrowed. Memory Square was repai
 Not everybody believes in the official reasons. The Xion Freedom Liberation Alliance claims that Orcal locks inconvenient citizens in the Cradle and keeps living Naytibas under the city. Its members are hunted, and several of them end in the desert.
 
 ### The return of light
-EVE brings the city three Hyper Cells. The first only secures the sleepers (3.5). With the second, a few signs come on again and a few more people are seen in the streets (5.2). The third extends the reach of Orcal's Personal Link (9.2).
+EVE brings the city three Hyper Cells. The first secures the sleepers and steadies Orcal's Personal Link (3.5). With the second, a few signs come on again and a few more people are seen in the streets (5.2), and the link reaches far enough for him to sense the Alpha Naytiba in Matrix 11. With the third it extends over a fairly wide area (9.2).
 
 ### The fire
 While EVE is in orbit above Spire 4, Raven comes to Xion in her Naytiba form. When the Tetrapod returns at nightfall, the city is a mass of black roofs under violet smoke, with fires at several points (12.1). Rael and Mael lie at the foot of the door that they guarded. In the Presence Chamber Mann stands alone against the attacker, is thrown across the room and says that he has failed (12.2). EVE defeats Raven there, but Raven escapes in a column of blood (12.3).

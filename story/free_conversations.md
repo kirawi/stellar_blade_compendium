@@ -21,6 +21,12 @@ These are talks that belong to no mission and no side quest. They happen when EV
 - EVE: “What's that tunnel-like thing?”
 - “It's a high-speed transport tunnel that goes south. You can use it to travel without any enemy interference.”
 
+### The Great Desert: the exiles
+**Where:** the open dunes of the Great Desert, just after EVE has taken a Memorystick from a body. It is not tied to one certain body: in one playthrough it followed “Citizen 206's Memory”, by a heap of rocks, and in the game of the owner of this project it followed a different one. The owner believes that the first Memorystick she finds in the Great Desert sets off the talk. **Who:** Adam, over the Drone, as the owner remembers it. *(The subtitles show no names. The talk is not in the recordings used here. The two lines come from the owner's screenshots of another playthrough, and there may be more between or around them.)*
+
+- Adam: “Those who break the rules of Xion are exiled to the desert.”
+- Adam: “Most of them being murderers.”
+
 ### The Buried Ruins
 **Where:** the Buried Ruins, during *An Eye for an Eye, a Tooth for a Tooth*. **Who:** EVE, to herself.
 
